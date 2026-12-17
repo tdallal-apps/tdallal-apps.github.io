@@ -1,0 +1,32 @@
+{
+  "name": "حساباتي — تدلّل آبس",
+  "short_name": "حساباتي",
+  "description": "إدارة الديون (أطلبه/يطلبني)، قاصتي وخطة 50/30/20، الباقات الشهرية، الجمعيات، والمصاريف.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0c1020",
+  "theme_color": "#0c1020",
+  "categories": [
+    "finance",
+    "productivity",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
