@@ -146,48 +146,50 @@
   {
     "id": "daily-ledger",
     "cat": "daily",
-    "status": "soon",
+    "status": "available",
     "version": "1.0.0",
     "minAndroid": "8.0+",
-    "sizeAr": "قريباً",
-    "sizeEn": "Soon",
-    "iconAr": "د",
-    "iconEn": "L",
-    "downloadUrl": "",
+    "sizeAr": "1.01 MB",
+    "sizeEn": "1.01 MB",
+    "iconAr": "ح",
+    "iconEn": "H",
+    "downloadUrl": "https://github.com/tdallal-apps/tdallal-apps.github.io/releases/download/hisabati-v1.0.0/default.apk",
     "sha256": "",
-    "grad": "linear-gradient(135deg,#059669,#0891b2)",
-    "tint": "rgba(16, 185, 129, 0.16)",
-    "tintStrong": "rgba(16, 185, 129, 0.24)",
-    "borderCol": "rgba(16, 185, 129, 0.44)",
-    "glow": "rgba(16, 185, 129, 0.34)",
+    "grad": "linear-gradient(135deg,#2A1E4D,#5A3B8C)",
+    "tint": "rgba(90, 59, 140, 0.2)",
+    "tintStrong": "rgba(90, 59, 140, 0.3)",
+    "borderCol": "rgba(244, 166, 42, 0.45)",
+    "glow": "rgba(244, 166, 42, 0.28)",
     "ar": {
       "catName": "يومية",
-      "name": "دفتر الديون والجمعيات",
-      "sub": "الراتب، الديون والمصاريف الشهرية",
-      "desc": "منظم يومي بسيط لتسجيل الديون والجمعيات ومراقبة المصاريف مع نسخة احتياطية مشفّرة.",
+      "name": "حساباتي",
+      "sub": "الديون، قاصتي، الباقات والجمعيات",
+      "desc": "تطبيق عربي مرتب لإدارة الديون (أطلبه / يطلبني)، قاصتي وخطة تقسيم الفلوس 50/30/20، الباقات الشهرية، الجمعيات، والمصاريف اليومية مع تصدير بطاقات كشف الحساب.",
       "features": [
-        "متابعة الديون ومواعيد السداد",
-        "إدارة الجمعيات الشهرية",
-        "نسخة احتياطية مشفرة بملف واحد"
+        "متابعة الديون (أطلبه / يطلبني) وحالة مسدّد / متبقي",
+        "قاصتي لحفظ الفلوس وتقسيم أي مبلغ على قاعدة 50/30/20",
+        "إدارة الباقات الشهرية، الجمعيات، والمصاريف اليومية",
+        "تصدير بطاقة كشف حساب كصورة PNG أو PDF ونسخة احتياطية JSON"
       ],
       "perms": "لا يتطلب أذونات حساسة.",
       "log": [
-        "ضمن خطة التطبيقات اليومية."
+        "الإصدار الأول 1.0.0 متاح للتحميل المباشر."
       ]
     },
     "en": {
       "catName": "Daily",
-      "name": "Daily Ledger",
-      "sub": "Debts, savings groups & monthly budget",
-      "desc": "Simple organizer for debts, group savings, and monthly expenses with encrypted backup.",
+      "name": "Hisabati",
+      "sub": "Debts, savings vault, bundles & groups",
+      "desc": "Clean Arabic money organizer for debts, real savings vault with 50/30/20 budgeting, monthly mobile bundles, group savings, and daily expenses with PNG/PDF statement cards.",
       "features": [
-        "Debt tracker with due dates",
-        "Group savings schedule",
-        "Encrypted single-file backup"
+        "Track debts with partial payment history",
+        "Real savings vault and custom 50/30/20 budget splitter",
+        "Monthly bundles, group savings, and daily expenses",
+        "Export statement cards as PNG or PDF plus JSON backup"
       ],
       "perms": "No sensitive permissions required.",
       "log": [
-        "Planned in daily utilities lineup."
+        "Initial release v1.0.0 available for download."
       ]
     }
   }
