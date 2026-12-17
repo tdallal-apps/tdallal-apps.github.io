@@ -1,0 +1,194 @@
+[
+  {
+    "id": "docs-studio",
+    "cat": "docs",
+    "status": "soon",
+    "version": "1.0.0",
+    "minAndroid": "8.0+",
+    "sizeAr": "قريباً",
+    "sizeEn": "Soon",
+    "iconAr": "م",
+    "iconEn": "D",
+    "downloadUrl": "",
+    "sha256": "",
+    "grad": "linear-gradient(135deg,#2563eb,#7c3aed)",
+    "tint": "rgba(99, 102, 241, 0.16)",
+    "tintStrong": "rgba(99, 102, 241, 0.24)",
+    "borderCol": "rgba(99, 102, 241, 0.45)",
+    "glow": "rgba(99, 102, 241, 0.35)",
+    "ar": {
+      "catName": "مستندات",
+      "name": "استوديو المستندات العربي",
+      "sub": "تحرير، قوالب رسمية وتصدير سريع",
+      "desc": "محرر مستندات عربي سلس مع دعم كامل للكتابة من اليمين إلى اليسار، وقوالب جاهزة للسيرة الذاتية والكتب الرسمية، ودمج وتوقيع الملفات.",
+      "features": [
+        "تنسيق مستندات وجداول بوضوح",
+        "قوالب سيرة ذاتية وعقود جاهزة",
+        "دمج وتقسيم وتوقيع وتصدير سريع"
+      ],
+      "perms": "الوصول للملفات التي تختارها فقط.",
+      "log": [
+        "قيد التطوير للإصدار الأول 1.0.0."
+      ]
+    },
+    "en": {
+      "catName": "Docs",
+      "name": "Docs Studio",
+      "sub": "Edit documents, templates & export fast",
+      "desc": "Clean mobile document editor with ready CV and formal templates plus fast PDF merge, sign, and export tools.",
+      "features": [
+        "Clean formatting and tables",
+        "Ready CV and contract templates",
+        "Merge, split, sign and export"
+      ],
+      "perms": "Accesses user-selected files only.",
+      "log": [
+        "In active planning for v1.0.0."
+      ]
+    }
+  },
+  {
+    "id": "media-lab",
+    "cat": "media",
+    "status": "soon",
+    "version": "1.0.0",
+    "minAndroid": "8.0+",
+    "sizeAr": "قريباً",
+    "sizeEn": "Soon",
+    "iconAr": "و",
+    "iconEn": "M",
+    "downloadUrl": "",
+    "sha256": "",
+    "grad": "linear-gradient(135deg,#e11d48,#f97316)",
+    "tint": "rgba(244, 63, 94, 0.16)",
+    "tintStrong": "rgba(244, 63, 94, 0.24)",
+    "borderCol": "rgba(244, 63, 94, 0.44)",
+    "glow": "rgba(244, 63, 94, 0.34)",
+    "ar": {
+      "catName": "وسائط",
+      "name": "مختبر الوسائط",
+      "sub": "قص وضغط الفيديو وتحويل الصوتيات",
+      "desc": "أداة عملية لضغط الفيديو والصور وتحويل الصوتيات بسرعة عالية بدون علامات مائية.",
+      "features": [
+        "ضغط فيديو بثلاث مستويات",
+        "قص ودمج وتسريع المقاطع",
+        "استخراج الصوت وصنع النغمات"
+      ],
+      "perms": "الوصول للوسائط التي تختارها فقط.",
+      "log": [
+        "ضمن الدفعة الأولى المخطط لها."
+      ]
+    },
+    "en": {
+      "catName": "Media",
+      "name": "Media Lab",
+      "sub": "Trim, compress video & convert audio",
+      "desc": "Fast video compression, image optimization, and clean audio extraction with no watermarks.",
+      "features": [
+        "3-level video compression",
+        "Trim, merge and speed controls",
+        "Extract MP3 and ringtones"
+      ],
+      "perms": "Accesses user-selected media only.",
+      "log": [
+        "Planned for initial release wave."
+      ]
+    }
+  },
+  {
+    "id": "files-vault",
+    "cat": "files",
+    "status": "soon",
+    "version": "1.0.0",
+    "minAndroid": "8.0+",
+    "sizeAr": "قريباً",
+    "sizeEn": "Soon",
+    "iconAr": "خ",
+    "iconEn": "V",
+    "downloadUrl": "",
+    "sha256": "",
+    "grad": "linear-gradient(135deg,#0284c7,#0d9488)",
+    "tint": "rgba(14, 165, 233, 0.16)",
+    "tintStrong": "rgba(14, 165, 233, 0.24)",
+    "borderCol": "rgba(14, 165, 233, 0.44)",
+    "glow": "rgba(14, 165, 233, 0.34)",
+    "ar": {
+      "catName": "ملفات",
+      "name": "مدير الملفات والخزنة",
+      "sub": "تنظيم سريع، كشف المكرر، وخزنة محمية",
+      "desc": "متصفح ملفات مرتب يساعدك تفتح ملفاتك وتنظّف المكرر وتحمي أوراقك المهمة برمز خاص.",
+      "features": [
+        "فتح المستندات والأرشيف والوسائط",
+        "كشف الملفات المكررة",
+        "خزنة شخصية مشفرة برمز"
+      ],
+      "perms": "إدارة الملفات للتنظيم والخزنة فقط.",
+      "log": [
+        "ضمن خطة التطوير القادمة."
+      ]
+    },
+    "en": {
+      "catName": "Files",
+      "name": "Files & Vault",
+      "sub": "Organize files, remove duplicates & vault",
+      "desc": "Tidy file manager to browse documents, clean duplicates, and lock sensitive papers with a PIN.",
+      "features": [
+        "Open docs, archives and media",
+        "Detect duplicate files",
+        "PIN-protected private vault"
+      ],
+      "perms": "File access strictly for browsing and vault.",
+      "log": [
+        "Planned for upcoming release."
+      ]
+    }
+  },
+  {
+    "id": "daily-ledger",
+    "cat": "daily",
+    "status": "soon",
+    "version": "1.0.0",
+    "minAndroid": "8.0+",
+    "sizeAr": "قريباً",
+    "sizeEn": "Soon",
+    "iconAr": "د",
+    "iconEn": "L",
+    "downloadUrl": "",
+    "sha256": "",
+    "grad": "linear-gradient(135deg,#059669,#0891b2)",
+    "tint": "rgba(16, 185, 129, 0.16)",
+    "tintStrong": "rgba(16, 185, 129, 0.24)",
+    "borderCol": "rgba(16, 185, 129, 0.44)",
+    "glow": "rgba(16, 185, 129, 0.34)",
+    "ar": {
+      "catName": "يومية",
+      "name": "دفتر الديون والجمعيات",
+      "sub": "الراتب، الديون والمصاريف الشهرية",
+      "desc": "منظم يومي بسيط لتسجيل الديون والجمعيات ومراقبة المصاريف مع نسخة احتياطية مشفّرة.",
+      "features": [
+        "متابعة الديون ومواعيد السداد",
+        "إدارة الجمعيات الشهرية",
+        "نسخة احتياطية مشفرة بملف واحد"
+      ],
+      "perms": "لا يتطلب أذونات حساسة.",
+      "log": [
+        "ضمن خطة التطبيقات اليومية."
+      ]
+    },
+    "en": {
+      "catName": "Daily",
+      "name": "Daily Ledger",
+      "sub": "Debts, savings groups & monthly budget",
+      "desc": "Simple organizer for debts, group savings, and monthly expenses with encrypted backup.",
+      "features": [
+        "Debt tracker with due dates",
+        "Group savings schedule",
+        "Encrypted single-file backup"
+      ],
+      "perms": "No sensitive permissions required.",
+      "log": [
+        "Planned in daily utilities lineup."
+      ]
+    }
+  }
+]
