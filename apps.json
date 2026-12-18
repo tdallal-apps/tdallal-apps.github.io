@@ -147,13 +147,13 @@
     "id": "daily-ledger",
     "cat": "daily",
     "status": "available",
-    "version": "1.0.0",
+    "version": "2.0.0",
     "minAndroid": "8.0+",
-    "sizeAr": "1.01 MB",
-    "sizeEn": "1.01 MB",
+    "sizeAr": "2.84 MB",
+    "sizeEn": "2.84 MB",
     "iconAr": "ح",
     "iconEn": "H",
-    "downloadUrl": "https://github.com/tdallal-apps/tdallal-apps.github.io/releases/download/hisabati-v1.0.0/default.apk",
+    "downloadUrl": "https://github.com/tdallal-apps/tdallal-apps.github.io/releases/download/hisabati-v2.0.0/hisabati-2.0.0.apk",
     "sha256": "",
     "grad": "linear-gradient(135deg,#2A1E4D,#5A3B8C)",
     "tint": "rgba(90, 59, 140, 0.2)",
@@ -163,33 +163,35 @@
     "ar": {
       "catName": "يومية",
       "name": "حساباتي",
-      "sub": "الديون، قاصتي، الباقات والجمعيات",
-      "desc": "تطبيق عربي مرتب لإدارة الديون (أطلبه / يطلبني)، قاصتي وخطة تقسيم الفلوس 50/30/20، الباقات الشهرية، الجمعيات، والمصاريف اليومية مع تصدير بطاقات كشف الحساب.",
+      "sub": "الديون، شكد يكلّف، قاصتي والتزاماتي",
+      "desc": "تطبيق أندرويد مستقل ومرتب لإدارة الديون (أطلبه / يطلبني)، حاسبة التكلفة وقوائم المسواگ والبناء (شكد يكلّف؟)، قاصتي وتقسيم الفلوس 50/30/20، الباقات والجمعيات مع قفل برمز سري ونسخة احتياطية JSON.",
       "features": [
-        "متابعة الديون (أطلبه / يطلبني) وحالة مسدّد / متبقي",
-        "قاصتي لحفظ الفلوس وتقسيم أي مبلغ على قاعدة 50/30/20",
-        "إدارة الباقات الشهرية، الجمعيات، والمصاريف اليومية",
-        "تصدير بطاقة كشف حساب كصورة PNG أو PDF ونسخة احتياطية JSON"
+        "متابعة الديون (أطلبه / يطلبني) وحالة مسدّد / متبقي مع تنبيهات المواعيد",
+        "قسم شكد يكلّف؟ لحساب التكلفة والقياسات مع قوائم المسواگ والأكل والبناء والمقاولات",
+        "قاصتي لحفظ الفلوس، تقسيم 50/30/20، والملخص الشهري بالرسم البياني",
+        "تطبيق أندرويد مستقل وسلس مع قفل برمز سري، دعم العربية/الإنجليزية، وتصدير بطاقات PNG/PDF"
       ],
       "perms": "لا يتطلب أذونات حساسة.",
       "log": [
-        "الإصدار الأول 1.0.0 متاح للتحميل المباشر."
+        "الإصدار 2.0.0: نسخة أندرويد مستقلة وسريعة بتوقيع رسمي، قسم شكد يكلّف؟، قفل برمز سري، رسم بياني شهري، وشاشة بداية متحركة.",
+        "الإصدار 1.0.0: الإصدار الأول."
       ]
     },
     "en": {
       "catName": "Daily",
       "name": "Hisabati",
-      "sub": "Debts, savings vault, bundles & groups",
-      "desc": "Clean Arabic money organizer for debts, real savings vault with 50/30/20 budgeting, monthly mobile bundles, group savings, and daily expenses with PNG/PDF statement cards.",
+      "sub": "Debts, cost planner, vault & bills",
+      "desc": "Standalone Android money organizer for debts, cost & shopping/construction planning, savings vault with 50/30/20 budgeting, monthly bundles, group savings, PIN lock, and PNG/PDF statement cards.",
       "features": [
-        "Track debts with partial payment history",
-        "Real savings vault and custom 50/30/20 budget splitter",
-        "Monthly bundles, group savings, and daily expenses",
-        "Export statement cards as PNG or PDF plus JSON backup"
+        "Track debts with payment status and upcoming due alerts",
+        "Cost calculator with grocery and construction item lists",
+        "Real savings vault, 50/30/20 splitter, and monthly chart",
+        "Standalone Android app with PIN lock, Arabic/English UI, and PNG/PDF export"
       ],
       "perms": "No sensitive permissions required.",
       "log": [
-        "Initial release v1.0.0 available for download."
+        "v2.0.0: Official signed standalone Android build with cost planner, PIN lock, monthly chart, and animated splash screen.",
+        "v1.0.0: Initial release."
       ]
     }
   }
