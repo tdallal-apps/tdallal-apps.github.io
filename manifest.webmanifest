@@ -1,17 +1,10 @@
 {
-  "name": "تدلّل آبس",
-  "short_name": "تدلّل آبس",
-  "description": "متجر تطبيقات أندرويد عربية عملية وخفيفة بدون إعلانات.",
+  "name": "حساباتي — تدلّل آبس",
+  "short_name": "حساباتي",
   "start_url": "./",
   "display": "standalone",
-  "background_color": "#070a12",
-  "theme_color": "#070a12",
-  "icons": [
-    {
-      "src": "favicon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any"
-    }
-  ]
+  "background_color": "#0c1020",
+  "theme_color": "#0c1020",
+  "lang": "ar",
+  "dir": "rtl"
 }

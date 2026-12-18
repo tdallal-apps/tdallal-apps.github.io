@@ -1,1242 +1,1186 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl" data-theme="dark" data-motion="on">
+<html lang="ar" dir="rtl" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self' data:; connect-src 'self' https:; manifest-src 'self'; worker-src 'self'; base-uri 'self'; form-action 'none'; object-src 'none';" />
-  <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <meta name="theme-color" content="#070a12" />
-  <title>تدلّل آبس — متجر تطبيقات أندرويد</title>
-  <meta name="description" content="تدلّل آبس: متجر تطبيقات أندرويد عربية عملية، خفيفة وسريعة، بدون إعلانات أو تحويلات مزعجة." />
-  <meta property="og:title" content="تدلّل آبس — Tdallal Apps" />
-  <meta property="og:description" content="متجر تطبيقات أندرويد عملية، خفيفة، وآمنة بتحميل مباشر بدون إعلانات." />
-  <meta property="og:type" content="website" />
-  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self' data:; base-uri 'self'; form-action 'none'; object-src 'none';" />
+  <meta name="theme-color" id="metaThemeColor" content="#0c1020" />
   <link rel="manifest" href="manifest.webmanifest" />
+  <title>حساباتي 2.0 — تدلّل آبس</title>
   <style>
     :root {
       --bg: #eef2f8;
-      --glass: rgba(255, 255, 255, 0.78);
-      --glass-strong: rgba(255, 255, 255, 0.95);
-      --glass-pop: rgba(255, 255, 255, 0.66);
-      --glass-soft: rgba(255, 255, 255, 0.60);
-      --border: rgba(15, 23, 42, 0.10);
-      --border-shine: rgba(255, 255, 255, 0.88);
+      --surface: #ffffff;
+      --surface-soft: rgba(20, 30, 48, 0.055);
+      --hero-bg: linear-gradient(135deg, #141E30 0%, #263c5e 56%, #35577D 100%);
+      --hero-violet: linear-gradient(135deg, #2A1E4D 0%, #5A3B8C 60%, #35577D 100%);
+      --hero-amber: linear-gradient(135deg, #3b2a14 0%, #5e3f16 58%, #2A1E4D 100%);
+      --hero-text: #f8fafc;
+      --border: rgba(20, 30, 48, 0.11);
       --text: #0f172a;
       --muted: #475569;
       --muted-2: #64748b;
-      --accent: #2563eb;
-      --accent-soft: rgba(37, 99, 235, 0.12);
-      --accent-text: #1d4ed8;
+      --primary: #5A3B8C;
+      --primary-soft: rgba(90, 59, 140, 0.12);
+      --amber: #c97f04;
+      --amber-soft: rgba(244, 166, 42, 0.16);
       --green: #059669;
-      --green-soft: rgba(16, 185, 129, 0.14);
-      --amber: #b45309;
-      --amber-soft: rgba(245, 158, 11, 0.16);
-      --rose: #e11d48;
-      --rose-soft: rgba(225, 29, 72, 0.14);
-      --purple: #7c3aed;
-      --orb-red: rgba(244, 63, 94, 0.22);
-      --orb-green: rgba(16, 185, 129, 0.20);
-      --orb-purple: rgba(139, 92, 246, 0.22);
-      --shadow: 0 8px 26px rgba(15, 23, 42, 0.08);
-      --blur: 10px;
-      --radius: 16px;
+      --green-soft: rgba(5, 150, 105, 0.12);
+      --rose: #dc2626;
+      --rose-soft: rgba(220, 38, 38, 0.11);
+      --dock-bg: #ffffff;
+      --r-lg: 22px;
+      --r-md: 16px;
     }
 
     html[data-theme="dark"] {
-      --bg: #070a12;
-      --glass: rgba(18, 24, 40, 0.72);
-      --glass-strong: rgba(14, 19, 32, 0.95);
-      --glass-pop: rgba(18, 25, 44, 0.56);
-      --glass-soft: rgba(255, 255, 255, 0.07);
-      --border: rgba(255, 255, 255, 0.11);
-      --border-shine: rgba(255, 255, 255, 0.20);
-      --text: #f1f5f9;
-      --muted: #cbd5e1;
-      --muted-2: #94a3b8;
-      --accent: #60a5fa;
-      --accent-soft: rgba(96, 165, 250, 0.16);
-      --accent-text: #93c5fd;
+      --bg: #0c1020;
+      --surface: #161b2e;
+      --surface-soft: rgba(201, 194, 227, 0.08);
+      --border: rgba(201, 194, 227, 0.14);
+      --text: #f3f1fb;
+      --muted: #b7b1d4;
+      --muted-2: #8a83aa;
+      --primary: #8B7CC7;
+      --primary-soft: rgba(139, 124, 199, 0.18);
+      --amber: #F4A62A;
+      --amber-soft: rgba(244, 166, 42, 0.15);
       --green: #34d399;
-      --green-soft: rgba(52, 211, 153, 0.16);
-      --amber: #fbbf24;
-      --amber-soft: rgba(251, 191, 36, 0.16);
+      --green-soft: rgba(52, 211, 153, 0.14);
       --rose: #fb7185;
-      --rose-soft: rgba(251, 113, 133, 0.18);
-      --purple: #a78bfa;
-      --orb-red: rgba(244, 63, 94, 0.25);
-      --orb-green: rgba(16, 185, 129, 0.21);
-      --orb-purple: rgba(139, 92, 246, 0.27);
-      --shadow: 0 10px 30px rgba(0, 0, 0, 0.36);
+      --rose-soft: rgba(251, 113, 133, 0.14);
+      --dock-bg: #13182a;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
-    html, body { width: 100%; max-width: 100%; overflow-x: clip; scroll-behavior: smooth; }
-    body {
-      font-family: system-ui, -apple-system, "Segoe UI", Tahoma, "Noto Sans Arabic", sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.46;
-      min-height: 100vh;
-      position: relative;
-      transition: background 0.22s ease, color 0.22s ease;
+    *, *::before, *::after { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+    html, body {
+      margin: 0; padding: 0; width: 100%; min-height: 100%; overflow-x: clip;
+      background: var(--bg); color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Tahoma", "Noto Sans Arabic", sans-serif;
+      -webkit-font-smoothing: antialiased;
     }
-    body.modal-open { overflow: hidden; touch-action: none; }
-    button { font: inherit; color: inherit; background: none; border: none; cursor: pointer; outline: none; }
-    button:focus-visible, a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-    a { color: inherit; text-decoration: none; }
+    body.modal-open { overflow: hidden; }
+    button, input, select, textarea { font-family: inherit; color: inherit; }
 
-    /* Splash Entrance with Animated Store-Bag Logo */
-    .splash {
-      position: fixed; inset: 0; z-index: 150;
-      display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px;
-      background: var(--bg);
-      transition: opacity 0.35s ease, visibility 0.35s ease;
-    }
-    .splash.done { opacity: 0; visibility: hidden; pointer-events: none; }
-    .splash-logo {
-      width: 72px; height: 72px;
-      filter: drop-shadow(0 12px 28px rgba(124, 58, 237, 0.44));
-      animation: logoPop 0.68s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-    }
-    .splash-logo .draw { stroke-dasharray: 140; stroke-dashoffset: 140; animation: drawStroke 0.72s ease 0.08s forwards; }
-    .splash-title {
-      font-size: 1.15rem; font-weight: 900;
-      background: linear-gradient(110deg, #3b82f6, #8b5cf6, #ec4899, #10b981);
-      -webkit-background-clip: text; background-clip: text; color: transparent;
-      opacity: 0; transform: translateY(8px);
-      animation: titleIn 0.42s ease 0.24s forwards;
-    }
-    @keyframes logoPop { 0% { opacity: 0; transform: scale(0.76) rotate(-7deg); } 70% { opacity: 1; transform: scale(1.05) rotate(1.5deg); } 100% { opacity: 1; transform: scale(1) rotate(0); } }
-    @keyframes drawStroke { to { stroke-dashoffset: 0; } }
-    @keyframes titleIn { to { opacity: 1; transform: translateY(0); } }
-
-    /* Ambient Background Orbs */
-    .ambient-bg { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
-    .orb { position: absolute; border-radius: 50%; filter: blur(64px); will-change: transform; opacity: 0.9; }
-    .orb-red { width: 240px; height: 240px; background: var(--orb-red); top: -50px; inset-inline-start: -60px; animation: driftRed 22s ease-in-out infinite alternate; }
-    .orb-green { width: 260px; height: 260px; background: var(--orb-green); bottom: 8%; inset-inline-start: -70px; animation: driftGreen 26s ease-in-out infinite alternate; }
-    .orb-purple { width: 280px; height: 280px; background: var(--orb-purple); top: 20%; inset-inline-end: -85px; animation: driftPurple 20s ease-in-out infinite alternate; }
-    @keyframes driftRed { 0% { transform: translate3d(0,0,0) scale(1); } 50% { transform: translate3d(38px,46px,0) scale(1.07); } 100% { transform: translate3d(14px,90px,0) scale(0.95); } }
-    @keyframes driftGreen { 0% { transform: translate3d(0,0,0) scale(1); } 50% { transform: translate3d(52px,-36px,0) scale(1.06); } 100% { transform: translate3d(18px,-80px,0) scale(0.96); } }
-    @keyframes driftPurple { 0% { transform: translate3d(0,0,0) scale(1); } 50% { transform: translate3d(-40px,54px,0) scale(1.09); } 100% { transform: translate3d(-20px,-28px,0) scale(0.95); } }
-    html[data-motion="off"] .orb { animation: none !important; opacity: 0.5; }
-    @media (prefers-reduced-motion: reduce) {
-      .orb, .splash-logo, .splash-logo .draw, .splash-title, .app-row { animation: none !important; transition: none !important; opacity: 1 !important; transform: none !important; stroke-dashoffset: 0 !important; }
+    .app {
+      width: 100%; max-width: 492px; min-height: 100vh; margin: 0 auto;
+      padding: 10px 13px calc(102px + env(safe-area-inset-bottom, 0px));
+      display: flex; flex-direction: column; gap: 12px;
     }
 
-    .header, .net-bar, .main, footer { position: relative; z-index: 2; width: 100%; max-width: 100%; }
-
-    .net-bar {
-      display: none; align-items: center; justify-content: center; gap: 7px;
-      padding: 6px 12px; font-size: 0.69rem; font-weight: 700;
-      background: var(--rose-soft); color: var(--rose);
-      border-bottom: 1px solid rgba(244, 63, 94, 0.25);
+    /* Non-overlapping Topbar (safe down to 320px!) */
+    .topbar {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto;
+      align-items: center;
+      gap: 8px;
+      padding: 2px 0;
     }
-    .net-bar.show { display: flex; }
-    .net-bar.online { background: var(--green-soft); color: var(--green); border-bottom-color: rgba(16, 185, 129, 0.25); }
-
-    /* Sticky Glass Header */
-    .header {
-      position: sticky; top: 0; z-index: 40;
-      background: var(--bg);
-      background-image: linear-gradient(180deg, rgba(11, 16, 32, 0.98) 0%, rgba(11, 16, 32, 0.94) 100%);
-      border-bottom: 1px solid var(--border);
-      box-shadow: 0 10px 24px -18px rgba(0, 0, 0, 0.72);
+    .brand { display: flex; align-items: center; gap: 8px; min-width: 0; overflow: hidden; }
+    .brand-logo {
+      width: 36px; height: 36px; border-radius: 11px; flex-shrink: 0;
+      background: linear-gradient(135deg, #2A1E4D, #5A3B8C 60%, #35577D);
+      display: flex; align-items: center; justify-content: center; color: #F4A62A;
     }
-    html[data-theme="light"] .header {
-      background-image: linear-gradient(180deg, rgba(244, 246, 251, 0.98) 0%, rgba(244, 246, 251, 0.95) 100%);
-      box-shadow: 0 10px 22px -18px rgba(15, 23, 42, 0.25);
+    .brand-txt { min-width: 0; overflow: hidden; }
+    .brand-title {
+      font-size: 0.96rem; font-weight: 800;
+      display: flex; align-items: center; gap: 5px;
+      white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
     }
-    .header .spotlight-wrap {
-      max-width: 1080px; margin: 0 auto;
-      padding: 2px 12px 10px;
-      margin-bottom: 0;
+    .ver-pill {
+      font-size: 0.58rem; font-weight: 800; padding: 1px 6px; border-radius: 999px;
+      background: var(--amber-soft); color: var(--amber); border: 1px solid rgba(244,166,42,0.35);
+      flex-shrink: 0;
     }
-    .header-inner {
-      max-width: 1080px; margin: 0 auto;
-      padding: 8px 12px;
-      display: flex; align-items: center; flex-wrap: wrap; gap: 8px;
-    }
-    .brand { display: inline-flex; align-items: center; gap: 7px; font-weight: 800; font-size: 0.94rem; white-space: nowrap; flex-shrink: 0; }
-    .brand svg { width: 30px; height: 30px; display: block; flex-shrink: 0; }
-    .hdr-actions { display: inline-flex; align-items: center; gap: 5px; margin-inline-start: auto; flex-shrink: 0; }
-    .hdr-btn {
-      height: 31px; min-width: 31px; padding: 0 9px;
-      border-radius: 999px; border: 1px solid var(--border);
-      background: var(--glass-soft); color: var(--text);
-      font-size: 0.7rem; font-weight: 700;
-      display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
-      transition: transform 0.12s ease, background 0.15s ease, border-color 0.15s ease;
-    }
-    .hdr-btn:active { transform: scale(0.92); }
-    @media (hover: hover) and (pointer: fine) {
-      .hdr-btn:hover { border-color: var(--accent); background: var(--accent-soft); }
-    }
-
-    /* Search + Anchored Translucent Filter Popover */
-    .search-row {
-      width: 100%; flex: 1 1 100%;
-      display: flex; align-items: center; gap: 7px;
-      min-width: 0; position: relative;
-    }
-    .search-wrap { flex: 1; position: relative; min-width: 0; }
-    .search-wrap input {
-      width: 100%; height: 36px;
-      padding-inline: 34px 32px;
-      border-radius: 999px; border: 1px solid var(--border);
-      background: var(--glass-soft); color: var(--text);
-      font-size: 0.8rem; outline: none;
-      -webkit-appearance: none; appearance: none;
-      transition: border-color 0.18s ease, background 0.18s ease;
-    }
-    .search-wrap input::-webkit-search-cancel-button { display: none; }
-    .search-wrap input::placeholder { color: var(--muted-2); }
-    .search-wrap input:focus { border-color: var(--accent); background: var(--glass); }
-    .search-icon { position: absolute; inset-inline-start: 11px; top: 50%; transform: translateY(-50%); width: 14px; height: 14px; color: var(--muted-2); pointer-events: none; }
-    .search-clear {
-      position: absolute; inset-inline-end: 6px; top: 50%; transform: translateY(-50%);
-      width: 24px; height: 24px; border-radius: 50%;
-      display: none; align-items: center; justify-content: center;
-      font-size: 0.7rem; color: var(--muted-2); background: var(--glass-soft);
-    }
-    .search-clear.show { display: inline-flex; }
-
-    .filter-anchor { position: relative; flex-shrink: 0; }
-    .filter-trigger {
-      height: 36px; padding: 0 11px;
-      border-radius: 999px;
-      background: var(--glass-soft);
-      backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
-      border: 1px solid var(--border);
-      color: var(--text);
-      font-size: 0.72rem; font-weight: 800;
-      display: inline-flex; align-items: center; gap: 5px;
-      white-space: nowrap;
-      transition: transform 0.12s ease, border-color 0.15s ease, background 0.15s ease;
-    }
-    .filter-trigger svg { width: 14px; height: 14px; color: var(--accent-text); }
-    .filter-trigger:active { transform: scale(0.95); }
-    .filter-trigger.has-active, .filter-trigger.open {
-      border-color: var(--accent);
-      background: var(--accent-soft);
-      color: var(--accent-text);
-    }
-    .filter-badge {
-      width: 16px; height: 16px; border-radius: 50%;
-      background: var(--accent); color: #fff;
-      font-size: 0.6rem; font-weight: 900;
+    .brand-sub { font-size: 0.65rem; color: var(--muted-2); font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .top-actions { display: flex; align-items: center; gap: 4px; flex-shrink: 0; }
+    .ico-btn {
+      width: 34px; height: 34px; border-radius: 10px;
+      border: 1px solid var(--border); background: var(--surface);
       display: inline-flex; align-items: center; justify-content: center;
+      cursor: pointer; color: var(--muted); font-size: 0.7rem; font-weight: 800;
+      flex-shrink: 0; padding: 0;
+    }
+    .ico-btn:active { transform: scale(0.92); }
+    svg.ico { width: 19px; height: 19px; flex-shrink: 0; }
+    svg.ico-sm { width: 15px; height: 15px; flex-shrink: 0; }
+
+    .view { display: none; flex-direction: column; gap: 11px; }
+    .view.active { display: flex; }
+
+    /* Hero */
+    .hero {
+      border-radius: var(--r-lg); padding: 16px 15px;
+      background: var(--hero-bg); color: var(--hero-text);
+      border: 1px solid rgba(255,255,255,0.14);
+    }
+    .hero.violet { background: var(--hero-violet); }
+    .hero.amber-g { background: var(--hero-amber); }
+    .hero-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .hero-label { font-size: 0.76rem; color: rgba(241,245,249,0.85); font-weight: 700; }
+    .hero-badge { font-size: 0.66rem; font-weight: 800; padding: 2px 9px; border-radius: 999px; background: rgba(255,255,255,0.16); color: #fff; }
+    .hero-badge.ok { background: rgba(52,211,153,0.22); color: #6ee7b7; }
+    .hero-badge.warn { background: rgba(251,113,133,0.22); color: #fda4af; }
+    .hero-value { font-size: 1.65rem; font-weight: 900; margin: 5px 0 10px; }
+    .hero-split { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+    .split-box { padding: 8px 10px; border-radius: 12px; background: rgba(255,255,255,0.09); }
+    .split-box small { display: block; font-size: 0.66rem; color: rgba(241,245,249,0.78); margin-bottom: 2px; }
+    .split-box strong { font-size: 0.88rem; font-weight: 800; }
+    .hero-actions { display: flex; gap: 7px; margin-top: 11px; flex-wrap: wrap; }
+    .hero-btn {
+      flex: 1; min-width: 105px; border: 1px solid rgba(255,255,255,0.22);
+      background: rgba(255,255,255,0.12); color: #fff; border-radius: 11px;
+      padding: 9px 10px; font-size: 0.77rem; font-weight: 800; cursor: pointer;
+      display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+    }
+    .hero-btn.amber { background: #F4A62A; color: #1a1204; border-color: #F4A62A; }
+    .hero-btn.light { background: #fff; color: #141E30; border-color: #fff; }
+    .hero-cash-row { display: flex; gap: 7px; margin-top: 10px; }
+    .hero-pill-btn {
+      flex: 1; display: inline-flex; align-items: center; justify-content: center; gap: 5px;
+      padding: 7px 10px; border-radius: 999px;
+      background: rgba(255,255,255,0.14); border: 1px solid rgba(255,255,255,0.22);
+      color: #f8fafc; font-size: 0.73rem; font-weight: 800; cursor: pointer;
+    }
+    .hero-pill-btn.gold { background: rgba(244,166,42,0.92); color: #1a1204; border-color: #F4A62A; }
+
+    /* Cards & Grids */
+    .card { border: 1px solid var(--border); background: var(--surface); border-radius: var(--r-md); padding: 12px; }
+    .grid-2x2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .tile-card {
+      border: 1px solid var(--border); background: var(--surface); border-radius: 16px;
+      padding: 12px 11px; display: flex; flex-direction: column; align-items: flex-start;
+      gap: 5px; text-align: start; cursor: pointer;
+    }
+    .tile-card:active { transform: scale(0.97); }
+    .tile-card.amber { border-color: rgba(244,166,42,0.4); background: linear-gradient(155deg, rgba(244,166,42,0.12), var(--surface) 60%); }
+    .tile-ico { width: 34px; height: 34px; border-radius: 10px; display: flex; align-items: center; justify-content: center; background: var(--primary-soft); color: var(--primary); }
+    .tile-card.amber .tile-ico { background: var(--amber-soft); color: var(--amber); }
+    .tile-card.green .tile-ico { background: var(--green-soft); color: var(--green); }
+    .tile-card.rose .tile-ico { background: var(--rose-soft); color: var(--rose); }
+    .tile-title { font-size: 0.88rem; font-weight: 800; color: var(--text); }
+    .tile-sub { font-size: 0.69rem; color: var(--muted-2); font-weight: 600; line-height: 1.3; }
+
+    .quick-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+    .quick-btn {
+      border: 1px solid var(--border); background: var(--surface); border-radius: 12px;
+      padding: 9px 5px; font-size: 0.72rem; font-weight: 800; color: var(--text);
+      cursor: pointer; display: inline-flex; align-items: center; justify-content: center;
+      gap: 3px; white-space: nowrap;
     }
 
-    /* Compact Translucent Popover Anchored directly under Filter Button */
-    .filter-popover {
-      position: absolute;
-      top: calc(100% + 8px);
-      inset-inline-end: 0;
-      width: min(264px, calc(100vw - 24px));
-      padding: 11px 12px;
-      border-radius: 16px;
-      background: var(--glass-pop);
-      backdrop-filter: blur(22px) saturate(170%);
-      -webkit-backdrop-filter: blur(22px) saturate(170%);
-      border: 1px solid var(--border-shine);
-      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.32);
-      z-index: 75;
-      opacity: 0;
-      transform: translateY(-6px) scale(0.96);
-      transform-origin: top center;
-      pointer-events: none;
-      transition: opacity 0.18s ease, transform 0.18s cubic-bezier(0.22, 1, 0.36, 1);
+    .row-card {
+      border: 1px solid var(--border); background: var(--surface); border-radius: 15px;
+      padding: 10px 11px; display: flex; align-items: center; gap: 9px;
     }
-    .filter-popover.open {
-      opacity: 1;
-      transform: translateY(0) scale(1);
-      pointer-events: auto;
-    }
-    .fp-head {
-      display: flex; align-items: center; justify-content: space-between;
-      margin-bottom: 8px; padding-bottom: 6px;
-      border-bottom: 1px solid var(--border);
-      font-size: 0.72rem; font-weight: 800;
-    }
-    .fp-reset { font-size: 0.65rem; font-weight: 700; color: var(--accent-text); }
-    .fp-group { margin-bottom: 8px; }
-    .fp-group:last-child { margin-bottom: 0; }
-    .fp-label { font-size: 0.64rem; font-weight: 700; color: var(--muted-2); margin-bottom: 5px; }
-    .fp-grid { display: flex; flex-wrap: wrap; gap: 5px; }
-    .fp-opt {
-      padding: 4px 9px; border-radius: 999px;
-      font-size: 0.67rem; font-weight: 700;
-      background: var(--glass-soft);
-      border: 1px solid var(--border);
-      color: var(--text);
-      transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
-    }
-    .fp-opt.active {
-      background: linear-gradient(125deg, #2563eb, #7c3aed);
-      color: #fff; border-color: transparent;
-    }
+    .row-card.click { cursor: pointer; }
+    .row-main { flex: 1; min-width: 0; }
+    .row-title { font-size: 0.85rem; font-weight: 800; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .row-sub { font-size: 0.71rem; color: var(--muted-2); margin-top: 2px; }
+    .row-end { display: flex; flex-direction: column; align-items: flex-end; gap: 3px; flex-shrink: 0; }
+    .row-amt { font-size: 0.84rem; font-weight: 800; }
+    .row-amt.in { color: var(--green); }
+    .row-amt.out { color: var(--rose); }
+    .row-amt.amber { color: var(--amber); }
 
-    @media (min-width: 680px) {
-      .header-inner { flex-wrap: nowrap; padding: 9px 16px; }
-      .search-row { flex: 1; max-width: 440px; order: 2; margin-inline-start: auto; }
-      .hdr-actions { order: 3; margin-inline-start: 0; }
+    .avatar {
+      width: 36px; height: 36px; border-radius: 11px; flex-shrink: 0;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 900; font-size: 0.88rem;
+      background: var(--primary-soft); color: var(--primary);
     }
+    .avatar.in { background: var(--green-soft); color: var(--green); }
+    .avatar.out { background: var(--rose-soft); color: var(--rose); }
 
-    /* Main Container */
-    .main { max-width: 1080px; margin: 0 auto; padding: 12px 12px 26px; }
-    @media (min-width: 640px) { .main { padding: 14px 16px 32px; } }
+    .status-tag { font-size: 0.65rem; font-weight: 800; padding: 2px 8px; border-radius: 999px; background: var(--surface-soft); color: var(--muted); }
+    .status-tag.ok { background: var(--green-soft); color: var(--green); }
+    .status-tag.warn { background: var(--amber-soft); color: var(--amber); }
 
-    /* Fixed-Height Vertical Slide-Up Spotlight Card */
-    .spotlight-wrap { margin-bottom: 12px; }
-    .spotlight {
-      position: relative; overflow: hidden;
-      border-radius: 18px; height: 88px;
-      background:
-        linear-gradient(125deg, var(--spot-tint, rgba(59, 130, 246, 0.26)), rgba(139, 92, 246, 0.22) 60%, rgba(16, 185, 129, 0.16)),
-        var(--glass);
-      backdrop-filter: blur(var(--blur)) saturate(135%);
-      -webkit-backdrop-filter: blur(var(--blur)) saturate(135%);
-      border: 1px solid var(--border-shine);
-      box-shadow: var(--shadow);
-      cursor: pointer;
-      transition: background 0.45s ease, border-color 0.25s ease;
+    /* Mode cards in Cost Hub (3 cleanly separated modes!) */
+    .mode-card {
+      border: 1px solid var(--border); background: var(--surface); border-radius: 18px;
+      padding: 14px 13px; display: flex; align-items: center; gap: 12px;
+      text-align: start; cursor: pointer; width: 100%;
     }
-    .spot-slide {
-      position: absolute; inset: 0; padding: 12px 14px;
-      display: flex; align-items: center; gap: 11px; min-width: 0;
-      transform: translate3d(0, 0, 0); opacity: 1;
-      transition: transform 0.54s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.48s ease;
-      will-change: transform, opacity;
-    }
-    .spot-slide.enter-from-bottom { transform: translate3d(0, 100%, 0); opacity: 0; }
-    .spot-slide.exit-to-top { transform: translate3d(0, -100%, 0); opacity: 0; }
-    .spotlight-icon {
-      width: 44px; height: 44px; border-radius: 12px; color: #fff;
-      display: grid; place-items: center; font-size: 1.2rem; font-weight: 900; flex-shrink: 0;
-      border: 1px solid rgba(255, 255, 255, 0.32);
-      box-shadow: 0 6px 16px var(--spot-glow, rgba(79, 70, 229, 0.35));
-    }
-    .spotlight-body { flex: 1; min-width: 0; }
-    .spotlight-kicker {
+    .mode-card.amber { border-color: rgba(244,166,42,0.42); background: linear-gradient(135deg, rgba(244,166,42,0.13), var(--surface) 58%); }
+    .mode-card.green { border-color: rgba(52,211,153,0.36); background: linear-gradient(135deg, rgba(52,211,153,0.12), var(--surface) 58%); }
+    .mode-card.violet { border-color: rgba(139,124,199,0.38); background: linear-gradient(135deg, rgba(139,124,199,0.13), var(--surface) 58%); }
+    .mode-ico { width: 44px; height: 44px; border-radius: 13px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; background: var(--amber-soft); color: var(--amber); }
+    .mode-card.green .mode-ico { background: var(--green-soft); color: var(--green); }
+    .mode-card.violet .mode-ico { background: var(--primary-soft); color: var(--primary); }
+    .mode-body { flex: 1; min-width: 0; }
+    .mode-title { font-size: 0.94rem; font-weight: 800; margin-bottom: 2px; }
+    .mode-sub { font-size: 0.72rem; color: var(--muted); line-height: 1.35; }
+
+    /* Headers & Back */
+    .page-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .page-title { font-size: 1rem; font-weight: 800; }
+    .subbar { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .back-pill {
       display: inline-flex; align-items: center; gap: 5px;
-      font-size: 0.62rem; font-weight: 800; color: var(--accent-text);
-      background: var(--accent-soft); padding: 1px 7px; border-radius: 999px; margin-bottom: 3px;
+      padding: 6px 11px; border-radius: 11px;
+      border: 1px solid var(--border); background: var(--surface);
+      font-size: 0.75rem; font-weight: 800; cursor: pointer;
     }
-    .spotlight h1 { font-size: 0.88rem; font-weight: 800; line-height: 1.25; color: var(--text); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .spotlight p { font-size: 0.69rem; color: var(--muted); line-height: 1.3; margin-top: 2px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .spotlight-cta { padding: 6px 12px; border-radius: 999px; background: var(--text); color: var(--bg); font-size: 0.69rem; font-weight: 800; white-space: nowrap; flex-shrink: 0; }
-    .spot-dots { display: flex; align-items: center; justify-content: center; gap: 6px; margin-top: 8px; }
-    .spot-dot { width: 6px; height: 6px; border-radius: 999px; background: var(--muted-2); opacity: 0.38; transition: width 0.25s ease, opacity 0.25s ease, background 0.25s ease; }
-    .spot-dot.active { width: 18px; opacity: 1; background: var(--accent); }
+    .sec-head { display: flex; align-items: center; justify-content: space-between; font-size: 0.78rem; font-weight: 800; color: var(--muted); padding: 0 2px; }
 
-    /* Active Filter Chip Bar */
-    .active-filters { display: none; align-items: center; flex-wrap: wrap; gap: 6px; margin-bottom: 10px; }
-    .active-filters.show { display: flex; }
-    .af-chip {
-      display: inline-flex; align-items: center; gap: 5px;
-      padding: 4px 10px; border-radius: 999px; font-size: 0.67rem; font-weight: 700;
-      background: var(--accent-soft); color: var(--accent-text);
-      border: 1px solid rgba(96, 165, 250, 0.28);
+    /* Buttons & Inputs */
+    .btn-add-sm {
+      border: 1px solid rgba(139,124,199,0.4); background: var(--primary-soft); color: var(--primary);
+      border-radius: 11px; padding: 6px 10px; font-size: 0.73rem; font-weight: 800; cursor: pointer;
+      display: inline-flex; align-items: center; gap: 4px;
     }
+    .btn-add-sm.amber { border-color: rgba(244,166,42,0.45); background: var(--amber-soft); color: var(--amber); }
+    .btn-primary {
+      width: 100%; border: 0; border-radius: 13px; padding: 11px;
+      background: linear-gradient(135deg, #5A3B8C, #35577D); color: #fff;
+      font-size: 0.85rem; font-weight: 800; cursor: pointer;
+    }
+    .btn-primary.amber { background: #F4A62A; color: #1a1204; }
+    .btn-danger {
+      width: 100%; border: 1px solid rgba(251,113,133,0.4); border-radius: 12px; padding: 9px;
+      background: var(--rose-soft); color: var(--rose); font-size: 0.79rem; font-weight: 800; cursor: pointer;
+    }
+    .btn-ghost {
+      width: 100%; border: 1px solid var(--border); border-radius: 12px; padding: 10px;
+      background: var(--surface-soft); color: var(--text); font-size: 0.79rem; font-weight: 800; cursor: pointer;
+    }
+    .mini-btn {
+      border: 1px solid var(--border); background: var(--surface-soft);
+      border-radius: 9px; padding: 4px 8px; font-size: 0.7rem; font-weight: 800; cursor: pointer;
+    }
+    .field { display: flex; flex-direction: column; gap: 4px; margin-bottom: 9px; }
+    .field label { font-size: 0.74rem; font-weight: 700; color: var(--muted); }
+    .input, .select {
+      width: 100%; border: 1px solid var(--border); background: var(--surface-soft);
+      border-radius: 11px; padding: 9px 10px; font-size: 0.84rem; outline: none;
+    }
+    .select option { background: var(--surface); color: var(--text); }
+    .input:focus, .select:focus { border-color: var(--primary); }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 7px; }
 
-    .sec-title { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin: 2px 0 9px; font-size: 0.85rem; font-weight: 800; }
-    .sec-count { font-size: 0.69rem; font-weight: 600; color: var(--muted-2); }
+    /* Segmented Tabs & Category Jump Pills */
+    .seg-bar { display: grid; gap: 4px; padding: 3px; border-radius: 13px; background: var(--surface-soft); border: 1px solid var(--border); }
+    .seg-bar.c2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .seg-bar.c3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .seg-bar.c4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .seg-btn { border: 0; background: transparent; color: var(--muted); padding: 7px 4px; border-radius: 9px; font-size: 0.74rem; font-weight: 800; cursor: pointer; }
+    .seg-btn.active { background: var(--surface); color: var(--text); }
 
-    /* Compact Glass App Grid with Graceful Scroll Reveal + Instant Prism Tap Glow */
-    .apps-list { display: grid; grid-template-columns: 1fr; gap: 9px; }
-    @media (min-width: 720px) { .apps-list { grid-template-columns: repeat(2, 1fr); gap: 11px; } }
+    .chips { display: flex; gap: 5px; overflow-x: auto; padding-bottom: 2px; scrollbar-width: none; }
+    .chips::-webkit-scrollbar { display: none; }
+    .chip {
+      border: 1px solid var(--border); background: var(--surface); color: var(--muted);
+      padding: 6px 11px; border-radius: 999px; font-size: 0.72rem; font-weight: 800;
+      cursor: pointer; white-space: nowrap; flex-shrink: 0;
+    }
+    .chip.active { background: var(--primary); color: #fff; border-color: var(--primary); }
+    .chip.amber.active { background: var(--amber); color: #1a1204; border-color: var(--amber); }
+    .chip.green.active { background: var(--green); color: #052e16; border-color: var(--green); }
 
-    .app-row {
-      position: relative; overflow: hidden;
-      background: linear-gradient(125deg, var(--app-tint, rgba(99, 102, 241, 0.12)), transparent 62%), var(--glass);
-      backdrop-filter: blur(var(--blur)) saturate(130%);
-      -webkit-backdrop-filter: blur(var(--blur)) saturate(130%);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 11px 12px;
-      display: flex; align-items: center; gap: 11px;
-      width: 100%; min-width: 0;
-      box-shadow: var(--shadow);
-      cursor: pointer;
-      opacity: 1;
-      transform: translate3d(0, 0, 0) scale(1);
-      transition: transform 0.38s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.36s ease, border-color 0.18s ease, box-shadow 0.18s ease;
+    /* Toggle Switch for Reserve/Discount */
+    .toggle-btn {
+      border: 1px solid var(--border); background: var(--surface-soft); color: var(--muted);
+      border-radius: 999px; padding: 5px 11px; font-size: 0.72rem; font-weight: 800; cursor: pointer;
     }
-    .app-row.in-view {
-      opacity: 1;
-      transform: translate3d(0, 0, 0) scale(1);
-    }
-    .app-row.tap-flash {
-      animation: prismFlash 0.28s ease forwards !important;
-    }
-    @keyframes prismFlash {
-      0% {
-        transform: scale(0.975);
-        border-color: #3b82f6;
-        box-shadow: 0 0 0 2px rgba(59, 130, 246, 0.55), 0 0 20px rgba(139, 92, 246, 0.45);
-      }
-      50% {
-        transform: scale(0.992);
-        border-color: #ec4899;
-        box-shadow: 0 0 0 2px rgba(236, 72, 153, 0.55), 0 0 24px rgba(16, 185, 129, 0.45);
-      }
-      100% {
-        transform: scale(1);
-        border-color: #10b981;
-        box-shadow: 0 0 0 1px rgba(16, 185, 129, 0.38), var(--shadow);
-      }
-    }
-    @media (hover: hover) and (pointer: fine) {
-      .app-row.in-view:hover { border-color: var(--app-border, var(--accent)); transform: translate3d(0, -2px, 0); }
-    }
-    .app-icon {
-      width: 44px; height: 44px; border-radius: 12px;
-      display: grid; place-items: center; color: #fff; font-size: 1.12rem; font-weight: 800; flex-shrink: 0;
-      border: 1px solid rgba(255, 255, 255, 0.30);
-      box-shadow: 0 5px 14px var(--app-glow, rgba(0, 0, 0, 0.22));
-    }
-    .app-info { flex: 1; min-width: 0; }
-    .app-name { font-size: 0.84rem; font-weight: 800; line-height: 1.28; color: var(--text); overflow-wrap: anywhere; }
-    .app-sub { font-size: 0.7rem; color: var(--muted); line-height: 1.32; margin-top: 2px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-    .app-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-top: 4px; font-size: 0.62rem; color: var(--muted-2); font-weight: 700; }
-    .tag { padding: 1px 6px; border-radius: 999px; font-size: 0.6rem; font-weight: 700; line-height: 1.35; }
-    .tag.soon { background: var(--amber-soft); color: var(--amber); }
-    .tag.ok { background: var(--green-soft); color: var(--green); }
-    .tag.cat { background: var(--glass-soft); border: 1px solid var(--border); color: var(--muted); }
-    .row-btn {
-      padding: 6px 12px; border-radius: 999px; font-size: 0.7rem; font-weight: 800;
-      background: var(--app-tint-strong, var(--accent-soft));
-      color: var(--text); border: 1px solid var(--app-border, var(--border));
-      white-space: nowrap; flex-shrink: 0;
-      transition: background 0.15s, color 0.15s;
-    }
-    @media (hover: hover) and (pointer: fine) {
-      .row-btn:hover { background: var(--accent); color: #fff; border-color: transparent; }
-    }
+    .toggle-btn.on { background: var(--green-soft); color: var(--green); border-color: rgba(52,211,153,0.45); }
 
-    .quick-links { margin-top: 14px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
-    .q-link {
-      background: var(--glass); border: 1px solid var(--border); border-radius: 13px;
-      padding: 10px 8px; text-align: center; font-size: 0.7rem; font-weight: 700; color: var(--muted);
-      transition: border-color 0.15s, color 0.15s, background 0.15s;
+    /* Checklist rows with instant quantity/unit button */
+    .chk-row {
+      display: flex; align-items: center; gap: 8px; padding: 8px 9px;
+      border-radius: 13px; border: 1px solid var(--border); background: var(--surface);
     }
-    @media (hover: hover) and (pointer: fine) {
-      .q-link:hover { border-color: var(--accent); color: var(--text); background: var(--accent-soft); }
+    .chk-row.checked { border-color: rgba(244,166,42,0.55); background: var(--amber-soft); }
+    .chk-box {
+      width: 25px; height: 25px; border-radius: 7px; flex-shrink: 0;
+      border: 2px solid var(--muted-2); background: transparent; color: #1a1204;
+      font-weight: 900; font-size: 0.82rem; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
     }
+    .chk-row.checked .chk-box { border-color: var(--amber); background: var(--amber); }
+    .qty-chip {
+      border: 1px solid var(--border); background: var(--surface-soft); color: var(--text);
+      border-radius: 8px; padding: 3px 7px; font-size: 0.67rem; font-weight: 800; cursor: pointer; flex-shrink: 0;
+    }
+    .prio-pill {
+      border: 0; border-radius: 999px; padding: 4px 8px;
+      font-size: 0.66rem; font-weight: 800; cursor: pointer; flex-shrink: 0;
+    }
+    .prio-pill.must { background: var(--rose-soft); color: var(--rose); }
+    .prio-pill.opt { background: var(--surface-soft); color: var(--muted); }
 
-    .empty {
-      grid-column: 1 / -1; text-align: center; padding: 26px 14px;
-      font-size: 0.8rem; color: var(--muted);
-      background: var(--glass); border: 1px dashed var(--border); border-radius: var(--radius);
+    /* Empty guide & charts */
+    .empty-guide {
+      border: 1px dashed var(--border); border-radius: 16px; padding: 18px 14px;
+      text-align: center; background: var(--surface); display: flex; flex-direction: column;
+      align-items: center; gap: 7px;
     }
+    .empty-title { font-size: 0.9rem; font-weight: 800; }
+    .empty-desc { font-size: 0.75rem; color: var(--muted); line-height: 1.5; max-width: 300px; }
+    .hint-card { padding: 9px 11px; border-radius: 12px; background: var(--surface-soft); border: 1px solid var(--border); font-size: 0.78rem; line-height: 1.5; }
+    .bar-track { height: 8px; border-radius: 999px; background: var(--surface-soft); overflow: hidden; }
+    .bar-fill { height: 100%; border-radius: 999px; background: linear-gradient(90deg, var(--primary), var(--amber)); }
 
-    footer {
-      max-width: 1080px; margin: 0 auto; padding: 12px 14px 24px;
-      border-top: 1px solid var(--border);
-      display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 6px;
-      font-size: 0.69rem; color: var(--muted-2);
+    /* Bottom Dock */
+    .dock-wrap { position: fixed; inset-inline: 0; bottom: 0; z-index: 30; padding: 0 10px calc(9px + env(safe-area-inset-bottom, 0px)); display: flex; justify-content: center; pointer-events: none; }
+    .dock {
+      pointer-events: auto; width: 100%; max-width: 472px;
+      display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 2px;
+      background: var(--dock-bg); border: 1px solid var(--border); border-radius: 19px; padding: 5px 4px;
     }
+    .nav-btn {
+      border: 0; background: transparent; color: var(--muted-2);
+      border-radius: 13px; padding: 6px 2px 5px; cursor: pointer;
+      display: flex; flex-direction: column; align-items: center; gap: 2px;
+      font-size: 0.64rem; font-weight: 800; min-width: 0;
+    }
+    .nav-btn span { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+    .nav-btn.active { background: var(--primary-soft); color: var(--primary); }
+    .nav-btn.cost-tab.active { background: var(--amber-soft); color: var(--amber); }
 
-    /* Modal Sheet with Sticky Header */
-    .backdrop {
-      position: fixed; inset: 0; z-index: 80;
-      background: rgba(4, 7, 15, 0.74);
-      display: none; align-items: flex-end; justify-content: center;
-      padding: 10px;
-    }
+    /* Modal Sheet */
+    .backdrop { position: fixed; inset: 0; background: rgba(6,10,22,0.7); z-index: 50; display: none; align-items: flex-end; justify-content: center; padding: 10px; }
     .backdrop.open { display: flex; }
-    @media (min-width: 640px) { .backdrop { align-items: center; padding: 18px; } }
     .sheet {
-      width: 100%; max-width: 560px; max-height: 86vh;
-      display: flex; flex-direction: column; overflow: hidden;
-      background: var(--glass-strong); border: 1px solid var(--border-shine);
-      border-radius: 22px; box-shadow: 0 24px 60px rgba(0, 0, 0, 0.48);
-      animation: up 0.2s ease;
+      width: 100%; max-width: 476px; max-height: 88vh; overflow-y: auto;
+      background: var(--surface); border: 1px solid var(--border); border-radius: 22px;
+      padding: 14px 14px 16px; display: flex; flex-direction: column; gap: 10px;
     }
-    @keyframes up { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
-    .sheet-head {
-      flex-shrink: 0; display: flex; align-items: center; gap: 11px;
-      padding: 14px 16px 12px;
-      background: var(--glass-strong); border-bottom: 1px solid var(--border);
-    }
-    .sheet-scroll { flex: 1; overflow-y: auto; overscroll-behavior: contain; padding: 13px 16px 18px; }
-    .close-btn {
-      margin-inline-start: auto; width: 32px; height: 32px; border-radius: 50%;
-      background: var(--glass-soft); border: 1px solid var(--border);
-      font-size: 0.86rem; display: grid; place-items: center; flex-shrink: 0;
-    }
-    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; margin: 10px 0 12px; text-align: center; }
-    .stat { padding: 8px 4px; border-radius: 11px; background: var(--glass-soft); border: 1px solid var(--border); min-width: 0; }
-    .stat small { display: block; font-size: 0.6rem; color: var(--muted-2); }
-    .stat strong { display: block; font-size: 0.72rem; margin-top: 2px; }
-    .shots { display: flex; gap: 8px; overflow-x: auto; padding: 4px 0 6px; scrollbar-width: none; }
-    .shots::-webkit-scrollbar { display: none; }
-    .shot-ph {
-      min-width: 102px; height: 152px; border-radius: 12px;
-      background: var(--glass-soft); border: 1px dashed var(--border);
-      display: grid; place-items: center; font-size: 0.65rem; color: var(--muted-2);
-      text-align: center; padding: 6px; flex-shrink: 0;
-    }
-    .sheet h4 { font-size: 0.79rem; font-weight: 800; margin: 12px 0 5px; color: var(--text); }
-    .sheet p, .sheet li { font-size: 0.74rem; color: var(--muted); line-height: 1.5; }
-    .sheet ul, .sheet ol { padding-inline-start: 18px; display: grid; gap: 4px; }
-    .trust-box {
-      margin-top: 10px; padding: 10px 12px; border-radius: 13px;
-      background: var(--green-soft); border: 1px solid rgba(16, 185, 129, 0.30);
-      font-size: 0.71rem; color: var(--text); line-height: 1.48;
-    }
-    .trust-box strong { display: block; color: var(--green); margin-bottom: 2px; font-size: 0.73rem; }
-    .hash-box {
-      margin-top: 8px; padding: 8px 10px; border-radius: 11px;
-      background: var(--glass-soft); border: 1px solid var(--border);
-      display: flex; align-items: center; justify-content: space-between; gap: 8px;
-      font-size: 0.65rem; color: var(--muted);
-    }
-    .hash-box code { font-family: ui-monospace, SFMono-Regular, monospace; word-break: break-all; color: var(--text); }
-    .sheet-actions { display: flex; gap: 8px; margin-bottom: 10px; }
-    .btn-full {
-      flex: 1; height: 38px; border-radius: 999px; font-size: 0.77rem; font-weight: 800;
-      display: inline-flex; align-items: center; justify-content: center;
-      background: linear-gradient(125deg, #2563eb, #7c3aed); color: #fff;
-    }
-    .btn-full.safe-dl { background: linear-gradient(125deg, #059669, #0891b2); }
-    .btn-full[disabled] { opacity: 0.5; cursor: not-allowed; }
-    .btn-sec {
-      height: 38px; padding: 0 14px; border-radius: 999px; font-size: 0.74rem; font-weight: 700;
-      background: var(--glass-soft); border: 1px solid var(--border);
-    }
+    .sheet-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+    .sheet-title { font-size: 0.94rem; font-weight: 800; }
+
+    /* Statement Card */
+    .statement-card { border-radius: 16px; padding: 14px; background: #fff; color: #0f172a; border: 1px solid #e2e8f0; }
+    .st-head { border-bottom: 2px solid #f1f5f9; padding-bottom: 9px; margin-bottom: 9px; display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .st-hero { background: #141E30; color: #fff; border-radius: 11px; padding: 10px 12px; margin-bottom: 10px; }
+    .st-sec-title { font-size: 0.77rem; font-weight: 800; color: #5A3B8C; margin: 9px 0 5px; }
+    .st-row { display: flex; justify-content: space-between; gap: 10px; padding: 4px 0; border-bottom: 1px dashed #e2e8f0; font-size: 0.78rem; }
+
+    /* PIN Overlay */
+    .pin-overlay { position: fixed; inset: 0; z-index: 90; background: var(--bg); display: none; flex-direction: column; align-items: center; justify-content: center; padding: 24px; gap: 16px; }
+    .pin-overlay.open { display: flex; }
+    .pin-dots { display: flex; gap: 12px; }
+    .pin-dot { width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--muted-2); }
+    .pin-dot.fill { background: var(--amber); border-color: var(--amber); }
+    .pin-pad { display: grid; grid-template-columns: repeat(3, 68px); gap: 10px; direction: ltr; }
+    .pin-key { height: 54px; border-radius: 14px; border: 1px solid var(--border); background: var(--surface); font-size: 1.2rem; font-weight: 800; cursor: pointer; }
 
     .toast {
-      position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%) translateY(10px);
-      background: rgba(15, 23, 42, 0.95); color: #fff; padding: 7px 14px; border-radius: 999px;
-      font-size: 0.72rem; font-weight: 700; opacity: 0; pointer-events: none;
-      transition: all 0.2s ease; z-index: 120; white-space: nowrap;
+      position: fixed; left: 50%; bottom: 84px; transform: translateX(-50%);
+      background: #141E30; color: #fff; padding: 8px 14px; border-radius: 999px;
+      font-size: 0.76rem; font-weight: 800; z-index: 80; display: none;
+      border: 1px solid rgba(255,255,255,0.16); max-width: 90%; text-align: center;
     }
-    .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+    .toast.show { display: block; }
+    .store-mark { text-align: center; font-size: 0.68rem; color: var(--muted-2); font-weight: 700; padding: 4px 0; }
+    .hidden-input { display: none; }
 
-    /* Anti-flicker GPU stabilization */
-    .spotlight, .spot-slide, .app-row, .sheet, .header {
-      backface-visibility: hidden;
-      -webkit-backface-visibility: hidden;
+    @media print {
+      .app, .dock-wrap, .toast, .no-print, .store-mark, .pin-overlay { display: none !important; }
+      .backdrop { position: static !important; display: block !important; background: transparent !important; padding: 0 !important; }
+      .sheet { max-width: 100% !important; max-height: none !important; border: 0 !important; background: #fff !important; padding: 0 !important; }
     }
-    .dl-progress {
-      width: 100%; height: 6px; border-radius: 999px;
-      background: var(--glass-soft); overflow: hidden;
-      margin: 10px 0 6px; display: none;
-    }
-    .dl-progress.show { display: block; }
-    .dl-bar {
-      width: 45%; height: 100%; border-radius: 999px;
-      background: linear-gradient(90deg, #059669, #3b82f6, #8b5cf6);
-      animation: dlSlide 1.15s ease-in-out infinite;
-    }
-    .dl-bar.done { width: 100%; animation: none; background: var(--green); }
-    @keyframes dlSlide {
-      0% { transform: translateX(-110%); }
-      100% { transform: translateX(260%); }
-    }
-    .dl-status-msg {
-      font-size: 0.72rem; font-weight: 700; color: var(--green);
-      text-align: center; margin-top: 6px; display: none; line-height: 1.45;
-    }
-    .dl-status-msg.show { display: block; }
   </style>
 </head>
 <body>
-  <!-- Splash with Wide Store Bag + Mini App Icon Inside -->
-  <div id="splash" class="splash" aria-hidden="true">
-    <svg class="splash-logo" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <defs>
-        <linearGradient id="slg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
-          <stop offset="0%" stop-color="#2563eb"/>
-          <stop offset="48%" stop-color="#7c3aed"/>
-          <stop offset="82%" stop-color="#e11d48"/>
-          <stop offset="100%" stop-color="#10b981"/>
-        </linearGradient>
-      </defs>
-      <rect width="64" height="64" rx="18" fill="url(#slg)"/>
-      <!-- Wide App Store Bag -->
-      <path class="draw" d="M13 24h38l-3.2 23.5a5 5 0 0 1-5 4.5H21.2a5 5 0 0 1-5-4.5L13 24Z" stroke="#fff" stroke-width="3" stroke-linejoin="round"/>
-      <path class="draw" d="M22.5 24v-4.5a9.5 9.5 0 0 1 19 0V24" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
-      <!-- Mini Phone / App Tile Inside Bag -->
-      <rect x="24" y="30" width="16" height="16" rx="4.5" fill="rgba(255,255,255,0.92)"/>
-      <circle cx="29" cy="35" r="1.7" fill="#7c3aed"/>
-      <circle cx="35" cy="35" r="1.7" fill="#e11d48"/>
-      <circle cx="29" cy="41" r="1.7" fill="#10b981"/>
-      <circle cx="35" cy="41" r="1.7" fill="#2563eb"/>
-    </svg>
-    <div class="splash-title" id="splashTitle">تدلّل آبس</div>
-  </div>
-
-  <!-- Ambient Glow Orbs -->
-  <div class="ambient-bg" aria-hidden="true">
-    <div class="orb orb-red"></div>
-    <div class="orb orb-green"></div>
-    <div class="orb orb-purple"></div>
-  </div>
-
-  <div id="netBar" class="net-bar" role="status" aria-live="polite"></div>
-
-  <header class="header">
-    <div class="header-inner">
-      <a class="brand" href="#top">
-        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <defs>
-            <linearGradient id="hlg" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse">
-              <stop offset="0%" stop-color="#2563eb"/>
-              <stop offset="48%" stop-color="#7c3aed"/>
-              <stop offset="82%" stop-color="#e11d48"/>
-              <stop offset="100%" stop-color="#10b981"/>
-            </linearGradient>
-          </defs>
-          <rect width="64" height="64" rx="18" fill="url(#hlg)"/>
-          <path d="M13 24h38l-3.2 23.5a5 5 0 0 1-5 4.5H21.2a5 5 0 0 1-5-4.5L13 24Z" stroke="#fff" stroke-width="3.2" stroke-linejoin="round"/>
-          <path d="M22.5 24v-4.5a9.5 9.5 0 0 1 19 0V24" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/>
-          <rect x="24" y="30" width="16" height="16" rx="4.5" fill="rgba(255,255,255,0.94)"/>
-          <circle cx="29" cy="35" r="1.7" fill="#7c3aed"/>
-          <circle cx="35" cy="35" r="1.7" fill="#e11d48"/>
-          <circle cx="29" cy="41" r="1.7" fill="#10b981"/>
-          <circle cx="35" cy="41" r="1.7" fill="#2563eb"/>
-        </svg>
-        <span id="brandName">تدلّل آبس</span>
-      </a>
-
-      <div class="hdr-actions">
-        <button type="button" id="langToggle" class="hdr-btn" aria-label="Language">EN</button>
-        <button type="button" id="themeToggle" class="hdr-btn" aria-label="Theme">☀️</button>
-      </div>
-
-      <div class="search-row">
-        <div class="search-wrap">
-          <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
-          <input id="searchInput" type="search" inputmode="search" enterkeyhint="search" placeholder="ابحث عن تطبيق أو ميزة..." autocomplete="off" autocorrect="off" autocapitalize="none" spellcheck="false" maxlength="60" />
-          <button type="button" id="searchClear" class="search-clear" aria-label="Clear">✕</button>
+  <div class="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-logo" aria-hidden="true">
+          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2Z"/><path d="M8 9h8M8 13h5M8 17h3"/></svg>
         </div>
-
-        <div class="filter-anchor" id="filterAnchor">
-          <button type="button" id="filterTrigger" class="filter-trigger" aria-expanded="false" aria-controls="filterPopover">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-              <line x1="4" y1="6" x2="20" y2="6"/><line x1="7" y1="12" x2="17" y2="12"/><line x1="10" y1="18" x2="14" y2="18"/>
-            </svg>
-            <span id="filterBtnText">التصفية</span>
-            <span id="filterBadge" class="filter-badge" style="display:none">1</span>
-          </button>
-          <div id="filterPopover" class="filter-popover" role="region" aria-label="التصفية"></div>
+        <div class="brand-txt">
+          <div class="brand-title"><span id="brandName">حساباتي</span><span class="ver-pill">2.0</span></div>
+          <div class="brand-sub">تدلّل آبس · Tdallal Apps</div>
         </div>
       </div>
-    </div>
-    <section class="spotlight-wrap" aria-label="المميزة">
-      <div id="spotlightCard" class="spotlight"></div>
-      <div id="spotDots" class="spot-dots" role="tablist" aria-label="التنقل"></div>
-    </section>
-  </header>
+      <div class="top-actions">
+        <button type="button" class="ico-btn" id="langBtn" aria-label="Language">EN</button>
+        <button type="button" class="ico-btn" id="privacyBtn" aria-label="Hide amounts"></button>
+        <button type="button" class="ico-btn" id="themeBtn" aria-label="Theme"></button>
+        <button type="button" class="ico-btn" id="settingsBtn" aria-label="Settings"></button>
+      </div>
+    </header>
 
-  <main id="top" class="main" style="padding-top:12px">
-
-    <div id="activeFilters" class="active-filters"></div>
-
-    <div class="sec-title">
-      <span id="sectionLabel">جميع التطبيقات</span>
-      <span id="sectionCount" class="sec-count"></span>
-    </div>
-    <section id="appsList" class="apps-list"></section>
-
-    <div class="quick-links">
-      <button type="button" class="q-link" id="openInstallBtn"></button>
-      <button type="button" class="q-link" id="openCustomBtn"></button>
-      <button type="button" class="q-link" id="openPrivacyBtn"></button>
-    </div>
-  </main>
-
-  <footer>
-    <span id="footerCopy"></span>
-    <button type="button" id="copyStoreLinkBtn" style="color:var(--accent-text);font-weight:700;"></button>
-  </footer>
-
-  <div id="backdrop" class="backdrop" role="dialog" aria-modal="true" aria-labelledby="sheetTitle">
-    <div id="sheet" class="sheet"></div>
+    <main id="view-home" class="view active"></main>
+    <section id="view-debts" class="view"></section>
+    <section id="view-cost" class="view"></section>
+    <section id="view-vault" class="view"></section>
+    <section id="view-obligations" class="view"></section>
+    <footer class="store-mark">تدلّل آبس · Tdallal Apps</footer>
   </div>
-  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <div class="dock-wrap"><nav class="dock" id="bottomDock"></nav></div>
+  <div class="backdrop" id="backdrop"><div class="sheet" id="sheet" role="dialog" aria-modal="true"></div></div>
+  <div class="pin-overlay" id="pinOverlay">
+    <div style="text-align:center;"><div style="font-size:1.1rem;font-weight:900;" id="pinTitle">أدخل رمز القفل</div></div>
+    <div class="pin-dots" id="pinDots"></div>
+    <div class="pin-pad" id="pinPad"></div>
+  </div>
+  <input type="file" id="importFileInput" class="hidden-input" accept="application/json,.json" />
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
   <script>
-    (function () {
+    (() => {
       "use strict";
+      const STORE_KEY = "tdallal_hisabati_v2_final";
+      const byId = (id) => document.getElementById(id);
+      const esc = (s) => String(s ?? "").replace(/[&<>"']/g, m => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[m]));
+      const uid = (p) => `${p}_${Date.now().toString(36)}_${Math.random().toString(36).slice(2, 6)}`;
 
-      const ALLOWED_HOSTS = new Set([
-        "github.com",
-        "objects.githubusercontent.com",
-        "releases.githubusercontent.com",
-        "raw.githubusercontent.com",
-        "tdallal-apps.github.io"
-      ]);
-
-      const I18N = {
-        ar: {
-          dir: "rtl", brand: "تدلّل آبس", pageTitle: "تدلّل آبس — متجر تطبيقات أندرويد",
-          searchPh: "ابحث عن تطبيق أو ميزة...", filterBtn: "التصفية", filterTitle: "التصفية",
-          filterCatTitle: "الفئة", filterStatusTitle: "الحالة", filterSortTitle: "الترتيب",
-          resetBtn: "إعادة ضبط", langBtn: "EN", 
-          offlineMsg: "انقطع الاتصال — يمكنك التصفح، ويعمل التحميل عند عودة الشبكة.", onlineMsg: "عاد الاتصال بالشبكة.",
-          featuredTag: "مميز", viewBtn: "التفاصيل", installBtn: "تحميل", soonTag: "قريباً", availTag: "متاح",
-          allApps: "جميع التطبيقات", emptyMsg: "لا توجد تطبيقات مطابقة.",
-          cats: [{ id: "all", label: "الكل" }, { id: "docs", label: "مستندات" }, { id: "media", label: "وسائط" }, { id: "files", label: "ملفات" }, { id: "daily", label: "يومية" }],
-          statuses: [{ id: "all", label: "الكل" }, { id: "available", label: "متاح" }, { id: "soon", label: "قريباً" }],
-          sorts: [{ id: "featured", label: "الافتراضي" }, { id: "alpha", label: "الأبجدي" }],
-          quickInstall: "التثبيت الآمن", quickCustom: "طلب تطبيق", quickPrivacy: "الخصوصية والأمان",
-          footer: "© 2026 تدلّل آبس — بدون إعلانات أو تتبّع", copyLink: "نسخ الرابط", copied: "تم النسخ",
-          verLabel: "الإصدار", sysLabel: "النظام", sizeLabel: "الحجم", statusLabel: "الحالة",
-          aboutH: "نبذة", featH: "الميزات", shotsH: "المعاينة", shotPh: "صورة قريباً",
-          logH: "التحديثات", permH: "الأذونات", shareBtn: "مشاركة",
-          confirmDlTitle: "هل تريد تحميل هذا التطبيق؟", confirmDlBtn: "نعم، ابدأ التحميل المباشر", cancelBtn: "إلغاء",
-          dlStartedMsg: "بدأ التحميل المباشر بأمان", dlProgressMsg: "جاري بدء تحميل الملف بأمان...", dlSentMsg: "تم إرسال الملف إلى تنزيلات الهاتف — تابع شريط الإشعارات لإكمال التثبيت.", dlDoneBtn: "إغلاق", dlOfflineMsg: "الاتصال مقطوع حالياً — أعد المحاولة عند عودة الإنترنت.",
-          dlUnavailableMsg: "هذا التطبيق قيد التطوير وسيُضاف رابط التحميل فور جاهزيته.",
-          safeBadgeTitle: "فحص الأمان والموثوقية",
-          safeBadgeText: "هذا التطبيق مجاني ومصمّم للفائدة العامة بدون إعلانات أو نوافذ منبثقة أو تحويلات لمواقع خارجية. التحميل يتم مباشرة من المصدر الرسمي الموثوق فقط.",
-          hashLabel: "بصمة التحقق", hashPending: "تُضاف فور نشر الملف الرسمي", copyHashBtn: "نسخ",
-          installTitle: "التثبيت الآمن", installNote: "تنبيه أندرويد الذي يظهر مرة واحدة إجراء طبيعي لأي تطبيق يُثبّت مباشرة من خارج المتجر الرسمي.",
-          installSteps: ["اضغط تحميل عند توفر الإصدار ووافق داخل نافذة الأمان.", "افتح الملف بعد التحميل واسمح بخيار: التثبيت من هذا المصدر.", "أكمل التثبيت وتأكد من رقم الإصدار وبصمة الملف عند الرغبة."],
-          customTitle: "طلب تطبيق مخصص", customText: "لطلب نسخة مخصصة باسم وشعار عملك أو مكتبك، ستظهر روابط التواصل المباشر هنا فور إطلاق أول تطبيق.",
-          privacyTitle: "الخصوصية والأمان", privacyText: "موقع تدلّل آبس لا يطلب تسجيل دخول، ولا يعرض إعلانات، ولا يحوّل الزائر لأي رابط خارجي مشبوه. يتم التحقق من كل رابط تحميل عبر قائمة مصادر رسمية معتمدة.",
-          appsLabel: (n) => `${n} تطبيقات`
-        },
-        en: {
-          dir: "ltr", brand: "Tdallal Apps", pageTitle: "Tdallal Apps — Android App Store",
-          searchPh: "Search apps or features...", filterBtn: "Filter", filterTitle: "Filter",
-          filterCatTitle: "Category", filterStatusTitle: "Status", filterSortTitle: "Sort",
-          resetBtn: "Reset", langBtn: "عربي", 
-          offlineMsg: "Connection lost — browse safely, downloads resume when back online.", onlineMsg: "Back online.",
-          featuredTag: "Featured", viewBtn: "Details", installBtn: "Download", soonTag: "Soon", availTag: "Available",
-          allApps: "All Apps", emptyMsg: "No matching apps.",
-          cats: [{ id: "all", label: "All" }, { id: "docs", label: "Docs" }, { id: "media", label: "Media" }, { id: "files", label: "Files" }, { id: "daily", label: "Daily" }],
-          statuses: [{ id: "all", label: "All" }, { id: "available", label: "Available" }, { id: "soon", label: "Soon" }],
-          sorts: [{ id: "featured", label: "Default" }, { id: "alpha", label: "A–Z" }],
-          quickInstall: "Safe Install", quickCustom: "Custom App", quickPrivacy: "Privacy & Security",
-          footer: "© 2026 Tdallal Apps — Zero ads, zero tracking", copyLink: "Copy Link", copied: "Copied",
-          verLabel: "Version", sysLabel: "Android", sizeLabel: "Size", statusLabel: "Status",
-          aboutH: "About", featH: "Features", shotsH: "Preview", shotPh: "Image soon",
-          logH: "Updates", permH: "Permissions", shareBtn: "Share",
-          confirmDlTitle: "Download this app?", confirmDlBtn: "Yes, start direct download", cancelBtn: "Cancel",
-          dlStartedMsg: "Direct download started safely", dlProgressMsg: "Starting secure direct download...", dlSentMsg: "Package sent to your downloads — check notifications to finish installing.", dlDoneBtn: "Close", dlOfflineMsg: "You are offline — try again when connected.",
-          dlUnavailableMsg: "This app is in development; its direct link will appear at launch.",
-          safeBadgeTitle: "Verified Safety Notice",
-          safeBadgeText: "Free and built purely for practical help — zero ads, zero pop-ups, and zero third-party redirects. Files come directly from official trusted release hosting.",
-          hashLabel: "Checksum", hashPending: "Published with the official APK", copyHashBtn: "Copy",
-          installTitle: "Safe Install", installNote: "The one-time Android prompt is normal for direct browser installs.",
-          installSteps: ["Tap Download once available and confirm inside the safety prompt.", "Open the file and allow Install from this source.", "Finish installing and optionally verify the SHA-256 checksum."],
-          customTitle: "Request a Custom App", customText: "Need a branded build for your business or office? Direct contact links appear here after launch.",
-          privacyTitle: "Privacy & Security", privacyText: "Tdallal Apps requires no sign-in, shows no ads, and never redirects visitors to external pages. Every download link is validated against an official domain allowlist.",
-          appsLabel: (n) => `${n} apps`
-        }
-      };
-
-      const FALLBACK_APPS = [
-        {
-          id: "docs-studio", cat: "docs", status: "soon", version: "1.0.0", minAndroid: "8.0+",
-          sizeAr: "قريباً", sizeEn: "Soon", iconAr: "م", iconEn: "D", downloadUrl: "", sha256: "",
-          grad: "linear-gradient(135deg,#2563eb,#7c3aed)", tint: "rgba(99, 102, 241, 0.16)",
-          tintStrong: "rgba(99, 102, 241, 0.24)", borderCol: "rgba(99, 102, 241, 0.45)", glow: "rgba(99, 102, 241, 0.35)",
-          ar: { catName: "مستندات", name: "استوديو المستندات العربي", sub: "تحرير، قوالب رسمية وتصدير سريع", desc: "محرر مستندات عربي سلس مع دعم كامل للكتابة من اليمين إلى اليسار، وقوالب جاهزة للسيرة الذاتية والكتب الرسمية، ودمج وتوقيع الملفات.", features: ["تنسيق مستندات وجداول بوضوح", "قوالب سيرة ذاتية وعقود جاهزة", "دمج وتقسيم وتوقيع وتصدير سريع"], perms: "الوصول للملفات التي تختارها فقط.", log: ["قيد التطوير للإصدار الأول 1.0.0."] },
-          en: { catName: "Docs", name: "Docs Studio", sub: "Edit documents, templates & export fast", desc: "Clean mobile document editor with ready CV and formal templates plus fast PDF merge, sign, and export tools.", features: ["Clean formatting and tables", "Ready CV and contract templates", "Merge, split, sign and export"], perms: "Accesses user-selected files only.", log: ["In active planning for v1.0.0."] }
-        },
-        {
-          id: "media-lab", cat: "media", status: "soon", version: "1.0.0", minAndroid: "8.0+",
-          sizeAr: "قريباً", sizeEn: "Soon", iconAr: "و", iconEn: "M", downloadUrl: "", sha256: "",
-          grad: "linear-gradient(135deg,#e11d48,#f97316)", tint: "rgba(244, 63, 94, 0.16)",
-          tintStrong: "rgba(244, 63, 94, 0.24)", borderCol: "rgba(244, 63, 94, 0.44)", glow: "rgba(244, 63, 94, 0.34)",
-          ar: { catName: "وسائط", name: "مختبر الوسائط", sub: "قص وضغط الفيديو وتحويل الصوتيات", desc: "أداة عملية لضغط الفيديو والصور وتحويل الصوتيات بسرعة عالية بدون علامات مائية.", features: ["ضغط فيديو بثلاث مستويات", "قص ودمج وتسريع المقاطع", "استخراج الصوت وصنع النغمات"], perms: "الوصول للوسائط التي تختارها فقط.", log: ["ضمن الدفعة الأولى المخطط لها."] },
-          en: { catName: "Media", name: "Media Lab", sub: "Trim, compress video & convert audio", desc: "Fast video compression, image optimization, and clean audio extraction with no watermarks.", features: ["3-level video compression", "Trim, merge and speed controls", "Extract MP3 and ringtones"], perms: "Accesses user-selected media only.", log: ["Planned for initial release wave."] }
-        },
-        {
-          id: "files-vault", cat: "files", status: "soon", version: "1.0.0", minAndroid: "8.0+",
-          sizeAr: "قريباً", sizeEn: "Soon", iconAr: "خ", iconEn: "V", downloadUrl: "", sha256: "",
-          grad: "linear-gradient(135deg,#0284c7,#0d9488)", tint: "rgba(14, 165, 233, 0.16)",
-          tintStrong: "rgba(14, 165, 233, 0.24)", borderCol: "rgba(14, 165, 233, 0.44)", glow: "rgba(14, 165, 233, 0.34)",
-          ar: { catName: "ملفات", name: "مدير الملفات والخزنة", sub: "تنظيم سريع، كشف المكرر، وخزنة محمية", desc: "متصفح ملفات مرتب يساعدك تفتح ملفاتك وتنظّف المكرر وتحمي أوراقك المهمة برمز خاص.", features: ["فتح المستندات والأرشيف والوسائط", "كشف الملفات المكررة", "خزنة شخصية مشفرة برمز"], perms: "إدارة الملفات للتنظيم والخزنة فقط.", log: ["ضمن خطة التطوير القادمة."] },
-          en: { catName: "Files", name: "Files & Vault", sub: "Organize files, remove duplicates & vault", desc: "Tidy file manager to browse documents, clean duplicates, and lock sensitive papers with a PIN.", features: ["Open docs, archives and media", "Detect duplicate files", "PIN-protected private vault"], perms: "File access strictly for browsing and vault.", log: ["Planned for upcoming release."] }
-        },
-        {
-          id: "daily-ledger", cat: "daily", status: "soon", version: "1.0.0", minAndroid: "8.0+",
-          sizeAr: "قريباً", sizeEn: "Soon", iconAr: "د", iconEn: "L", downloadUrl: "", sha256: "",
-          grad: "linear-gradient(135deg,#059669,#0891b2)", tint: "rgba(16, 185, 129, 0.16)",
-          tintStrong: "rgba(16, 185, 129, 0.24)", borderCol: "rgba(16, 185, 129, 0.44)", glow: "rgba(16, 185, 129, 0.34)",
-          ar: { catName: "يومية", name: "دفتر الديون والجمعيات", sub: "الراتب، الديون والمصاريف الشهرية", desc: "منظم يومي بسيط لتسجيل الديون والجمعيات ومراقبة المصاريف مع نسخة احتياطية مشفّرة.", features: ["متابعة الديون ومواعيد السداد", "إدارة الجمعيات الشهرية", "نسخة احتياطية مشفرة بملف واحد"], perms: "لا يتطلب أذونات حساسة.", log: ["ضمن خطة التطبيقات اليومية."] },
-          en: { catName: "Daily", name: "Daily Ledger", sub: "Debts, savings groups & monthly budget", desc: "Simple organizer for debts, group savings, and monthly expenses with encrypted backup.", features: ["Debt tracker with due dates", "Group savings schedule", "Encrypted single-file backup"], perms: "No sensitive permissions required.", log: ["Planned in daily utilities lineup."] }
-        }
+      const UNITS = [
+        "كيلو", "غرام", "طن", "لتر", "قطعة / حبة",
+        "كيس", "كارتون", "صندوق", "درزن", "متر",
+        "متر²", "متر³", "يوم عمل", "مقطوع (دفعة واحدة)"
       ];
 
-      let APPS = FALLBACK_APPS.slice();
-      const safeStore = {
-        get(k, fb) { try { const v = localStorage.getItem(k); return v === null ? fb : v; } catch { return fb; } },
-        set(k, v) { try { localStorage.setItem(k, v); } catch {} }
+      const ICONS = {
+        eye: `<svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>`,
+        eyeOff: `<svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24"/><path d="M6.61 6.61A13.5 13.5 0 0 0 2 12s3.5 7 10 7a9.7 9.7 0 0 0 5.39-1.61"/><line x1="2" x2="22" y1="2" y2="22"/></svg>`,
+        sun: `<svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2m-7.1-15.1 1.4 1.4m11.4 11.4 1.4 1.4M2 12h2m16 0h2m-15.7 6.1 1.4-1.4m11.4-11.4 1.4-1.4"/></svg>`,
+        moon: `<svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>`,
+        gear: `<svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>`,
+        home: `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5"/></svg>`,
+        debts: `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="3"/><path d="M2 10h20"/></svg>`,
+        cost: `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="3"/><path d="M8 6h8M8 10h2M14 10h2M8 14h2M14 14h2M8 18h8"/></svg>`,
+        vault: `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"/><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"/></svg>`,
+        obl: `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 18h2"/></svg>`,
+        cart: `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>`,
+        brick: `<svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 16h18M12 4v6M8 10v6M16 10v6M12 16v4"/></svg>`,
+        help: `<svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 2-3 4"/><path d="M12 17h.01"/></svg>`,
+        exp: `<svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>`,
+        bell: `<svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/></svg>`,
+        chart: `<svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 16v-5M12 16V8M17 16v-3"/></svg>`
       };
-      const safeSession = {
-        get(k) { try { return sessionStorage.getItem(k); } catch { return null; } },
-        set(k, v) { try { sessionStorage.setItem(k, v); } catch {} }
+
+      // Crystal-clear everyday Arabic & English text (no vague words!)
+      const I18N = {
+        ar: {
+          brand: "حساباتي",
+          navHome: "الرئيسية", navDebts: "الديون", navCost: "شكد يكلّف", navVault: "فلوسي", navObl: "التزاماتي",
+          netTitle: "الفلوس الصافية إلك / عليك", ahead: "زايد لك", behind: "ناقص عليك", even: "متعادل",
+          owedToMe: "أطلب الناس", iOwe: "الناس تطلبني",
+          owedSingle: "أطلبه", iOweSingle: "يطلبني",
+          settled: "مسدّد", remaining: "متبقي",
+          vault: "فلوسي (قاصتي)", addCash: "+ أضف فلوسك",
+          goals: "أهداف التوفير", report: "الملخص",
+          addDebt: "+ دين", groShortcut: "المسواگ", bldShortcut: "البناء", addExp: "+ مصروف",
+          costSub: "حاسبة وقوائم", debtsSub: "سجل الديون", vaultSub: "قاصتك وأهدافك", oblSub: "باقات وجمعيات",
+          alertsTitle: "مواعيد وتنبيهات قريبة", noAlerts: "ماكو التزامات أو مواعيد عاجلة حالياً.",
+          costTitle: "شكد يكلّف؟", costHint: "اختر اللي تريده — كل قائمة مفصولة بوحدها",
+          calcTitle: "حاسبة التكلفة والقياسات", calcDesc: "احسب شكد يكلفك البناء أو المسواگ أو قياس غرفة بالمتر",
+          groTitle: "قائمة المسواگ والأكل", groDesc: "خضروات، فواكه، بقوليات، لحوم، مونة — اضغط القسم فوك للانتقال السريع",
+          bldTitle: "قائمة البناء والمقاولات", bldDesc: "بلوك، طابوق، رمل، حصى، ثرمستون، سمنت، أدوات بناء، وكادر",
+          back: "→ رجوع", export: "تصدير البطاقة", addItem: "+ إضافة حاجة", addCustom: "+ مادة من يمك",
+          all: "الكل", selected: "المختارة", must: "مهم", opt: "احتياطي",
+          searchPlaceholder: "اكتب اسم المادة حتى تلگاها بسرعة...", clearSel: "مسح التحديد",
+          tplBuild: "مواد البناء", tplMeasure: "قياسات البيت", tplGrocery: "المسواگ", tplJob: "حسبة شغل / كادر",
+          totalEst: "المبلغ الكامل المتوقع", baseCost: "الحساب قبل الزيادة أو الخصم", vsVault: "الفرق ويا فلوسك",
+          enough: "فلوسك تكفي ✓", shortBy: "ينقصك",
+          adjTitle: "تفعيل زيادة احتياط أو خصم",
+          adjOn: "مفعّل ✓", adjOff: "مطفّي",
+          adjAdd: "+ زيادة احتياط %", adjDisc: "- خصم %",
+          plans: "الباقات", jamiya: "الجمعيات", expenses: "المصاريف",
+          recharged: "مشحونة ✓", notRecharged: "ما مشحونة", paid: "دافع ✓", notPaid: "ما دافع",
+          emptyDebtsTitle: "بعد ما مسجّل أي دين",
+          emptyDebtsDesc: "هنا تكتب الفلوس اللي تطلبها للناس أو اللي يطلبونك بيها. التطبيق يبدأ نظيف بدون أي أرقام وهمية.",
+          addFirstDebt: "+ سجّل أول دين",
+          emptyCostTitle: "الحاسبة فاضية وجاهزة إلك",
+          emptyCostDesc: "دوس (+ إضافة حاجة) واكتب شنو تريد تحسبه واختار الوحدة (كيلو، طن، لتر، متر...).",
+          emptyVaultTitle: "بعد ما ضفت فلوسك الحالية",
+          emptyVaultDesc: "دوس (+ أضف فلوسك) واكتب المبلغ الموجود بيدك حتى التطبيق يقارنه تلقائياً ويا تكاليف المسواگ أو البناء.",
+          emptyGoalsTitle: "بعد ما مسجّل هدف توفير",
+          emptyGoalsDesc: "ضيف هدف مثل (تجهيز بيت، تصليح سيارة، سفر) وتابع النسبة.",
+          emptyPlansTitle: "بعد ما ضايف أي باقة",
+          emptyPlansDesc: "سجّل باقات زين العراق أو آسياسيل أو الإنترنت المنزلي.",
+          emptyJamiyaTitle: "بعد ماكو جمعيات مسجلة",
+          emptyJamiyaDesc: "سجّل جمعيتك الشهرية وتابع الدفع.",
+          emptyExpTitle: "بعد ما مسجّل مصروف",
+          emptyExpDesc: "سجّل مصاريفك اليومية حتى يطلعلك الملخص الشهري.",
+          settings: "الإعدادات", save: "حفظ", delete: "حذف", curr: "د.ع",
+          demoLoad: "تجربة ببيانات تجريبية", demoClear: "مسح كل البيانات (تصفير)",
+          backupOut: "حفظ نسخة احتياطية (JSON)", backupIn: "استرجاع نسخة احتياطية",
+          pinSet: "تفعيل / تغيير رمز القفل (PIN)", pinOff: "إلغاء رمز القفل",
+          pinEnter: "أدخل رمز القفل (4 أرقام)", pinWrong: "الرمز خطأ، حاول مرة ثانية",
+          monthSummary: "وين راحت فلوسك هالشهر",
+          spentExp: "المصاريف المسجلة", spentPlans: "الباقات", spentJamiya: "الجمعيات", spentCost: "تقديرات شكد يكلّف",
+          shareWa: "مشاركة بالواتساب", savePng: "حفظ كصورة PNG", printPdf: "طباعة / PDF",
+          noItemsSel: "حدد مادة وحدة على الأقل بـ ✓", saved: "تم الحفظ ✓"
+        },
+        en: {
+          brand: "Hisabati",
+          navHome: "Home", navDebts: "Debts", navCost: "Cost?", navVault: "Cash", navObl: "Bills",
+          netTitle: "Your Net Balance", ahead: "Ahead", behind: "You owe", even: "Even",
+          owedToMe: "Owed to me", iOwe: "I owe",
+          owedSingle: "Owes me", iOweSingle: "I owe",
+          settled: "Settled", remaining: "Left",
+          vault: "My Cash (Vault)", addCash: "+ Add my cash",
+          goals: "Goals", report: "Summary",
+          addDebt: "+ Debt", groShortcut: "Groceries", bldShortcut: "Building", addExp: "+ Expense",
+          costSub: "Calc & Lists", debtsSub: "Debt ledger", vaultSub: "Cash & goals", oblSub: "Bills & clubs",
+          alertsTitle: "Upcoming Alerts", noAlerts: "No urgent dues right now.",
+          costTitle: "How Much?", costHint: "Each list is cleanly separated for quick picking",
+          calcTitle: "Cost & Area Calculator", calcDesc: "Estimate building, groceries, labor, or room area in m²",
+          groTitle: "Groceries & Food List", groDesc: "Veggies, fruits, legumes, meats — tap any category pill on top",
+          bldTitle: "Building & Tools List", bldDesc: "Blocks, bricks, sand, gravel, thermostone, cement, tools, crew",
+          back: "← Back", export: "Export Card", addItem: "+ Add item", addCustom: "+ Custom item",
+          all: "All", selected: "Selected", must: "Essential", opt: "Reserve",
+          searchPlaceholder: "Search item name...", clearSel: "Clear selection",
+          tplBuild: "Building", tplMeasure: "Room Area", tplGrocery: "Groceries", tplJob: "Labor / Job",
+          totalEst: "Total Estimated", baseCost: "Before Extra / Discount", vsVault: "vs Your Cash",
+          enough: "Cash covers it ✓", shortBy: "Short by",
+          adjTitle: "Extra Reserve or Discount",
+          adjOn: "On ✓", adjOff: "Off",
+          adjAdd: "+ Extra %", adjDisc: "- Discount %",
+          plans: "Plans", jamiya: "Clubs", expenses: "Expenses",
+          recharged: "Active ✓", notRecharged: "Due", paid: "Paid ✓", notPaid: "Unpaid",
+          emptyDebtsTitle: "No debts yet",
+          emptyDebtsDesc: "Record money owed to you or money you owe. Starts clean with zero fake data.",
+          addFirstDebt: "+ Add first debt",
+          emptyCostTitle: "Calculator is empty & ready",
+          emptyCostDesc: "Tap (+ Add item) and choose a unit (kg, ton, liter, meter...).",
+          emptyVaultTitle: "No cash added yet",
+          emptyVaultDesc: "Tap (+ Add my cash) to compare directly with your grocery or building costs.",
+          emptyGoalsTitle: "No savings goals yet",
+          emptyGoalsDesc: "Add a goal and track your progress bar.",
+          emptyPlansTitle: "No plans added yet",
+          emptyPlansDesc: "Track Zain, Asiacell, Korek or home internet.",
+          emptyJamiyaTitle: "No clubs yet",
+          emptyJamiyaDesc: "Track monthly savings clubs.",
+          emptyExpTitle: "No expenses yet",
+          emptyExpDesc: "Log daily spending to see your summary.",
+          settings: "Settings", save: "Save", delete: "Delete", curr: "IQD",
+          demoLoad: "Load sample demo data", demoClear: "Reset all data",
+          backupOut: "Export Backup (JSON)", backupIn: "Restore Backup",
+          pinSet: "Set / Change PIN Lock", pinOff: "Disable PIN Lock",
+          pinEnter: "Enter 4-digit PIN", pinWrong: "Wrong PIN, try again",
+          monthSummary: "Monthly Breakdown",
+          spentExp: "Expenses", spentPlans: "Plans", spentJamiya: "Clubs", spentCost: "Estimates",
+          shareWa: "Share WhatsApp", savePng: "Save PNG", printPdf: "Print / PDF",
+          noItemsSel: "Select at least one item ✓", saved: "Saved ✓"
+        }
       };
-      const esc = (s) => String(s ?? "").replace(/[&<>"']/g, m => ({ "&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;" }[m]));
-      const normText = (s) => String(s ?? "").toLowerCase().replace(/[\u064B-\u065F\u0670]/g, "").replace(/[إأآا]/g, "ا").replace(/ة/g, "ه").replace(/ى/g, "ي").trim();
-      const safeDownloadUrl = (u) => {
-        if (!u || typeof u !== "string") return "";
+
+      // Clean, rich, instant-jump Iraqi categories
+      const CHECKLIST_SEED = {
+        grocery: [
+          { cat: "خضروات", items: ["طماطة", "خيار", "بتيتة", "باذنجان", "بصل", "ثوم", "فلفل بارد", "فلفل حار", "كوسة (شجر)", "بامية", "فاصوليا خضراء", "لوبيا خضراء", "شلغم", "جزر", "خس", "رشاد", "كرفس", "نعناع", "معدنوس", "ريحان", "سبانخ", "لهانة", "قرنابيط", "فجل", "حامض / ليمون", "شونذر", "قرع / يقطين", "باقلاء"] },
+          { cat: "فواكه", items: ["تفاح", "موز", "برتقال", "لالنگي", "رمان", "عنب", "رگي", "بطيخ", "خوخ", "مشمش", "عرموط", "تين", "تمر", "كيوي", "فراولة", "نومي حلو", "سندي", "مانجا"] },
+          { cat: "بقوليات ومونة", items: ["تمن بسمتي", "تمن عنبر", "عدس", "حمص", "ماش", "فاصوليا يابسة", "لوبيا يابسة", "برغل", "شعيرية", "معكرونة", "طحين", "سميد", "نشاء", "زيت طبخ", "زيت زيتون", "دهن حر", "معجون طماطة", "دبس الرمان", "راشي", "طرشي", "شكر", "جاي عراقي", "گهوة"] },
+          { cat: "بهارات وعطار", items: ["ملح", "هيل", "بهارات جدر / كاري", "كركم", "فلفل أسود", "كمون", "دارسين", "ورق غار", "زنجبيل", "سماق", "بهارات دولمة", "بهارات تشريب", "نومي بصره يابس", "خل أبيض / تفاح", "سمسم", "فانيلا", "بيكنگ باودر", "خميرة", "حبة حلوة", "كراوية", "زعتر"] },
+          { cat: "لحوم وأسماك", items: ["لحم غنم", "لحم عجل", "لحم مفروم", "كبدة / معلاق", "شحم", "دجاج كامل", "صدر دجاج", "أفخاذ دجاج", "أجنحة دجاج", "سمك مسكوف / شپوط", "سمك زبيدي / صبور", "روبيان", "بيض", "كبة جاهزة", "باستورما / سجق"] },
+          { cat: "ألبان وريوك", items: ["خبز تنور", "صمون حجري / كهربائي", "حليب", "لبن", "جبن عرب", "جبن مثلثات / كيري", "گيمر", "زبد", "دبس", "مربى", "عسل", "قشطة"] },
+          { cat: "منظفات وبيت", items: ["زاهي", "تايت / مسحوق غسيل", "قاصر", "معطر أرضيات", "كلينكس", "أكياس نفايات", "سيم جلي", "إسفنجة", "شامبو", "صابون", "معجون أسنان", "فرشاة أسنان", "ورق ألمنيوم / نايلون حفظ"] }
+        ],
+        build: [
+          { cat: "طابوق وبلوك وسمنت", items: ["بلوك عادي", "بلوك مفرغ", "طابوق أحمر", "طابوق جمهوري", "طابوق أصفري", "ثرمستون", "سمنت مقاوم", "سمنت عادي", "سمنت أبيض", "رمل أسود", "رمل مغسول", "حصى / جلمود", "صبيّز", "جص", "نورة", "بياض", "عازل رطوبة / زفت", "فوم عزل حراري"] },
+          { cat: "حديد وتسليح", items: ["شيش تسليح 10 ملم", "شيش تسليح 12 ملم", "شيش تسليح 16 ملم", "شيش تسليح 20 ملم", "شبك حديد (BRC)", "سيم تربيط", "زوايا حديد", "جسر حديد / شلمان", "مسامير كونكريت", "مسامير خشب", "براغي / فيشر", "نايلون أرضية"] },
+          { cat: "أدوات ومعدات البناء", items: ["مجرفة / كرك", "عربة بناء (چرخ)", "طاسة / سطل بناء", "مالج / مسطرين", "ميزان ماء", "خيط بنّا (بلبل)", "شريط قياس (فيتا)", "مطرقة / چاكوش", "درّيل / همر", "كوسرة / صاروخ قص", "منشار حديد / خشب", "قاطع شيش", "سكاكين معجون", "فرش صبغ / رولات", "درج / سقّالة", "قالب خشب / پلي وود"] },
+          { cat: "سيراميك وكاشي", items: ["كاشي", "سيراميك أرضيات", "سيراميك جدران", "بورسلين", "مرمر / گرانيت", "لصق سيراميك", "شربت / مفصل", "نعلات", "فواصل صليب", "جيبسن بورد", "بروفايلات سقف ثانوي", "ديكورات جدارية"] },
+          { cat: "سباكة وصحيات", items: ["بايبات PVC", "بواري ماء حار/بارد", "قفل / محبس", "مقعد غربي / شرقي", "مغسلة", "خلاطات ماء", "دوش", "سخان", "تانكي ماء", "ماطور / مضخة", "غطاس", "مناهيل", "غراء بواري", "شريط تفلون"] },
+          { cat: "كهربائيات وإنارة", items: ["أسلاك كهرباء 1.5/2.5/4", "بواري دكت", "بورد / قاطع دورة", "سويتشات وبلكات", "سبوت لايت / ليد", "ثريات / مصابيح", "تيب كهرباء", "جوزة / منظم جهد", "أسلاك ستلايت / إنترنت", "قابس أرضي"] },
+          { cat: "أبواب وشبابيك وصبغ", items: ["شبابيك ألمنيوم / PVC", "أبواب داخلية", "باب رئيسي", "صبغ پلاستيك", "صبغ زيتي", "أساس / بوية", "معجون جدران", "ورق جدران", "زجاج", "أقفال ويدّات", "سيليكون"] },
+          { cat: "كادر ونقل", items: ["خلفة بناء", "عمالة يومية", "لبّاخ", "خلفة سيراميك", "كهربائي", "سباك", "صباغ", "حداد", "نجار", "خلاطة / خباطة", "قلاب / نقل مواد", "رافعة / كرين", "حفر / شفل"] }
+        ]
+      };
+
+      function buildChecklists() {
+        const mk = (type) => {
+          const out = []; let i = 1;
+          CHECKLIST_SEED[type].forEach(g => g.items.forEach(name => {
+            out.push({ id: `${type}_${i++}`, cat: g.cat, name, qty: "", unit: type === "build" ? "قطعة / حبة" : "كيلو", priority: "must", checked: false });
+          }));
+          return out;
+        };
+        return { grocery: mk("grocery"), build: mk("build") };
+      }
+
+      function cleanState() {
+        return {
+          lang: "ar", theme: "dark", hideAmounts: false, pin: "",
+          debts: [],
+          vault: { balance: 0, history: [], goals: [] },
+          plan: { income: 0, needsPct: 50, wantsPct: 30, savePct: 20 },
+          plans: [], jamiyas: [], expenses: [],
+          cost: { template: "build", adjEnabled: false, adjMode: "add", adjPct: 10, items: [] },
+          checklists: buildChecklists()
+        };
+      }
+
+      let state = (() => {
         try {
-          const p = new URL(u.trim());
-          if (p.protocol !== "https:") return "";
-          if (!ALLOWED_HOSTS.has(p.hostname.toLowerCase())) return "";
-          return p.href;
-        } catch { return ""; }
-      };
-
-      let lang = safeStore.get("td_lang", "ar") === "en" ? "en" : "ar";
-      let theme = safeStore.get("td_theme", "dark") === "light" ? "light" : "dark";
-      let motion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "off" : "on";
-      let activeCat = "all";
-      let activeStatus = "all";
-      let activeSort = "featured";
-      let q = "";
-      let spotIdx = 0;
-      let spotTimer = null;
-      let spotPaused = false;
-      let spotAnimating = false;
-      let filterOpen = false;
-      let revealObserver = null;
-
-      document.documentElement.dataset.theme = theme;
-      document.documentElement.dataset.motion = motion;
-
-      const t = () => I18N[lang];
-      const byId = (id) => document.getElementById(id);
-
-      function showToast(msg) {
-        const el = byId("toast");
-        if (!el) return;
-        el.textContent = msg;
-        el.classList.add("show");
-        clearTimeout(window._tt);
-        window._tt = setTimeout(() => el.classList.remove("show"), 2000);
-      }
-
-      function updateNetworkBar(justCameBack) {
-        const bar = byId("netBar");
-        if (!bar) return;
-        if (!navigator.onLine) {
-          bar.className = "net-bar show";
-          bar.textContent = t().offlineMsg;
-        } else if (justCameBack) {
-          bar.className = "net-bar show online";
-          bar.textContent = t().onlineMsg;
-          clearTimeout(window._netT);
-          window._netT = setTimeout(() => { bar.className = "net-bar"; }, 2600);
-        } else {
-          bar.className = "net-bar";
-        }
-      }
-
-      function setFilterOpen(open) {
-        filterOpen = open;
-        const pop = byId("filterPopover");
-        const trig = byId("filterTrigger");
-        pop.classList.toggle("open", open);
-        trig.classList.toggle("open", open);
-        trig.setAttribute("aria-expanded", String(open));
-        if (open) renderFilterPopover();
-      }
-
-      function renderFilterPopover() {
-        const i = t();
-        const pop = byId("filterPopover");
-        pop.innerHTML = `
-          <div class="fp-head">
-            <span>${esc(i.filterTitle)}</span>
-            <button type="button" class="fp-reset" id="fpResetBtn">${esc(i.resetBtn)}</button>
-          </div>
-          <div class="fp-group">
-            <div class="fp-label">${esc(i.filterCatTitle)}</div>
-            <div class="fp-grid">${i.cats.map(c => `<button type="button" class="fp-opt ${activeCat === c.id ? "active" : ""}" data-fc="${esc(c.id)}">${esc(c.label)}</button>`).join("")}</div>
-          </div>
-          <div class="fp-group">
-            <div class="fp-label">${esc(i.filterStatusTitle)}</div>
-            <div class="fp-grid">${i.statuses.map(s => `<button type="button" class="fp-opt ${activeStatus === s.id ? "active" : ""}" data-fs="${esc(s.id)}">${esc(s.label)}</button>`).join("")}</div>
-          </div>
-          <div class="fp-group">
-            <div class="fp-label">${esc(i.filterSortTitle)}</div>
-            <div class="fp-grid">${i.sorts.map(so => `<button type="button" class="fp-opt ${activeSort === so.id ? "active" : ""}" data-fo="${esc(so.id)}">${esc(so.label)}</button>`).join("")}</div>
-          </div>
-        `;
-        pop.querySelectorAll("[data-fc]").forEach(b => b.onclick = () => { activeCat = b.dataset.fc; render(); renderFilterPopover(); });
-        pop.querySelectorAll("[data-fs]").forEach(b => b.onclick = () => { activeStatus = b.dataset.fs; render(); renderFilterPopover(); });
-        pop.querySelectorAll("[data-fo]").forEach(b => b.onclick = () => { activeSort = b.dataset.fo; render(); renderFilterPopover(); });
-        byId("fpResetBtn").onclick = () => { activeCat = "all"; activeStatus = "all"; activeSort = "featured"; render(); renderFilterPopover(); };
-      }
-
-      function openSheet(headHtml, bodyHtml) {
-        setFilterOpen(false);
-        spotPaused = true;
-        document.body.classList.add("modal-open");
-        byId("sheet").innerHTML = `<div class="sheet-head">${headHtml}</div><div class="sheet-scroll">${bodyHtml}</div>`;
-        byId("backdrop").classList.add("open");
-        const closeBtn = byId("sheetCloseBtn");
-        if (closeBtn) closeBtn.onclick = closeSheet;
-      }
-
-      function closeSheet() {
-        byId("backdrop").classList.remove("open");
-        document.body.classList.remove("modal-open");
-        spotPaused = false;
-      }
-
-      function copyText(txt) {
-        const msg = t().copied;
-        if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
-          navigator.clipboard.writeText(String(txt)).then(() => showToast(msg)).catch(() => showToast(msg));
-        } else { showToast(msg); }
-      }
-
-      function flashAndRun(el, fn) {
-        if (!el || motion === "off") { fn(); return; }
-        el.classList.remove("tap-flash");
-        void el.offsetWidth;
-        el.classList.add("tap-flash");
-        setTimeout(() => { el.classList.remove("tap-flash"); fn(); }, 150);
-      }
-
-      function openDownloadConfirm(id) {
-        const app = APPS.find(a => a.id === id);
-        if (!app) return;
-        const d = app[lang], i = t(), dl = safeDownloadUrl(app.downloadUrl);
-        const iconChar = lang === "ar" ? app.iconAr : app.iconEn;
-        const hashVal = app.sha256 || i.hashPending;
-        const size = lang === "ar" ? app.sizeAr : app.sizeEn;
-
-        openSheet(
-          `<div class="app-icon" style="width:42px;height:42px;background:${esc(app.grad)};--app-glow:${esc(app.glow)}">${esc(iconChar)}</div>
-           <div style="min-width:0;flex:1"><h3 id="sheetTitle" style="font-size:0.9rem;font-weight:800;line-height:1.25">${esc(i.confirmDlTitle)}</h3><p style="font-size:0.68rem;color:var(--muted-2);margin-top:2px">${esc(d.name)} · ${esc(app.version)}</p></div>
-           <button type="button" class="close-btn" id="sheetCloseBtn" aria-label="Close">✕</button>`,
-          `<div class="trust-box"><strong>${esc(i.safeBadgeTitle)}</strong>${esc(i.safeBadgeText)}</div>
-           <div class="stats">
-             <div class="stat"><small>${esc(i.verLabel)}</small><strong>${esc(app.version)}</strong></div>
-             <div class="stat"><small>${esc(i.sysLabel)}</small><strong>${esc(app.minAndroid)}</strong></div>
-             <div class="stat"><small>${esc(i.sizeLabel)}</small><strong>${esc(size)}</strong></div>
-             <div class="stat"><small>${esc(i.statusLabel)}</small><strong>${esc(dl ? i.availTag : i.soonTag)}</strong></div>
-           </div>
-           <div class="hash-box"><div style="min-width:0"><strong>${esc(i.hashLabel)}:</strong> <code>${esc(hashVal)}</code></div>${app.sha256 ? `<button type="button" class="hdr-btn" id="copyHashBtn">${esc(i.copyHashBtn)}</button>` : ""}</div>
-           <div class="dl-progress" id="dlProgress"><div class="dl-bar" id="dlBar"></div></div>
-           <div class="dl-status-msg" id="dlStatusMsg"></div>
-           <div class="sheet-actions" style="margin-top:12px">
-             ${(dl && navigator.onLine)
-               ? `<a class="btn-full safe-dl" id="confirmDirectDlBtn" href="${esc(dl)}" rel="noopener noreferrer" style="text-decoration:none;display:flex;align-items:center;justify-content:center">${esc(i.confirmDlBtn)}</a>`
-               : `<button type="button" class="btn-full safe-dl" id="confirmDirectDlBtn" disabled>${esc(dl ? i.confirmDlBtn : i.soonTag)}</button>`}
-             <button type="button" class="btn-sec" id="cancelDlBtn">${esc(i.cancelBtn)}</button>
-           </div>
-           ${!dl ? `<p style="font-size:0.69rem;color:var(--muted-2);text-align:center">${esc(i.dlUnavailableMsg)}</p>` : ""}
-           ${!navigator.onLine ? `<p style="font-size:0.69rem;color:var(--rose);text-align:center;margin-top:4px">${esc(i.dlOfflineMsg)}</p>` : ""}`
-        );
-
-        const cancelBtn = byId("cancelDlBtn"); if (cancelBtn) cancelBtn.onclick = () => openApp(app.id);
-        const copyHashBtn = byId("copyHashBtn"); if (copyHashBtn) copyHashBtn.onclick = () => copyText(app.sha256);
-        const goBtn = byId("confirmDirectDlBtn");
-        if (goBtn && dl && navigator.onLine) {
-          let _dlStarted = false;
-          goBtn.onclick = (ev) => {
-            if (_dlStarted) {
-              ev.preventDefault();
-              closeSheet();
-              return;
-            }
-            _dlStarted = true;
-            const prog = byId("dlProgress"), bar = byId("dlBar"), msg = byId("dlStatusMsg");
-            if (prog) prog.classList.add("show");
-            if (msg) { msg.textContent = i.dlProgressMsg; msg.classList.add("show"); }
-            goBtn.style.pointerEvents = "none";
-            goBtn.style.opacity = "0.72";
-            showToast(i.dlStartedMsg);
-            setTimeout(() => {
-              if (bar) bar.classList.add("done");
-              if (msg) msg.textContent = i.dlSentMsg;
-              goBtn.style.pointerEvents = "";
-              goBtn.style.opacity = "";
-              goBtn.textContent = i.dlDoneBtn;
-              goBtn.removeAttribute("href");
-            }, 1200);
+          const raw = JSON.parse(localStorage.getItem(STORE_KEY) || "null");
+          if (!raw || typeof raw !== "object") return cleanState();
+          const d = cleanState();
+          return {
+            ...d, ...raw,
+            vault: { ...d.vault, ...(raw.vault || {}) },
+            plan: { ...d.plan, ...(raw.plan || {}) },
+            cost: { ...d.cost, ...(raw.cost || {}) },
+            checklists: (raw.checklists && raw.checklists.grocery && raw.checklists.build) ? raw.checklists : buildChecklists()
           };
-        }
+        } catch { return cleanState(); }
+      })();
+
+      const t = (k) => (I18N[state.lang] || I18N.ar)[k] || k;
+      const save = () => { try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch {} };
+      const todayStr = () => new Date().toISOString().slice(0, 10);
+      const fmt = (n, force = false) => state.hideAmounts && !force ? "••••" : `${Math.round(Number(n) || 0).toLocaleString("en-US")} ${t("curr")}`;
+
+      let activeTab = "home";
+      let tabHist = ["home"];
+      let costScreen = "hub"; // hub | calc | grocery | build
+      let activeCat = "ALL";
+      let listFilter = "all";
+      let listSearch = "";
+      let debtsFilter = "all";
+      let debtsSearch = "";
+      let vaultTab = "balance";
+      let obFilter = "plans";
+      let modalStack = [];
+      let _popping = false;
+      let _toastTimer = null;
+
+      function toast(msg) {
+        const el = byId("toast"); el.textContent = msg; el.classList.add("show");
+        clearTimeout(_toastTimer); _toastTimer = setTimeout(() => el.classList.remove("show"), 2200);
       }
-
-      function openApp(id) {
-        const app = APPS.find(a => a.id === id);
-        if (!app) return;
-        const d = app[lang], i = t(), size = lang === "ar" ? app.sizeAr : app.sizeEn;
-        const statusTxt = app.status === "soon" ? i.soonTag : i.availTag;
-        const iconChar = lang === "ar" ? app.iconAr : app.iconEn;
-
-        openSheet(
-          `<div class="app-icon" style="width:44px;height:44px;background:${esc(app.grad)};--app-glow:${esc(app.glow)}">${esc(iconChar)}</div>
-           <div style="min-width:0;flex:1"><h3 id="sheetTitle" style="font-size:0.91rem;font-weight:800;line-height:1.25">${esc(d.name)}</h3><p style="font-size:0.68rem;color:var(--muted-2);margin-top:2px">${esc(d.catName)} · ${esc(statusTxt)}</p></div>
-           <button type="button" class="close-btn" id="sheetCloseBtn" aria-label="Close">✕</button>`,
-          `<div class="sheet-actions">
-             <button type="button" class="btn-full" id="sheetDlBtn">${esc(app.status === "soon" ? i.soonTag : i.installBtn)}</button>
-             <button type="button" class="btn-sec" id="sheetShareBtn">${esc(i.shareBtn)}</button>
-           </div>
-           <div class="stats">
-             <div class="stat"><small>${esc(i.verLabel)}</small><strong>${esc(app.version)}</strong></div>
-             <div class="stat"><small>${esc(i.sysLabel)}</small><strong>${esc(app.minAndroid)}</strong></div>
-             <div class="stat"><small>${esc(i.sizeLabel)}</small><strong>${esc(size)}</strong></div>
-             <div class="stat"><small>${esc(i.statusLabel)}</small><strong>${esc(statusTxt)}</strong></div>
-           </div>
-           <h4>${esc(i.shotsH)}</h4>
-           <div class="shots"><div class="shot-ph">${esc(i.shotPh)} 1</div><div class="shot-ph">${esc(i.shotPh)} 2</div><div class="shot-ph">${esc(i.shotPh)} 3</div></div>
-           <h4>${esc(i.aboutH)}</h4><p>${esc(d.desc)}</p>
-           <h4>${esc(i.featH)}</h4><ul>${d.features.map(f => `<li>${esc(f)}</li>`).join("")}</ul>
-           <h4>${esc(i.permH)}</h4><p>${esc(d.perms)}</p>
-           <h4>${esc(i.logH)}</h4><ul>${d.log.map(l => `<li>${esc(l)}</li>`).join("")}</ul>
-           <div class="trust-box"><strong>${esc(i.safeBadgeTitle)}</strong>${esc(i.safeBadgeText)}</div>`
-        );
-        byId("sheetDlBtn").onclick = () => openDownloadConfirm(app.id);
-        byId("sheetShareBtn").onclick = () => copyText(`${d.name} — ${i.brand}`);
+      function pushHist(h) { if (!_popping) { try { history.pushState({ h }, ""); } catch {} } }
+      function openSheet(title, bodyHtml, onMount, push = true) {
+        modalStack.push({ title, bodyHtml, onMount }); if (push) pushHist("modal"); renderSheet();
       }
-
-      function openInfo(kind) {
-        const i = t();
-        if (kind === "install") {
-          openSheet(`<h3 id="sheetTitle" style="font-size:0.91rem;font-weight:800">${esc(i.installTitle)}</h3><button type="button" class="close-btn" id="sheetCloseBtn" aria-label="Close">✕</button>`, `<ol>${i.installSteps.map(s => `<li>${esc(s)}</li>`).join("")}</ol><div class="trust-box"><strong>${esc(i.safeBadgeTitle)}</strong>${esc(i.installNote)}</div>`);
-        } else if (kind === "custom") {
-          openSheet(`<h3 id="sheetTitle" style="font-size:0.91rem;font-weight:800">${esc(i.customTitle)}</h3><button type="button" class="close-btn" id="sheetCloseBtn" aria-label="Close">✕</button>`, `<p>${esc(i.customText)}</p>`);
-        } else {
-          openSheet(`<h3 id="sheetTitle" style="font-size:0.91rem;font-weight:800">${esc(i.privacyTitle)}</h3><button type="button" class="close-btn" id="sheetCloseBtn" aria-label="Close">✕</button>`, `<p>${esc(i.privacyText)}</p>`);
-        }
+      function renderSheet() {
+        const bd = byId("backdrop");
+        if (!modalStack.length) { bd.classList.remove("open"); document.body.classList.remove("modal-open"); return; }
+        const top = modalStack[modalStack.length - 1];
+        byId("sheet").innerHTML = `<div class="sheet-head"><div class="sheet-title">${esc(top.title)}</div><button type="button" class="ico-btn no-print" id="shCloseBtn">✕</button></div>${top.bodyHtml}`;
+        bd.classList.add("open"); document.body.classList.add("modal-open");
+        byId("shCloseBtn").onclick = () => stepBack(false);
+        if (top.onMount) top.onMount();
       }
-
-      function buildSpotSlide(app) {
-        const i = t(), d = app[lang], iconChar = lang === "ar" ? app.iconAr : app.iconEn;
-        const div = document.createElement("div");
-        div.className = "spot-slide";
-        div.innerHTML = `<div class="spotlight-icon" style="background:${esc(app.grad)}">${esc(iconChar)}</div><div class="spotlight-body"><div class="spotlight-kicker">${esc(i.featuredTag)} · ${esc(d.catName)}</div><h1>${esc(d.name)}</h1><p>${esc(d.sub)}</p></div><span class="spotlight-cta">${esc(i.viewBtn)}</span>`;
-        return div;
-      }
-
-      function updateSpotDots() {
-        const dotsEl = byId("spotDots");
-        dotsEl.innerHTML = APPS.map((_, idx) => `<button type="button" class="spot-dot ${idx === spotIdx ? "active" : ""}" data-spot="${idx}" aria-label="${esc(APPS[idx][lang].name)}"></button>`).join("");
-        dotsEl.querySelectorAll(".spot-dot").forEach(btn => {
-          btn.onclick = (e) => {
-            e.stopPropagation();
-            const target = Number(btn.dataset.spot) || 0;
-            if (target !== spotIdx) { spotIdx = target; renderSpotlight(true); restartSpotlightTimer(); }
-          };
-        });
-      }
-
-      let _lastSpotKey = "";
-      function renderSpotlight(animate) {
-        const app = APPS[spotIdx % APPS.length], card = byId("spotlightCard");
-        const spotKey = `${app.id}:${lang}`;
-        if (!animate && _lastSpotKey === spotKey && card.querySelector(".spot-slide")) {
-          updateSpotDots();
+      function closeAllSheets() { modalStack = []; renderSheet(); }
+      function stepBack(fromPop = false) {
+        if (modalStack.length) {
+          modalStack.pop(); renderSheet();
+          if (!fromPop && history.state?.h === "modal") { _popping = true; try { history.back(); } finally { setTimeout(() => _popping = false, 50); } }
           return;
         }
-        _lastSpotKey = spotKey;
-        card.style.setProperty("--spot-tint", app.tint);
-        card.style.setProperty("--spot-border", app.borderCol);
-        card.style.setProperty("--spot-glow", app.glow);
-        card.onclick = () => openApp(app.id);
+        if (activeTab === "cost" && costScreen !== "hub") { costScreen = "hub"; renderCost(); return; }
+        if (tabHist.length > 1) { tabHist.pop(); switchTab(tabHist[tabHist.length - 1], false); }
+      }
+      window.addEventListener("popstate", () => { if (!_popping) stepBack(true); });
 
-        const nextSlide = buildSpotSlide(app);
-        const currentSlide = card.querySelector(".spot-slide");
-        if (!animate || !currentSlide || motion === "off" || spotAnimating) {
-          card.innerHTML = ""; card.appendChild(nextSlide);
-        } else {
-          spotAnimating = true;
-          nextSlide.classList.add("enter-from-bottom");
-          card.appendChild(nextSlide);
-          requestAnimationFrame(() => {
-            requestAnimationFrame(() => {
-              currentSlide.classList.add("exit-to-top");
-              nextSlide.classList.remove("enter-from-bottom");
-            });
+      function switchTab(tab, push = true) {
+        if (push && tab !== activeTab) { if (tab === "home") tabHist = ["home"]; else tabHist.push(tab); pushHist(`t:${tab}`); }
+        activeTab = tab;
+        document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+        byId(`view-${tab}`).classList.add("active");
+        render();
+      }
+
+      // === EXPORT CARD ===
+      function downloadCardPng(card) {
+        const W = 760, pad = 34;
+        const rowsCount = card.sections.reduce((a, s) => a + s.rows.length + 1, 0);
+        const H = Math.max(460, 260 + rowsCount * 36);
+        const cv = document.createElement("canvas"); cv.width = W; cv.height = H;
+        const ctx = cv.getContext("2d");
+        ctx.fillStyle = "#f8fafc"; ctx.fillRect(0, 0, W, H);
+        ctx.fillStyle = "#141E30"; ctx.fillRect(0, 0, W, 150);
+        ctx.textAlign = "right";
+        ctx.fillStyle = "#F4A62A"; ctx.font = "bold 20px sans-serif"; ctx.fillText("حساباتي · تدلّل آبس", W - pad, 42);
+        ctx.fillStyle = "#ffffff"; ctx.font = "bold 30px sans-serif"; ctx.fillText(card.title, W - pad, 86);
+        ctx.fillStyle = "#cbd5e1"; ctx.font = "18px sans-serif"; ctx.fillText(`${card.subtitle} · ${card.heroValue}`, W - pad, 124);
+        let y = 192;
+        card.sections.forEach(sec => {
+          ctx.fillStyle = "#5A3B8C"; ctx.font = "bold 22px sans-serif"; ctx.textAlign = "right"; ctx.fillText(sec.title, W - pad, y); y += 34;
+          sec.rows.forEach(r => {
+            ctx.fillStyle = "#0f172a"; ctx.font = "19px sans-serif"; ctx.textAlign = "right"; ctx.fillText(r.label, W - pad, y);
+            ctx.fillStyle = "#475569"; ctx.textAlign = "left"; ctx.fillText(r.value, pad, y); y += 32;
           });
-          setTimeout(() => { if (currentSlide.parentNode === card) currentSlide.remove(); spotAnimating = false; }, 560);
+          y += 12;
+        });
+        ctx.fillStyle = "#64748b"; ctx.font = "16px sans-serif"; ctx.textAlign = "center"; ctx.fillText("Tdallal Apps · تدلّل آبس", W / 2, H - 22);
+        const a = document.createElement("a"); a.download = `hisabati_${todayStr()}.png`; a.href = cv.toDataURL("image/png"); a.click();
+        toast(t("saved"));
+      }
+      function openExportCard(card) {
+        const secs = card.sections.map(s => `<div class="st-sec-title">${esc(s.title)}</div>${s.rows.map(r => `<div class="st-row"><span>${esc(r.label)}</span><b>${esc(r.value)}</b></div>`).join("")}`).join("");
+        openSheet(t("export"), `
+          <div class="statement-card">
+            <div class="st-head"><div><div style="font-weight:900;font-size:0.96rem;">${esc(card.title)}</div><div style="font-size:0.71rem;color:#64748b;">${esc(card.subtitle)}</div></div><span style="font-size:0.7rem;font-weight:800;color:#5A3B8C;">تدلّل آبس</span></div>
+            <div class="st-hero"><div style="font-size:0.68rem;color:#cbd5e1;">${esc(card.heroLabel)}</div><div style="font-size:1.2rem;font-weight:900;margin-top:2px;">${esc(card.heroValue)}</div></div>
+            ${secs}
+          </div>
+          <div class="grid-2 no-print">
+            <button type="button" class="btn-primary amber" id="exPngBtn">${t("savePng")}</button>
+            <button type="button" class="btn-primary" id="exPdfBtn">${t("printPdf")}</button>
+          </div>
+          <a class="btn-ghost no-print" style="text-align:center;text-decoration:none;" href="https://wa.me/?text=${encodeURIComponent(card.waText)}" target="_blank" rel="noopener noreferrer">${t("shareWa")}</a>
+        `, () => { byId("exPngBtn").onclick = () => downloadCardPng(card); byId("exPdfBtn").onclick = () => window.print(); });
+      }
+
+      // === CHROME ===
+      function renderChrome() {
+        document.documentElement.lang = state.lang;
+        document.documentElement.dir = state.lang === "ar" ? "rtl" : "ltr";
+        document.documentElement.dataset.theme = state.theme;
+        byId("metaThemeColor").setAttribute("content", state.theme === "dark" ? "#0c1020" : "#eef2f8");
+        byId("brandName").textContent = t("brand");
+        byId("langBtn").textContent = state.lang === "ar" ? "EN" : "ع";
+        byId("privacyBtn").innerHTML = state.hideAmounts ? ICONS.eyeOff : ICONS.eye;
+        byId("themeBtn").innerHTML = state.theme === "dark" ? ICONS.sun : ICONS.moon;
+        byId("settingsBtn").innerHTML = ICONS.gear;
+        const tabs = [
+          { id: "home", ico: ICONS.home, label: t("navHome") },
+          { id: "debts", ico: ICONS.debts, label: t("navDebts") },
+          { id: "cost", ico: ICONS.cost, label: t("navCost"), cls: "cost-tab" },
+          { id: "vault", ico: ICONS.vault, label: t("navVault") },
+          { id: "obligations", ico: ICONS.obl, label: t("navObl") }
+        ];
+        byId("bottomDock").innerHTML = tabs.map(x => `<button type="button" class="nav-btn ${x.cls || ""} ${activeTab === x.id ? "active" : ""}" data-nav="${x.id}">${x.ico}<span>${esc(x.label)}</span></button>`).join("");
+        byId("bottomDock").querySelectorAll("[data-nav]").forEach(b => b.onclick = () => switchTab(b.dataset.nav));
+      }
+
+      // === VIEW 1: HOME ===
+      function renderHome() {
+        let totalIn = 0, totalOut = 0;
+        state.debts.forEach(d => { const rem = Math.max(0, (Number(d.amount) || 0) - (Number(d.paid) || 0)); if (d.type === "in") totalIn += rem; else totalOut += rem; });
+        const net = totalIn - totalOut;
+        const groCnt = state.checklists.grocery.filter(x => x.checked).length;
+        const bldCnt = state.checklists.build.filter(x => x.checked).length;
+        const alerts = [];
+        state.debts.filter(d => d.due && d.amount > d.paid).forEach(d => alerts.push({ title: d.name, sub: `${d.type === "in" ? t("owedSingle") : t("iOweSingle")} · ${d.due}`, amt: fmt(d.amount - d.paid) }));
+        state.plans.filter(p => !p.recharged).forEach(p => alerts.push({ title: p.label, sub: `${p.carrier} · ${t("notRecharged")}`, amt: fmt(p.amount) }));
+        state.jamiyas.filter(j => !j.paid).forEach(j => alerts.push({ title: j.name, sub: t("notPaid"), amt: fmt(j.amount) }));
+
+        byId("view-home").innerHTML = `
+          <div class="hero">
+            <div class="hero-top"><span class="hero-label">${t("netTitle")}</span><span class="hero-badge ${net > 0 ? "ok" : (net < 0 ? "warn" : "")}">${net > 0 ? t("ahead") : (net < 0 ? t("behind") : t("even"))}</span></div>
+            <div class="hero-value">${esc(fmt(net))}</div>
+            <div class="hero-split">
+              <div class="split-box"><small>${t("owedToMe")}</small><strong style="color:#6ee7b7">${esc(fmt(totalIn))}</strong></div>
+              <div class="split-box"><small>${t("iOwe")}</small><strong style="color:#fda4af">${esc(fmt(totalOut))}</strong></div>
+            </div>
+            <div class="hero-cash-row">
+              <button type="button" class="hero-pill-btn" id="hVaultPill">${t("vault")}: ${esc(fmt(state.vault.balance))}</button>
+              <button type="button" class="hero-pill-btn gold" id="hAddCashBtn">${t("addCash")}</button>
+            </div>
+          </div>
+
+          <div class="grid-2x2">
+            <button type="button" class="tile-card amber" id="scCost"><div class="tile-ico">${ICONS.cost}</div><div class="tile-title">${t("costTitle")}</div><div class="tile-sub">${t("costSub")}${groCnt + bldCnt ? ` · ${groCnt + bldCnt}` : ""}</div></button>
+            <button type="button" class="tile-card" id="scDebts"><div class="tile-ico">${ICONS.debts}</div><div class="tile-title">${t("navDebts")}</div><div class="tile-sub">${t("debtsSub")} · ${state.debts.filter(d => d.amount > d.paid).length}</div></button>
+            <button type="button" class="tile-card green" id="scVault"><div class="tile-ico">${ICONS.vault}</div><div class="tile-title">${t("navVault")}</div><div class="tile-sub">${t("vaultSub")} · ${state.vault.goals.length}</div></button>
+            <button type="button" class="tile-card rose" id="scObl"><div class="tile-ico">${ICONS.obl}</div><div class="tile-title">${t("navObl")}</div><div class="tile-sub">${t("oblSub")} · ${alerts.length}</div></button>
+          </div>
+
+          <div class="quick-strip">
+            <button type="button" class="quick-btn" id="qGro">${t("groShortcut")}</button>
+            <button type="button" class="quick-btn" id="qBld">${t("bldShortcut")}</button>
+            <button type="button" class="quick-btn" id="qDebt">${t("addDebt")}</button>
+          </div>
+
+          <div class="sec-head"><span>${ICONS.bell} ${t("alertsTitle")}</span><span>${alerts.length}</span></div>
+          ${alerts.length ? alerts.slice(0, 3).map(a => `<div class="row-card"><div class="row-main"><div class="row-title">${esc(a.title)}</div><div class="row-sub">${esc(a.sub)}</div></div><div class="row-amt amber">${esc(a.amt)}</div></div>`).join("") : `<div class="hint-card" style="text-align:center;color:var(--muted);">${t("noAlerts")}</div>`}
+        `;
+        byId("hVaultPill").onclick = () => { vaultTab = "balance"; switchTab("vault"); };
+        byId("hAddCashBtn").onclick = () => openVaultTx("in");
+        byId("scCost").onclick = () => { costScreen = "hub"; switchTab("cost"); };
+        byId("scDebts").onclick = () => switchTab("debts");
+        byId("scVault").onclick = () => { vaultTab = "balance"; switchTab("vault"); };
+        byId("scObl").onclick = () => switchTab("obligations");
+        byId("qGro").onclick = () => { costScreen = "grocery"; activeCat = "ALL"; listFilter = "all"; switchTab("cost"); };
+        byId("qBld").onclick = () => { costScreen = "build"; activeCat = "ALL"; listFilter = "all"; switchTab("cost"); };
+        byId("qDebt").onclick = openAddDebtModal;
+      }
+
+      // === VIEW 2: DEBTS ===
+      function renderDebts() {
+        const q = debtsSearch.trim().toLowerCase();
+        const list = state.debts.filter(d => {
+          if (debtsFilter === "rem" && d.amount <= d.paid) return false;
+          if (debtsFilter === "done" && d.amount > d.paid) return false;
+          if (q && !d.name.toLowerCase().includes(q)) return false;
+          return true;
+        });
+        byId("view-debts").innerHTML = `
+          <div class="page-head"><div class="page-title">${t("navDebts")}</div><button type="button" class="btn-add-sm" id="dAddBtn">${t("addDebt")}</button></div>
+          ${state.debts.length ? `
+            <input type="search" class="input" id="dSearchInp" placeholder="${t("searchPlaceholder")}" value="${esc(debtsSearch)}" />
+            <div class="chips">
+              <button type="button" class="chip ${debtsFilter === "all" ? "active" : ""}" data-df="all">${t("all")} (${state.debts.length})</button>
+              <button type="button" class="chip amber ${debtsFilter === "rem" ? "active" : ""}" data-df="rem">${t("remaining")}</button>
+              <button type="button" class="chip ${debtsFilter === "done" ? "active" : ""}" data-df="done">${t("settled")}</button>
+            </div>
+            ${list.map(d => { const rem = Math.max(0, d.amount - d.paid); return `<div class="row-card click" data-did="${esc(d.id)}"><div class="avatar ${d.type}">${esc(d.name.charAt(0))}</div><div class="row-main"><div class="row-title">${esc(d.name)}</div><div class="row-sub">${d.type === "in" ? t("owedSingle") : t("iOweSingle")}${d.due ? ` · ${esc(d.due)}` : ""}</div></div><div class="row-end"><div class="row-amt ${d.type}">${esc(fmt(rem))}</div><span class="status-tag ${rem === 0 ? "ok" : "warn"}">${rem === 0 ? t("settled") : t("remaining")}</span></div></div>`; }).join("")}
+          ` : `<div class="empty-guide"><div class="empty-title">${t("emptyDebtsTitle")}</div><div class="empty-desc">${t("emptyDebtsDesc")}</div><button type="button" class="btn-primary" id="dEmptyAdd" style="max-width:220px;">${t("addFirstDebt")}</button></div>`}
+        `;
+        byId("dAddBtn").onclick = openAddDebtModal;
+        const ea = byId("dEmptyAdd"); if (ea) ea.onclick = openAddDebtModal;
+        const si = byId("dSearchInp"); if (si) si.oninput = e => { debtsSearch = e.target.value; renderDebts(); };
+        byId("view-debts").querySelectorAll("[data-df]").forEach(b => b.onclick = () => { debtsFilter = b.dataset.df; renderDebts(); });
+        byId("view-debts").querySelectorAll("[data-did]").forEach(c => c.onclick = () => openDebtDetail(c.dataset.did));
+      }
+
+      function openAddDebtModal() {
+        openSheet(t("addDebt"), `
+          <div class="field"><label>اسم الشخص / Name</label><input class="input" id="dnName" placeholder="مثال: أبو محمد" /></div>
+          <div class="grid-2">
+            <div class="field"><label>النوع / Type</label><select class="select" id="dnType"><option value="in">${t("owedSingle")}</option><option value="out">${t("iOweSingle")}</option></select></div>
+            <div class="field"><label>المبلغ / Amount (${t("curr")})</label><input type="number" class="input" id="dnAmt" inputmode="numeric" /></div>
+          </div>
+          <div class="field"><label>موعد الدفع (اختياري)</label><input type="date" class="input" id="dnDue" /></div>
+          <button type="button" class="btn-primary" id="dnSave">${t("save")}</button>
+        `, () => {
+          byId("dnSave").onclick = () => {
+            const name = byId("dnName").value.trim(), amount = Number(byId("dnAmt").value) || 0;
+            if (!name || amount <= 0) { toast("أدخل اسم ومبلغ صحيح"); return; }
+            state.debts.unshift({ id: uid("d"), name, type: byId("dnType").value, amount, paid: 0, due: byId("dnDue").value, date: todayStr() });
+            save(); stepBack(); render(); toast(t("saved"));
+          };
+        });
+      }
+      function openDebtDetail(id) {
+        const d = state.debts.find(x => x.id === id); if (!d) return;
+        const rem = Math.max(0, d.amount - d.paid);
+        openSheet(d.name, `
+          <div class="hint-card">${d.type === "in" ? t("owedSingle") : t("iOweSingle")} · ${t("remaining")}: <b>${esc(fmt(rem, true))}</b></div>
+          <div class="field"><label>المبلغ المدفوع (${t("curr")})</label><input type="number" class="input" id="dpAmt" inputmode="numeric" placeholder="${rem}" /></div>
+          <div class="grid-2"><button type="button" class="btn-primary" id="dpPay">${t("save")}</button><button type="button" class="btn-danger" id="dpDel">${t("delete")}</button></div>
+        `, () => {
+          byId("dpPay").onclick = () => { const a = Number(byId("dpAmt").value) || 0; if (a <= 0) return; d.paid = Math.min(d.amount, d.paid + a); save(); stepBack(); render(); toast(t("saved")); };
+          byId("dpDel").onclick = () => { state.debts = state.debts.filter(x => x.id !== id); save(); stepBack(); render(); };
+        });
+      }
+
+      // === VIEW 3: COST HUB (3 SEPARATED CLEAN CARDS!) ===
+      function renderCost() {
+        const el = byId("view-cost");
+        const groSel = state.checklists.grocery.filter(x => x.checked).length;
+        const bldSel = state.checklists.build.filter(x => x.checked).length;
+
+        if (costScreen === "hub") {
+          el.innerHTML = `
+            <div class="page-head">
+              <div><div class="page-title">${t("costTitle")}</div><div style="font-size:0.71rem;color:var(--muted-2);">${t("costHint")}</div></div>
+              <button type="button" class="ico-btn" id="cHelpBtn">${ICONS.help}</button>
+            </div>
+            <button type="button" class="mode-card amber" id="goCalc"><div class="mode-ico">${ICONS.cost}</div><div class="mode-body"><div class="mode-title">${t("calcTitle")}</div><div class="mode-sub">${t("calcDesc")}</div></div></button>
+            <button type="button" class="mode-card green" id="goGro"><div class="mode-ico">${ICONS.cart}</div><div class="mode-body"><div class="mode-title">${t("groTitle")} (${groSel})</div><div class="mode-sub">${t("groDesc")}</div></div></button>
+            <button type="button" class="mode-card violet" id="goBld"><div class="mode-ico">${ICONS.brick}</div><div class="mode-body"><div class="mode-title">${t("bldTitle")} (${bldSel})</div><div class="mode-sub">${t("bldDesc")}</div></div></button>`;
+          byId("cHelpBtn").onclick = () => openSheet(t("costTitle"), `<div style="display:flex;flex-direction:column;gap:8px;"><div class="hint-card"><b>1. ${t("calcTitle")}:</b> ${t("calcDesc")}</div><div class="hint-card"><b>2. ${t("groTitle")}:</b> ${t("groDesc")}</div><div class="hint-card"><b>3. ${t("bldTitle")}:</b> ${t("bldDesc")}</div></div>`);
+          byId("goCalc").onclick = () => { costScreen = "calc"; renderCost(); };
+          byId("goGro").onclick = () => { costScreen = "grocery"; activeCat = "ALL"; listFilter = "all"; listSearch = ""; renderCost(); };
+          byId("goBld").onclick = () => { costScreen = "build"; activeCat = "ALL"; listFilter = "all"; listSearch = ""; renderCost(); };
+          return;
         }
-        updateSpotDots();
-      }
 
-      function restartSpotlightTimer() {
-        if (spotTimer) { clearInterval(spotTimer); spotTimer = null; }
-        if (motion === "off") return;
-        spotTimer = setInterval(() => {
-          if (spotPaused || document.hidden || spotAnimating) return;
-          spotIdx = (spotIdx + 1) % APPS.length;
-          renderSpotlight(true);
-        }, 4000);
-      }
+        if (costScreen === "calc") {
+          const tplNames = { build: t("tplBuild"), measure: t("tplMeasure"), grocery: t("tplGrocery"), job: t("tplJob") };
+          const tpl = state.cost.template;
+          const items = state.cost.items.filter(x => x.tpl === tpl);
+          let subtotal = 0;
+          items.forEach(it => subtotal += tpl === "measure" ? (it.len * it.wid * (it.count || 1) * it.unitPrice) : (it.qty * it.unitPrice));
+          const adjVal = state.cost.adjEnabled ? Math.round(subtotal * (Number(state.cost.adjPct) || 0) / 100) : 0;
+          const grand = state.cost.adjEnabled ? (state.cost.adjMode === "disc" ? Math.max(0, subtotal - adjVal) : subtotal + adjVal) : subtotal;
+          const diff = state.vault.balance - grand;
 
-      function setupScrollReveal() {
-        if (revealObserver) { revealObserver.disconnect(); revealObserver = null; }
-        const cards = document.querySelectorAll(".app-row");
-        cards.forEach(c => c.classList.add("in-view"));
-        if (motion === "off" || !("IntersectionObserver" in window)) return;
-        const vh = window.innerHeight || 800;
-        const belowFold = [];
-        cards.forEach(card => {
-          const rect = card.getBoundingClientRect();
-          if (rect.top > vh + 24) {
-            card.style.opacity = "0";
-            card.style.transform = "translate3d(0, 14px, 0) scale(0.985)";
-            belowFold.push(card);
-          }
-        });
-        if (!belowFold.length) return;
-        revealObserver = new IntersectionObserver((entries) => {
-          entries.forEach(entry => {
-            if (entry.isIntersecting) {
-              entry.target.style.opacity = "1";
-              entry.target.style.transform = "translate3d(0, 0, 0) scale(1)";
-              revealObserver.unobserve(entry.target);
-            }
-          });
-        }, { threshold: 0.05 });
-        belowFold.forEach(c => revealObserver.observe(c));
-      }
-
-      function render() {
-        const i = t();
-        document.documentElement.lang = lang;
-        document.documentElement.dir = i.dir;
-        document.title = i.pageTitle;
-
-        byId("brandName").textContent = i.brand;
-        byId("splashTitle").textContent = i.brand;
-        byId("searchInput").placeholder = i.searchPh;
-        byId("langToggle").textContent = i.langBtn;
-        byId("themeToggle").textContent = theme === "dark" ? "☀️" : "🌙";
-        byId("filterBtnText").textContent = i.filterBtn;
-        byId("searchClear").classList.toggle("show", q.length > 0);
-
-        const activeFilterCount = (activeCat !== "all" ? 1 : 0) + (activeStatus !== "all" ? 1 : 0) + (activeSort !== "featured" ? 1 : 0);
-        byId("filterTrigger").classList.toggle("has-active", activeFilterCount > 0);
-        const badge = byId("filterBadge");
-        badge.style.display = activeFilterCount > 0 ? "inline-flex" : "none";
-        badge.textContent = String(activeFilterCount);
-
-        const af = byId("activeFilters");
-        const chips = [];
-        if (activeCat !== "all") chips.push({ k: "cat", label: i.cats.find(c => c.id === activeCat)?.label || activeCat });
-        if (activeStatus !== "all") chips.push({ k: "status", label: i.statuses.find(s => s.id === activeStatus)?.label || activeStatus });
-        if (activeSort !== "featured") chips.push({ k: "sort", label: i.sorts.find(s => s.id === activeSort)?.label || activeSort });
-        if (chips.length) {
-          af.classList.add("show");
-          af.innerHTML = chips.map(ch => `<button type="button" class="af-chip" data-rm="${esc(ch.k)}">${esc(ch.label)} ✕</button>`).join("");
-          af.querySelectorAll("[data-rm]").forEach(btn => {
-            btn.onclick = () => {
-              if (btn.dataset.rm === "cat") activeCat = "all";
-              if (btn.dataset.rm === "status") activeStatus = "all";
-              if (btn.dataset.rm === "sort") activeSort = "featured";
-              render();
-              if (filterOpen) renderFilterPopover();
-            };
-          });
-        } else { af.classList.remove("show"); af.innerHTML = ""; }
-
-        const nq = normText(q);
-        let filtered = APPS.filter(a => {
-          const okCat = activeCat === "all" || a.cat === activeCat;
-          const okStatus = activeStatus === "all" || a.status === activeStatus;
-          if (!nq) return okCat && okStatus;
-          const hay = [a.ar.name, a.ar.sub, a.ar.desc, a.ar.catName, ...(a.ar.features || []), a.en.name, a.en.sub, a.en.desc, a.en.catName, ...(a.en.features || []), a.version].map(normText).join(" ");
-          return okCat && okStatus && hay.includes(nq);
-        });
-        if (activeSort === "alpha") filtered = filtered.slice().sort((a, b) => a[lang].name.localeCompare(b[lang].name, lang));
-
-        byId("sectionLabel").textContent = activeCat === "all" ? i.allApps : (i.cats.find(c => c.id === activeCat)?.label || i.allApps);
-        byId("sectionCount").textContent = i.appsLabel(filtered.length);
-
-        const listEl = byId("appsList");
-        if (!filtered.length) {
-          listEl.innerHTML = `<div class="empty">${esc(i.emptyMsg)}</div>`;
-        } else {
-          listEl.innerHTML = filtered.map(a => {
-            const d = a[lang], iconChar = lang === "ar" ? a.iconAr : a.iconEn;
-            const tagCls = a.status === "soon" ? "soon" : "ok";
-            const tagTxt = a.status === "soon" ? i.soonTag : i.availTag;
-            return `<article class="app-row" data-app="${esc(a.id)}" style="--app-tint:${esc(a.tint)};--app-tint-strong:${esc(a.tintStrong)};--app-border:${esc(a.borderCol)};--app-glow:${esc(a.glow)}">
-              <div class="app-icon" style="background:${esc(a.grad)}">${esc(iconChar)}</div>
-              <div class="app-info">
-                <div class="app-name">${esc(d.name)}</div>
-                <div class="app-sub">${esc(d.sub)}</div>
-                <div class="app-meta"><span class="tag ${tagCls}">${esc(tagTxt)}</span><span class="tag cat">${esc(d.catName)}</span><span>${esc(a.version)}</span></div>
+          el.innerHTML = `
+            <div class="subbar">
+              <button type="button" class="back-pill" id="cBack">${t("back")}</button>
+              <span style="font-weight:800;font-size:0.86rem;">${t("calcTitle")}</span>
+              <span style="width:34px;"></span>
+            </div>
+            <div class="chips">${Object.keys(tplNames).map(k => `<button type="button" class="chip amber ${tpl === k ? "active" : ""}" data-tpl="${k}">${tplNames[k]}</button>`).join("")}</div>
+            <div class="hero amber-g">
+              <div class="hero-top"><span class="hero-label">${t("totalEst")} (${tplNames[tpl]})</span><span class="hero-badge">${state.cost.adjEnabled ? `${state.cost.adjMode === "disc" ? "-" : "+"}${state.cost.adjPct}%` : t("adjOff")}</span></div>
+              <div class="hero-value">${esc(fmt(grand))}</div>
+              <div class="hero-split">
+                <div class="split-box"><small>${t("baseCost")}</small><strong>${esc(fmt(subtotal))}</strong></div>
+                <div class="split-box"><small>${t("vsVault")}</small><strong style="color:${diff >= 0 ? "#6ee7b7" : "#fda4af"}">${diff >= 0 ? t("enough") : `${t("shortBy")} ${fmt(Math.abs(diff))}`}</strong></div>
               </div>
-              <button type="button" class="row-btn" data-app-btn="${esc(a.id)}">${esc(a.status === "soon" ? i.viewBtn : i.installBtn)}</button>
-            </article>`;
-          }).join("");
-          listEl.querySelectorAll("[data-app]").forEach(el => {
-            el.onclick = () => flashAndRun(el, () => openApp(el.dataset.app));
-          });
-          listEl.querySelectorAll("[data-app-btn]").forEach(btn => {
-            btn.onclick = (e) => {
-              e.stopPropagation();
-              const card = btn.closest(".app-row");
-              const target = APPS.find(x => x.id === btn.dataset.appBtn);
-              flashAndRun(card, () => {
-                if (target && target.status !== "soon") openDownloadConfirm(target.id);
-                else openApp(btn.dataset.appBtn);
-              });
-            };
-          });
-          setupScrollReveal();
+              <div class="hero-actions">
+                <button type="button" class="hero-btn amber" id="cAddBtn">${t("addItem")}</button>
+                <button type="button" class="hero-btn" id="cExpBtn">${ICONS.exp} ${t("export")}</button>
+              </div>
+            </div>
+
+            <div class="card" style="display:flex;flex-direction:column;gap:8px;">
+              <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;">
+                <span style="font-size:0.8rem;font-weight:800;">${t("adjTitle")}</span>
+                <button type="button" class="toggle-btn ${state.cost.adjEnabled ? "on" : ""}" id="adjToggle">${state.cost.adjEnabled ? t("adjOn") : t("adjOff")}</button>
+              </div>
+              ${state.cost.adjEnabled ? `
+                <div class="grid-2">
+                  <select class="select" id="adjModeSel">
+                    <option value="add" ${state.cost.adjMode === "add" ? "selected" : ""}>${t("adjAdd")}</option>
+                    <option value="disc" ${state.cost.adjMode === "disc" ? "selected" : ""}>${t("adjDisc")}</option>
+                  </select>
+                  <input type="number" class="input" id="adjPctInp" min="0" max="90" value="${state.cost.adjPct}" placeholder="10" style="text-align:center;" />
+                </div>` : ""}
+            </div>
+
+            ${items.length ? items.map(it => {
+              const val = tpl === "measure" ? it.len * it.wid * (it.count || 1) * it.unitPrice : it.qty * it.unitPrice;
+              const sub = tpl === "measure" ? `${it.len}×${it.wid} م × ${it.count || 1}` : `${it.qty} ${it.unit || ""} × ${fmt(it.unitPrice, true)}`;
+              return `<div class="row-card"><div class="row-main"><div class="row-title">${esc(it.name)}</div><div class="row-sub">${esc(sub)}</div></div><div class="row-amt amber">${esc(fmt(val))}</div><button type="button" class="mini-btn" data-del="${esc(it.id)}">✕</button></div>`;
+            }).join("") : `<div class="empty-guide"><div class="empty-title">${t("emptyCostTitle")}</div><div class="empty-desc">${t("emptyCostDesc")}</div></div>`}
+          `;
+
+          byId("cBack").onclick = () => { costScreen = "hub"; renderCost(); };
+          el.querySelectorAll("[data-tpl]").forEach(b => b.onclick = () => { state.cost.template = b.dataset.tpl; save(); renderCost(); });
+          byId("adjToggle").onclick = () => { state.cost.adjEnabled = !state.cost.adjEnabled; save(); renderCost(); };
+          const am = byId("adjModeSel"); if (am) am.onchange = e => { state.cost.adjMode = e.target.value; save(); renderCost(); };
+          const ap = byId("adjPctInp"); if (ap) ap.onchange = e => { state.cost.adjPct = Math.max(0, Math.min(90, Number(e.target.value) || 0)); save(); renderCost(); };
+          byId("cAddBtn").onclick = () => {
+            openSheet(t("addItem"), tpl === "measure" ? `
+              <div class="field"><label>اسم المكان (مثال: غرفة استقبال / شباك)</label><input class="input" id="ciName" /></div>
+              <div class="grid-3">
+                <div class="field"><label>الطول (م)</label><input type="number" step="0.1" class="input" id="ciLen" /></div>
+                <div class="field"><label>العرض (م)</label><input type="number" step="0.1" class="input" id="ciWid" /></div>
+                <div class="field"><label>العدد</label><input type="number" class="input" id="ciCnt" value="1" /></div>
+              </div>
+              <div class="field"><label>سعر المتر الواحد (${t("curr")})</label><input type="number" class="input" id="ciPrice" /></div>
+              <button type="button" class="btn-primary amber" id="ciSave">${t("save")}</button>
+            ` : `
+              <div class="field"><label>اسم الحاجة أو المادة</label><input class="input" id="ciName" placeholder="مثال: سمنت / بلوك / لحم" /></div>
+              <div class="grid-2">
+                <div class="field"><label>العدد / الكمية</label><input type="number" step="0.1" class="input" id="ciQty" value="1" /></div>
+                <div class="field"><label>الوحدة</label><select class="select" id="ciUnit">${UNITS.map(u => `<option>${u}</option>`).join("")}</select></div>
+              </div>
+              <div class="field"><label>سعر الوحدة الوحدة (${t("curr")})</label><input type="number" class="input" id="ciPrice" /></div>
+              <button type="button" class="btn-primary amber" id="ciSave">${t("save")}</button>
+            `, () => {
+              byId("ciSave").onclick = () => {
+                const name = byId("ciName").value.trim(), unitPrice = Number(byId("ciPrice").value) || 0;
+                if (!name || unitPrice <= 0) { toast("أدخل اسم وسعر صحيح"); return; }
+                const obj = { id: uid("ce"), tpl, name, unitPrice };
+                if (tpl === "measure") { obj.len = Number(byId("ciLen").value) || 0; obj.wid = Number(byId("ciWid").value) || 0; obj.count = Number(byId("ciCnt").value) || 1; }
+                else { obj.qty = Number(byId("ciQty").value) || 1; obj.unit = byId("ciUnit").value; }
+                state.cost.items.unshift(obj); save(); stepBack(); renderCost(); toast(t("saved"));
+              };
+            });
+          };
+          el.querySelectorAll("[data-del]").forEach(b => b.onclick = () => { state.cost.items = state.cost.items.filter(x => x.id !== b.dataset.del); save(); renderCost(); });
+          byId("cExpBtn").onclick = () => {
+            if (!items.length) { toast(t("emptyCostTitle")); return; }
+            const rows = items.map(it => ({ label: `${it.name} (${tpl === "measure" ? `${it.len}×${it.wid}` : `${it.qty} ${it.unit || ""}`})`, value: fmt(tpl === "measure" ? it.len * it.wid * (it.count || 1) * it.unitPrice : it.qty * it.unitPrice, true) }));
+            if (state.cost.adjEnabled) rows.push({ label: `${state.cost.adjMode === "disc" ? t("adjDisc") : t("adjAdd")} (${state.cost.adjPct}%)`, value: fmt(adjVal, true) });
+            openExportCard({ title: tplNames[tpl], subtitle: todayStr(), heroLabel: t("totalEst"), heroValue: fmt(grand, true), sections: [{ title: tplNames[tpl], rows }], waText: `${tplNames[tpl]} (${todayStr()})\n` + rows.map(r => `• ${r.label}: ${r.value}`).join("\n") + `\n\n${t("totalEst")}: ${fmt(grand, true)}` });
+          };
+          return;
         }
 
-        renderSpotlight(false);
-        byId("openInstallBtn").textContent = i.quickInstall;
-        byId("openCustomBtn").textContent = i.quickCustom;
-        byId("openPrivacyBtn").textContent = i.quickPrivacy;
-        byId("footerCopy").textContent = i.footer;
-        byId("copyStoreLinkBtn").textContent = i.copyLink;
-        updateNetworkBar(false);
+        // SCREEN 3 & 4: DEDICATED GROCERY OR BUILDING LIST WITH INSTANT CATEGORY JUMP PILLS!
+        const isGro = costScreen === "grocery";
+        const allList = isGro ? state.checklists.grocery : state.checklists.build;
+        const cats = [...new Set(allList.map(x => x.cat))];
+        const selected = allList.filter(x => x.checked);
+        const mustSel = selected.filter(x => x.priority === "must");
+        const optSel = selected.filter(x => x.priority === "opt");
+        const q = listSearch.trim().toLowerCase();
+
+        const filtered = allList.filter(x => {
+          if (activeCat !== "ALL" && x.cat !== activeCat) return false;
+          if (listFilter === "checked" && !x.checked) return false;
+          if (listFilter === "must" && x.priority !== "must") return false;
+          if (listFilter === "opt" && x.priority !== "opt") return false;
+          if (q && !x.name.toLowerCase().includes(q)) return false;
+          return true;
+        });
+
+        el.innerHTML = `
+          <div class="subbar">
+            <button type="button" class="back-pill" id="cBack">${t("back")}</button>
+            <span style="font-weight:800;font-size:0.86rem;">${isGro ? t("groTitle") : t("bldTitle")}</span>
+            <button type="button" class="btn-add-sm amber" id="lAddCustom">${t("addCustom")}</button>
+          </div>
+          <div class="card" style="padding:9px 11px;display:flex;align-items:center;justify-content:space-between;gap:8px;border-color:rgba(244,166,42,0.4);">
+            <div style="font-size:0.74rem;font-weight:800;">${t("selected")}: <span style="color:var(--amber);">${selected.length}</span> · ${t("must")}: <span style="color:var(--rose);">${mustSel.length}</span> · ${t("opt")}: ${optSel.length}</div>
+            <button type="button" class="btn-add-sm amber" id="lExport">${ICONS.exp} ${t("export")}</button>
+          </div>
+          <input type="search" class="input" id="lSearch" placeholder="${t("searchPlaceholder")}" value="${esc(listSearch)}" />
+          <div class="chips">
+            <button type="button" class="chip ${isGro ? "green" : "amber"} ${activeCat === "ALL" ? "active" : ""}" data-cat="ALL">${t("all")} (${allList.length})</button>
+            ${cats.map(cat => `<button type="button" class="chip ${isGro ? "green" : "amber"} ${activeCat === cat ? "active" : ""}" data-cat="${esc(cat)}">${esc(cat)}</button>`).join("")}
+          </div>
+          <div class="chips">
+            <button type="button" class="chip ${listFilter === "all" ? "active" : ""}" data-lf="all">${t("all")}</button>
+            <button type="button" class="chip amber ${listFilter === "checked" ? "active" : ""}" data-lf="checked">${t("selected")} (${selected.length})</button>
+            <button type="button" class="chip ${listFilter === "must" ? "active" : ""}" data-lf="must">${t("must")}</button>
+            <button type="button" class="chip ${listFilter === "opt" ? "active" : ""}" data-lf="opt">${t("opt")}</button>
+          </div>
+          ${filtered.map(it => `
+            <div class="chk-row ${it.checked ? "checked" : ""}">
+              <button type="button" class="chk-box" data-tg="${esc(it.id)}">${it.checked ? "✓" : ""}</button>
+              <div class="row-main" data-tg="${esc(it.id)}" style="cursor:pointer;">
+                <div class="row-title" style="font-size:0.84rem;">${esc(it.name)}</div>
+                <div class="row-sub">${esc(it.cat)}</div>
+              </div>
+              <button type="button" class="qty-chip" data-qty="${esc(it.id)}">${it.qty ? esc(`${it.qty} ${it.unit || ""}`) : "الكمية"}</button>
+              <button type="button" class="prio-pill ${it.priority === "must" ? "must" : "opt"}" data-pr="${esc(it.id)}">${it.priority === "must" ? t("must") : t("opt")}</button>
+            </div>`).join("")}
+          ${selected.length ? `<button type="button" class="btn-danger" id="lClear">${t("clearSel")} (${selected.length})</button>` : ""}
+        `;
+
+        byId("cBack").onclick = () => { costScreen = "hub"; renderCost(); };
+        byId("lSearch").oninput = e => { listSearch = e.target.value; renderCost(); };
+        el.querySelectorAll("[data-cat]").forEach(b => b.onclick = () => { activeCat = b.dataset.cat; renderCost(); });
+        el.querySelectorAll("[data-lf]").forEach(b => b.onclick = () => { listFilter = b.dataset.lf; renderCost(); });
+        el.querySelectorAll("[data-tg]").forEach(b => b.onclick = () => { const it = allList.find(x => x.id === b.dataset.tg); if (it) { it.checked = !it.checked; save(); renderCost(); } });
+        el.querySelectorAll("[data-pr]").forEach(b => b.onclick = () => { const it = allList.find(x => x.id === b.dataset.pr); if (it) { it.priority = it.priority === "must" ? "opt" : "must"; save(); renderCost(); } });
+        el.querySelectorAll("[data-qty]").forEach(b => b.onclick = () => {
+          const it = allList.find(x => x.id === b.dataset.qty); if (!it) return;
+          openSheet(`كمية: ${it.name}`, `
+            <div class="grid-2">
+              <div class="field"><label>العدد / الكمية</label><input type="number" step="0.1" class="input" id="qtVal" value="${esc(it.qty)}" placeholder="مثال: 2" /></div>
+              <div class="field"><label>الوحدة</label><select class="select" id="qtUnit">${UNITS.map(u => `<option ${it.unit === u ? "selected" : ""}>${u}</option>`).join("")}</select></div>
+            </div>
+            <button type="button" class="btn-primary amber" id="qtSave">${t("save")}</button>
+          `, () => {
+            byId("qtSave").onclick = () => { it.qty = byId("qtVal").value.trim(); it.unit = byId("qtUnit").value; if (it.qty) it.checked = true; save(); stepBack(); renderCost(); };
+          });
+        });
+        const cl = byId("lClear"); if (cl) cl.onclick = () => { allList.forEach(x => x.checked = false); save(); renderCost(); };
+        byId("lAddCustom").onclick = () => {
+          openSheet(t("addCustom"), `
+            <div class="field"><label>اسم المادة</label><input class="input" id="lcName" /></div>
+            <div class="grid-2">
+              <div class="field"><label>الكمية</label><input type="number" step="0.1" class="input" id="lcQty" placeholder="1" /></div>
+              <div class="field"><label>الوحدة</label><select class="select" id="lcUnit">${UNITS.map(u => `<option>${u}</option>`).join("")}</select></div>
+            </div>
+            <div class="field"><label>الأهمية</label><select class="select" id="lcPr"><option value="must">${t("must")}</option><option value="opt">${t("opt")}</option></select></div>
+            <button type="button" class="btn-primary amber" id="lcSave">${t("save")}</button>
+          `, () => {
+            byId("lcSave").onclick = () => {
+              const name = byId("lcName").value.trim(); if (!name) return;
+              allList.unshift({ id: uid("chk"), cat: activeCat !== "ALL" ? activeCat : "إضافاتك الخاصة", name, qty: byId("lcQty").value.trim(), unit: byId("lcUnit").value, priority: byId("lcPr").value, checked: true });
+              save(); stepBack(); renderCost(); toast(t("saved"));
+            };
+          });
+        };
+        byId("lExport").onclick = () => {
+          if (!selected.length) { toast(t("noItemsSel")); return; }
+          const sections = [];
+          if (mustSel.length) sections.push({ title: `${t("must")} (${mustSel.length})`, rows: mustSel.map(x => ({ label: `• ${x.name}`, value: x.qty ? `${x.qty} ${x.unit || ""}` : x.cat })) });
+          if (optSel.length) sections.push({ title: `${t("opt")} (${optSel.length})`, rows: optSel.map(x => ({ label: `○ ${x.name}`, value: x.qty ? `${x.qty} ${x.unit || ""}` : x.cat })) });
+          const wa = [isGro ? t("groTitle") : t("bldTitle"), todayStr(), ...(mustSel.length ? ["", `★ ${t("must")}:`, ...mustSel.map(x => `• ${x.name}${x.qty ? ` (${x.qty} ${x.unit || ""})` : ""}`)] : []), ...(optSel.length ? ["", `○ ${t("opt")}:`, ...optSel.map(x => `- ${x.name}${x.qty ? ` (${x.qty} ${x.unit || ""})` : ""}`)] : []), "", "— حساباتي | تدلّل آبس"].join("\n");
+          openExportCard({ title: isGro ? t("groTitle") : t("bldTitle"), subtitle: todayStr(), heroLabel: t("selected"), heroValue: `${mustSel.length} ${t("must")} · ${optSel.length} ${t("opt")}`, sections, waText: wa });
+        };
       }
 
-      if (location.protocol === "https:" || location.protocol === "http:") {
-        fetch("./apps.json", { cache: "no-cache" }).then(r => (r.ok ? r.json() : null)).then(data => { if (Array.isArray(data) && data.length > 0) { APPS = data; render(); } }).catch(() => {});
-        if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js").catch(() => {});
+      // === VIEW 4: VAULT ===
+      function renderVault() {
+        const el = byId("view-vault");
+        const p = state.plan, inc = Number(p.income) || 0, sAmt = Math.round(inc * (Number(p.savePct) || 20) / 100);
+        const seg = `<div class="page-head"><div class="page-title">${t("vault")}</div><button type="button" class="btn-add-sm" id="vAddGoal">+ ${t("goals")}</button></div>
+          <div class="seg-bar c4">
+            <button type="button" class="seg-btn ${vaultTab === "balance" ? "active" : ""}" id="vtB">فلوسي</button>
+            <button type="button" class="seg-btn ${vaultTab === "goals" ? "active" : ""}" id="vtG">${t("goals")}</button>
+            <button type="button" class="seg-btn ${vaultTab === "plan" ? "active" : ""}" id="vtP">50/30/20</button>
+            <button type="button" class="seg-btn ${vaultTab === "report" ? "active" : ""}" id="vtR">${t("report")}</button>
+          </div>`;
+
+        if (vaultTab === "balance") {
+          el.innerHTML = seg + `<div class="hero violet"><div class="hero-top"><span class="hero-label">${t("vault")}</span></div><div class="hero-value">${esc(fmt(state.vault.balance))}</div><div class="hero-actions"><button type="button" class="hero-btn light" id="vIn">${t("addCash")}</button><button type="button" class="hero-btn" id="vOut">- سحب</button></div></div>
+            ${state.vault.history.length ? state.vault.history.slice(0, 12).map(h => `<div class="row-card"><div class="row-main"><div class="row-title">${esc(h.note || "")}</div><div class="row-sub">${esc(h.date)}</div></div><div class="row-amt ${h.type === "in" ? "in" : "out"}">${h.type === "in" ? "+" : "-"}${esc(fmt(h.amount))}</div></div>`).join("") : `<div class="empty-guide"><div class="empty-title">${t("emptyVaultTitle")}</div><div class="empty-desc">${t("emptyVaultDesc")}</div></div>`}`;
+        } else if (vaultTab === "goals") {
+          el.innerHTML = seg + (state.vault.goals.length ? state.vault.goals.map(g => { const pct = g.target > 0 ? Math.min(100, Math.round((g.saved || 0) / g.target * 100)) : 0; return `<div class="card"><div style="display:flex;justify-content:space-between;margin-bottom:6px;"><b>${esc(g.name)}</b><span class="status-tag ${pct >= 100 ? "ok" : "warn"}">${pct}%</span></div><div class="bar-track"><div class="bar-fill" style="width:${pct}%;"></div></div><div style="display:flex;justify-content:space-between;font-size:0.73rem;color:var(--muted);margin-top:6px;"><span>${esc(fmt(g.saved))}</span><span>${esc(fmt(g.target))}</span></div><div style="display:flex;gap:7px;margin-top:8px;"><button type="button" class="mini-btn" data-ga="${esc(g.id)}">+ زيادة</button><button type="button" class="mini-btn" data-gd="${esc(g.id)}">${t("delete")}</button></div></div>`; }).join("") : `<div class="empty-guide"><div class="empty-title">${t("emptyGoalsTitle")}</div><div class="empty-desc">${t("emptyGoalsDesc")}</div></div>`);
+        } else if (vaultTab === "plan") {
+          el.innerHTML = seg + `<div class="card"><div class="field"><label>دخلك الشهري (${t("curr")})</label><input type="number" class="input" id="pInc" value="${inc}" /></div><div class="grid-3" style="margin-bottom:10px;"><div class="hint-card" style="text-align:center;"><small>${p.needsPct}%</small><br/><b>${esc(fmt(Math.round(inc * p.needsPct / 100)))}</b></div><div class="hint-card" style="text-align:center;"><small>${p.wantsPct}%</small><br/><b>${esc(fmt(Math.round(inc * p.wantsPct / 100)))}</b></div><div class="hint-card" style="text-align:center;"><small>${p.savePct}%</small><br/><b style="color:var(--amber);">${esc(fmt(sAmt))}</b></div></div><button type="button" class="btn-primary amber" id="pSend">حول التوفير لقاصتي (${esc(fmt(sAmt))})</button></div>`;
+        } else {
+          const sumExp = state.expenses.reduce((a, x) => a + (Number(x.amount) || 0), 0);
+          const sumPl = state.plans.reduce((a, x) => a + (Number(x.amount) || 0), 0);
+          const sumJm = state.jamiyas.reduce((a, x) => a + (Number(x.amount) || 0), 0);
+          const sumCo = state.cost.items.reduce((a, x) => a + ((x.tpl === "measure" ? x.len * x.wid * (x.count || 1) : x.qty) * (x.unitPrice || 0)), 0);
+          const max = Math.max(1, sumExp, sumPl, sumJm, sumCo);
+          el.innerHTML = seg + `<div class="card"><div style="display:flex;align-items:center;gap:6px;font-weight:800;margin-bottom:11px;">${ICONS.chart} ${t("monthSummary")}</div>${[{ label: t("spentExp"), val: sumExp }, { label: t("spentPlans"), val: sumPl }, { label: t("spentJamiya"), val: sumJm }, { label: t("spentCost"), val: sumCo }].map(b => `<div style="margin-bottom:11px;"><div style="display:flex;justify-content:space-between;font-size:0.76rem;margin-bottom:4px;"><span>${b.label}</span><b>${esc(fmt(b.val))}</b></div><div class="bar-track"><div class="bar-fill" style="width:${Math.round(b.val / max * 100)}%;"></div></div></div>`).join("")}</div>`;
+        }
+        byId("vtB").onclick = () => { vaultTab = "balance"; renderVault(); };
+        byId("vtG").onclick = () => { vaultTab = "goals"; renderVault(); };
+        byId("vtP").onclick = () => { vaultTab = "plan"; renderVault(); };
+        byId("vtR").onclick = () => { vaultTab = "report"; renderVault(); };
+        byId("vAddGoal").onclick = () => openSheet(t("goals"), `<div class="field"><label>اسم الهدف</label><input class="input" id="gn" /></div><div class="field"><label>المبلغ المطلوب (${t("curr")})</label><input type="number" class="input" id="gt" /></div><button type="button" class="btn-primary" id="gs">${t("save")}</button>`, () => { byId("gs").onclick = () => { const n = byId("gn").value.trim(), tg = Number(byId("gt").value) || 0; if (!n || tg <= 0) return; state.vault.goals.push({ id: uid("g"), name: n, target: tg, saved: 0 }); vaultTab = "goals"; save(); stepBack(); renderVault(); }; });
+        const vi = byId("vIn"); if (vi) vi.onclick = () => openVaultTx("in");
+        const vo = byId("vOut"); if (vo) vo.onclick = () => openVaultTx("out");
+        const pi = byId("pInc"); if (pi) pi.onchange = e => { state.plan.income = Math.max(0, Number(e.target.value) || 0); save(); renderVault(); };
+        const ps = byId("pSend"); if (ps) ps.onclick = () => { if (sAmt <= 0) return; state.vault.balance += sAmt; state.vault.history.unshift({ id: uid("vh"), type: "in", amount: sAmt, note: "حصة توفير 50/30/20", date: todayStr() }); vaultTab = "balance"; save(); render(); toast(t("saved")); };
+        el.querySelectorAll("[data-ga]").forEach(b => b.onclick = () => { const g = state.vault.goals.find(x => x.id === b.dataset.ga); if (!g) return; openSheet(g.name, `<div class="field"><label>أضف مبلغ (${t("curr")})</label><input type="number" class="input" id="gaa" /></div><button type="button" class="btn-primary" id="gas">${t("save")}</button>`, () => { byId("gas").onclick = () => { g.saved = (g.saved || 0) + (Number(byId("gaa").value) || 0); save(); stepBack(); renderVault(); }; }); });
+        el.querySelectorAll("[data-gd]").forEach(b => b.onclick = () => { state.vault.goals = state.vault.goals.filter(x => x.id !== b.dataset.gd); save(); renderVault(); });
+      }
+      function openVaultTx(type) {
+        openSheet(type === "in" ? t("addCash") : "- سحب مبلغ", `<div class="field"><label>المبلغ (${t("curr")})</label><input type="number" inputmode="numeric" class="input" id="vxAmt" placeholder="مثال: 100000" /></div><div class="field"><label>ملاحظة (اختياري)</label><input class="input" id="vxNote" placeholder="راتب / مبلغ بيدي" /></div><button type="button" class="btn-primary" id="vxGo">${t("save")}</button>`, () => {
+          byId("vxGo").onclick = () => { const a = Number(byId("vxAmt").value) || 0; if (a <= 0) return; state.vault.balance = Math.max(0, state.vault.balance + (type === "in" ? a : -a)); state.vault.history.unshift({ id: uid("vh"), type, amount: a, note: byId("vxNote").value.trim() || (type === "in" ? "إضافة فلوس" : "سحب مبلغ"), date: todayStr() }); save(); stepBack(); render(); toast(t("saved")); };
+        });
       }
 
-      window.addEventListener("error", () => {});
-      window.addEventListener("unhandledrejection", () => {});
-      window.addEventListener("offline", () => updateNetworkBar(false));
-      window.addEventListener("online", () => updateNetworkBar(true));
+      // === VIEW 5: OBLIGATIONS ===
+      function renderObligations() {
+        const el = byId("view-obligations");
+        let body = "";
+        if (obFilter === "plans") body = state.plans.length ? state.plans.map(p => `<div class="row-card"><div class="row-main"><div class="row-title">${esc(p.label)}</div><div class="row-sub">${esc(p.carrier)} · ${esc(fmt(p.amount))}</div></div><button type="button" class="mini-btn" data-ptg="${esc(p.id)}">${p.recharged ? t("recharged") : t("notRecharged")}</button><button type="button" class="mini-btn" data-pdel="${esc(p.id)}">✕</button></div>`).join("") : `<div class="empty-guide"><div class="empty-title">${t("emptyPlansTitle")}</div><div class="empty-desc">${t("emptyPlansDesc")}</div></div>`;
+        else if (obFilter === "jamiya") body = state.jamiyas.length ? state.jamiyas.map(j => `<div class="row-card"><div class="row-main"><div class="row-title">${esc(j.name)}</div><div class="row-sub">${esc(fmt(j.amount))}</div></div><button type="button" class="mini-btn" data-jtg="${esc(j.id)}">${j.paid ? t("paid") : t("notPaid")}</button><button type="button" class="mini-btn" data-jdel="${esc(j.id)}">✕</button></div>`).join("") : `<div class="empty-guide"><div class="empty-title">${t("emptyJamiyaTitle")}</div><div class="empty-desc">${t("emptyJamiyaDesc")}</div></div>`;
+        else body = state.expenses.length ? state.expenses.map(x => `<div class="row-card"><div class="row-main"><div class="row-title">${esc(x.label)}</div><div class="row-sub">${esc(x.date)}</div></div><div class="row-amt out">${esc(fmt(x.amount))}</div><button type="button" class="mini-btn" data-edel="${esc(x.id)}">✕</button></div>`).join("") : `<div class="empty-guide"><div class="empty-title">${t("emptyExpTitle")}</div><div class="empty-desc">${t("emptyExpDesc")}</div></div>`;
 
-      const searchInput = byId("searchInput");
-      searchInput.addEventListener("input", (e) => { q = String(e.target.value || "").slice(0, 60); render(); });
-      searchInput.addEventListener("keydown", (e) => { if (e.key === "Enter") searchInput.blur(); });
-      byId("searchClear").addEventListener("click", () => { q = ""; searchInput.value = ""; render(); searchInput.focus(); });
-
-      byId("filterTrigger").addEventListener("click", (e) => { e.stopPropagation(); e.currentTarget.blur(); setFilterOpen(!filterOpen); });
-      document.addEventListener("click", (e) => { if (filterOpen && !byId("filterAnchor").contains(e.target)) setFilterOpen(false); });
-
-      byId("langToggle").addEventListener("click", (e) => { e.currentTarget.blur(); lang = lang === "ar" ? "en" : "ar"; safeStore.set("td_lang", lang); render(); if (filterOpen) renderFilterPopover(); });
-      byId("themeToggle").addEventListener("click", (e) => {
-        e.currentTarget.blur();
-        theme = theme === "dark" ? "light" : "dark";
-        document.documentElement.dataset.theme = theme;
-        safeStore.set("td_theme", theme);
-        byId("themeToggle").textContent = theme === "dark" ? "☀️" : "🌙";
-      });
-
-      byId("openInstallBtn").onclick = () => openInfo("install");
-      byId("openCustomBtn").onclick = () => openInfo("custom");
-      byId("openPrivacyBtn").onclick = () => openInfo("privacy");
-      byId("copyStoreLinkBtn").onclick = () => copyText(safeDownloadUrl(location.href) || "https://tdallal-apps.github.io/");
-      byId("backdrop").addEventListener("click", (e) => { if (e.target.id === "backdrop") closeSheet(); });
-      document.addEventListener("keydown", (e) => { if (e.key === "Escape") { closeSheet(); setFilterOpen(false); } });
-
-      const splash = byId("splash");
-      if (safeSession.get("td_splash_seen") === "1" || window.matchMedia?.("(prefers-reduced-motion: reduce)").matches) {
-        splash.classList.add("done");
-      } else {
-        safeSession.set("td_splash_seen", "1");
-        setTimeout(() => splash.classList.add("done"), 920);
+        el.innerHTML = `<div class="page-head"><div class="page-title">${t("navObl")}</div><button type="button" class="btn-add-sm" id="obAddBtn">+</button></div>
+          <div class="seg-bar c3"><button type="button" class="seg-btn ${obFilter === "plans" ? "active" : ""}" id="obP">${t("plans")}</button><button type="button" class="seg-btn ${obFilter === "jamiya" ? "active" : ""}" id="obJ">${t("jamiya")}</button><button type="button" class="seg-btn ${obFilter === "expenses" ? "active" : ""}" id="obE">${t("expenses")}</button></div>${body}`;
+        byId("obP").onclick = () => { obFilter = "plans"; renderObligations(); };
+        byId("obJ").onclick = () => { obFilter = "jamiya"; renderObligations(); };
+        byId("obE").onclick = () => { obFilter = "expenses"; renderObligations(); };
+        byId("obAddBtn").onclick = () => obFilter === "plans" ? openSheet(t("plans"), `<div class="field"><label>اسم الباقة</label><input class="input" id="plN" /></div><div class="field"><label>الشبكة</label><select class="select" id="plC"><option>زين العراق</option><option>آسياسيل</option><option>كورك</option><option>إنترنت منزلي</option></select></div><div class="field"><label>المبلغ (${t("curr")})</label><input type="number" class="input" id="plA" /></div><button type="button" class="btn-primary" id="plS">${t("save")}</button>`, () => { byId("plS").onclick = () => { const l = byId("plN").value.trim(), a = Number(byId("plA").value) || 0; if (!l || a <= 0) return; state.plans.unshift({ id: uid("pl"), label: l, carrier: byId("plC").value, amount: a, recharged: false }); save(); stepBack(); render(); }; }) : obFilter === "jamiya" ? openSheet(t("jamiya"), `<div class="field"><label>اسم الجمعية</label><input class="input" id="jmN" /></div><div class="field"><label>القسط (${t("curr")})</label><input type="number" class="input" id="jmA" /></div><button type="button" class="btn-primary" id="jmS">${t("save")}</button>`, () => { byId("jmS").onclick = () => { const n = byId("jmN").value.trim(), a = Number(byId("jmA").value) || 0; if (!n || a <= 0) return; state.jamiyas.unshift({ id: uid("jm"), name: n, amount: a, paid: false }); save(); stepBack(); render(); }; }) : openSheet(t("addExp"), `<div class="field"><label>شنو صرفت؟</label><input class="input" id="exN" /></div><div class="field"><label>المبلغ (${t("curr")})</label><input type="number" class="input" id="exA" /></div><button type="button" class="btn-primary" id="exS">${t("save")}</button>`, () => { byId("exS").onclick = () => { const n = byId("exN").value.trim(), a = Number(byId("exA").value) || 0; if (!n || a <= 0) return; state.expenses.unshift({ id: uid("ex"), label: n, amount: a, date: todayStr() }); save(); stepBack(); render(); }; });
+        el.querySelectorAll("[data-ptg]").forEach(b => b.onclick = () => { const p = state.plans.find(x => x.id === b.dataset.ptg); if (p) { p.recharged = !p.recharged; save(); render(); } });
+        el.querySelectorAll("[data-pdel]").forEach(b => b.onclick = () => { state.plans = state.plans.filter(x => x.id !== b.dataset.pdel); save(); render(); });
+        el.querySelectorAll("[data-jtg]").forEach(b => b.onclick = () => { const j = state.jamiyas.find(x => x.id === b.dataset.jtg); if (j) { j.paid = !j.paid; save(); render(); } });
+        el.querySelectorAll("[data-jdel]").forEach(b => b.onclick = () => { state.jamiyas = state.jamiyas.filter(x => x.id !== b.dataset.jdel); save(); render(); });
+        el.querySelectorAll("[data-edel]").forEach(b => b.onclick = () => { state.expenses = state.expenses.filter(x => x.id !== b.dataset.edel); save(); render(); });
       }
 
-      render();
-      restartSpotlightTimer();
+      // === SETTINGS ===
+      function openSettings() {
+        openSheet(t("settings"), `<div style="display:flex;flex-direction:column;gap:8px;">
+          <button type="button" class="btn-ghost" id="setPinBtn">${state.pin ? `${t("pinSet")} (✓)` : t("pinSet")}</button>
+          ${state.pin ? `<button type="button" class="btn-danger" id="setPinOff">${t("pinOff")}</button>` : ""}
+          <button type="button" class="btn-ghost" id="setExpJson">${t("backupOut")}</button>
+          <button type="button" class="btn-ghost" id="setImpJson">${t("backupIn")}</button>
+          <button type="button" class="btn-ghost" id="setDemoLoad">${t("demoLoad")}</button>
+          <button type="button" class="btn-danger" id="setResetAll">${t("demoClear")}</button>
+        </div>`, () => {
+          byId("setPinBtn").onclick = () => openSheet(t("pinSet"), `<div class="field"><label>4 أرقام فقط</label><input type="password" inputmode="numeric" maxlength="4" class="input" id="pinInp" placeholder="1234" /></div><button type="button" class="btn-primary" id="pinSaveBtn">${t("save")}</button>`, () => { byId("pinSaveBtn").onclick = () => { const v = byId("pinInp").value.trim(); if (!/^\d{4}$/.test(v)) { toast("أدخل 4 أرقام فقط"); return; } state.pin = v; save(); stepBack(); toast(t("saved")); }; });
+          const po = byId("setPinOff"); if (po) po.onclick = () => { state.pin = ""; save(); stepBack(); toast(t("saved")); };
+          byId("setExpJson").onclick = () => { const a = document.createElement("a"); a.href = URL.createObjectURL(new Blob([JSON.stringify(state, null, 2)], { type: "application/json" })); a.download = `hisabati_backup_${todayStr()}.json`; a.click(); toast(t("saved")); };
+          byId("setImpJson").onclick = () => byId("importFileInput").click();
+          byId("setDemoLoad").onclick = () => { state.debts = [{ id: uid("d"), name: "تجريبي — أحمد", type: "in", amount: 75000, paid: 25000, due: todayStr(), date: todayStr() }]; state.vault.balance = 250000; state.vault.goals = [{ id: uid("g"), name: "تجريبي — هدف توفير", target: 500000, saved: 200000 }]; state.plans = [{ id: uid("pl"), label: "باقة شهرية", carrier: "زين العراق", amount: 15000, recharged: false }]; save(); closeAllSheets(); render(); toast(t("saved")); };
+          byId("setResetAll").onclick = () => { const l = state.lang, th = state.theme; state = cleanState(); state.lang = l; state.theme = th; save(); closeAllSheets(); render(); toast(t("saved")); };
+        });
+      }
+
+      // === PIN LOCK ===
+      let pinEntry = "";
+      function checkPinOnStart() {
+        if (!state.pin) return;
+        const ov = byId("pinOverlay"); ov.classList.add("open"); byId("pinTitle").textContent = t("pinEnter");
+        const dots = () => { byId("pinDots").innerHTML = [0,1,2,3].map(i => `<span class="pin-dot ${i < pinEntry.length ? "fill" : ""}"></span>`).join(""); };
+        dots();
+        byId("pinPad").innerHTML = ["1","2","3","4","5","6","7","8","9","","0","⌫"].map(k => k ? `<button type="button" class="pin-key" data-k="${k}">${k}</button>` : `<div></div>`).join("");
+        byId("pinPad").querySelectorAll("[data-k]").forEach(b => b.onclick = () => {
+          const k = b.dataset.k; if (k === "⌫") pinEntry = pinEntry.slice(0, -1); else if (pinEntry.length < 4) pinEntry += k; dots();
+          if (pinEntry.length === 4) { if (pinEntry === state.pin) { ov.classList.remove("open"); pinEntry = ""; } else { toast(t("pinWrong")); pinEntry = ""; dots(); } }
+        });
+      }
+
+      function render() { renderChrome(); renderHome(); renderDebts(); renderCost(); renderVault(); renderObligations(); }
+      byId("langBtn").onclick = () => { state.lang = state.lang === "ar" ? "en" : "ar"; save(); render(); };
+      byId("privacyBtn").onclick = () => { state.hideAmounts = !state.hideAmounts; save(); render(); };
+      byId("themeBtn").onclick = () => { state.theme = state.theme === "dark" ? "light" : "dark"; save(); render(); };
+      byId("settingsBtn").onclick = openSettings;
+      byId("backdrop").addEventListener("click", e => { if (e.target.id === "backdrop") closeAllSheets(); });
+      byId("importFileInput").addEventListener("change", e => { const f = e.target.files?.[0]; e.target.value = ""; if (!f) return; const r = new FileReader(); r.onload = () => { try { state = { ...cleanState(), ...JSON.parse(String(r.result || "{}")) }; save(); closeAllSheets(); render(); toast(t("saved")); } catch { toast("ملف غير صالح"); } }; r.readAsText(f); });
+
+      try { history.replaceState({ h: "root" }, ""); } catch {}
+      render(); checkPinOnStart();
     })();
   </script>
 </body>
