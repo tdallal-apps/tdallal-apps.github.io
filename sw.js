@@ -1,4 +1,4 @@
-const CACHE = "tdallal-store-v5";
+const CACHE = "tdallal-store-v6";
 const SHELL = ["./", "./index.html", "./apps.json", "./favicon.svg", "./privacy.html", "./manifest.webmanifest"];
 
 self.addEventListener("install", (e) => {

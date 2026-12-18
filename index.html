@@ -139,10 +139,19 @@
     /* Sticky Glass Header */
     .header {
       position: sticky; top: 0; z-index: 40;
-      background: var(--glass-strong);
-      backdrop-filter: blur(var(--blur)) saturate(135%);
-      -webkit-backdrop-filter: blur(var(--blur)) saturate(135%);
+      background: var(--bg);
+      background-image: linear-gradient(180deg, rgba(11, 16, 32, 0.98) 0%, rgba(11, 16, 32, 0.94) 100%);
       border-bottom: 1px solid var(--border);
+      box-shadow: 0 10px 24px -18px rgba(0, 0, 0, 0.72);
+    }
+    html[data-theme="light"] .header {
+      background-image: linear-gradient(180deg, rgba(244, 246, 251, 0.98) 0%, rgba(244, 246, 251, 0.95) 100%);
+      box-shadow: 0 10px 22px -18px rgba(15, 23, 42, 0.25);
+    }
+    .header .spotlight-wrap {
+      max-width: 1080px; margin: 0 auto;
+      padding: 2px 12px 10px;
+      margin-bottom: 0;
     }
     .header-inner {
       max-width: 1080px; margin: 0 auto;
@@ -233,7 +242,7 @@
       -webkit-backdrop-filter: blur(22px) saturate(170%);
       border: 1px solid var(--border-shine);
       box-shadow: 0 16px 40px rgba(0, 0, 0, 0.32);
-      z-index: 65;
+      z-index: 75;
       opacity: 0;
       transform: translateY(-6px) scale(0.96);
       transform-origin: top center;
@@ -618,13 +627,13 @@
         </div>
       </div>
     </div>
-  </header>
-
-  <main id="top" class="main">
     <section class="spotlight-wrap" aria-label="المميزة">
       <div id="spotlightCard" class="spotlight"></div>
       <div id="spotDots" class="spot-dots" role="tablist" aria-label="التنقل"></div>
     </section>
+  </header>
+
+  <main id="top" class="main" style="padding-top:12px">
 
     <div id="activeFilters" class="active-filters"></div>
 
@@ -914,7 +923,9 @@
            <div class="dl-progress" id="dlProgress"><div class="dl-bar" id="dlBar"></div></div>
            <div class="dl-status-msg" id="dlStatusMsg"></div>
            <div class="sheet-actions" style="margin-top:12px">
-             <button type="button" class="btn-full safe-dl" id="confirmDirectDlBtn" ${(!dl || !navigator.onLine) ? "disabled" : ""}>${esc(dl ? i.confirmDlBtn : i.soonTag)}</button>
+             ${(dl && navigator.onLine)
+               ? `<a class="btn-full safe-dl" id="confirmDirectDlBtn" href="${esc(dl)}" rel="noopener noreferrer" style="text-decoration:none;display:flex;align-items:center;justify-content:center">${esc(i.confirmDlBtn)}</a>`
+               : `<button type="button" class="btn-full safe-dl" id="confirmDirectDlBtn" disabled>${esc(dl ? i.confirmDlBtn : i.soonTag)}</button>`}
              <button type="button" class="btn-sec" id="cancelDlBtn">${esc(i.cancelBtn)}</button>
            </div>
            ${!dl ? `<p style="font-size:0.69rem;color:var(--muted-2);text-align:center">${esc(i.dlUnavailableMsg)}</p>` : ""}
@@ -925,22 +936,28 @@
         const copyHashBtn = byId("copyHashBtn"); if (copyHashBtn) copyHashBtn.onclick = () => copyText(app.sha256);
         const goBtn = byId("confirmDirectDlBtn");
         if (goBtn && dl && navigator.onLine) {
-          goBtn.onclick = () => {
+          let _dlStarted = false;
+          goBtn.onclick = (ev) => {
+            if (_dlStarted) {
+              ev.preventDefault();
+              closeSheet();
+              return;
+            }
+            _dlStarted = true;
             const prog = byId("dlProgress"), bar = byId("dlBar"), msg = byId("dlStatusMsg");
             if (prog) prog.classList.add("show");
             if (msg) { msg.textContent = i.dlProgressMsg; msg.classList.add("show"); }
-            goBtn.disabled = true;
-            const a = document.createElement("a");
-            a.href = dl; a.setAttribute("download", `${app.id}-${app.version}.apk`); a.rel = "noopener noreferrer";
-            document.body.appendChild(a); a.click(); a.remove();
+            goBtn.style.pointerEvents = "none";
+            goBtn.style.opacity = "0.72";
             showToast(i.dlStartedMsg);
             setTimeout(() => {
               if (bar) bar.classList.add("done");
               if (msg) msg.textContent = i.dlSentMsg;
-              goBtn.disabled = false;
+              goBtn.style.pointerEvents = "";
+              goBtn.style.opacity = "";
               goBtn.textContent = i.dlDoneBtn;
-              goBtn.onclick = closeSheet;
-            }, 1100);
+              goBtn.removeAttribute("href");
+            }, 1200);
           };
         }
       }
