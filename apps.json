@@ -1,5 +1,107 @@
 [
   {
+    "id": "daily-ledger",
+    "cat": "daily",
+    "status": "available",
+    "version": "2.0.0",
+    "minAndroid": "8.0+",
+    "sizeAr": "2.84 MB",
+    "sizeEn": "2.84 MB",
+    "iconAr": "ح",
+    "iconEn": "H",
+    "downloadUrl": "https://github.com/tdallal-apps/tdallal-apps.github.io/releases/download/hisabati-v2.0.0/hisabati-2.0.0.apk",
+    "sha256": "",
+    "grad": "linear-gradient(135deg,#2A1E4D,#5A3B8C)",
+    "tint": "rgba(90, 59, 140, 0.2)",
+    "tintStrong": "rgba(90, 59, 140, 0.3)",
+    "borderCol": "rgba(244, 166, 42, 0.45)",
+    "glow": "rgba(244, 166, 42, 0.28)",
+    "ar": {
+      "catName": "يومية",
+      "name": "حساباتي",
+      "sub": "الديون، شكد يكلّف، قاصتي والتزاماتي",
+      "desc": "تطبيق أندرويد مستقل ومرتب لإدارة الديون (أطلبه / يطلبني)، حاسبة التكلفة وقوائم المسواگ والبناء (شكد يكلّف؟)، قاصتي وتقسيم الفلوس 50/30/20، الباقات والجمعيات مع قفل برمز سري ونسخة احتياطية JSON.",
+      "features": [
+        "متابعة الديون (أطلبه / يطلبني) وحالة مسدّد / متبقي مع تنبيهات المواعيد",
+        "قسم شكد يكلّف؟ لحساب التكلفة والقياسات مع قوائم المسواگ والأكل والبناء والمقاولات",
+        "قاصتي لحفظ الفلوس، تقسيم 50/30/20، والملخص الشهري بالرسم البياني",
+        "تطبيق أندرويد مستقل وسلس مع قفل برمز سري، دعم العربية/الإنجليزية، وتصدير بطاقات PNG/PDF"
+      ],
+      "perms": "لا يتطلب أذونات حساسة.",
+      "log": [
+        "الإصدار 2.0.0: نسخة أندرويد مستقلة وسريعة بتوقيع رسمي، قسم شكد يكلّف؟، قفل برمز سري، رسم بياني شهري، وشاشة بداية متحركة.",
+        "الإصدار 1.0.0: الإصدار الأول."
+      ]
+    },
+    "en": {
+      "catName": "Daily",
+      "name": "Hisabati",
+      "sub": "Debts, cost planner, vault & bills",
+      "desc": "Standalone Android money organizer for debts, cost & shopping/construction planning, savings vault with 50/30/20 budgeting, monthly bundles, group savings, PIN lock, and PNG/PDF statement cards.",
+      "features": [
+        "Track debts with payment status and upcoming due alerts",
+        "Cost calculator with grocery and construction item lists",
+        "Real savings vault, 50/30/20 splitter, and monthly chart",
+        "Standalone Android app with PIN lock, Arabic/English UI, and PNG/PDF export"
+      ],
+      "perms": "No sensitive permissions required.",
+      "log": [
+        "v2.0.0: Official signed standalone Android build with cost planner, PIN lock, monthly chart, and animated splash screen.",
+        "v1.0.0: Initial release."
+      ]
+    }
+  },
+  {
+    "id": "pro-player",
+    "cat": "media",
+    "status": "available",
+    "version": "3.2.0",
+    "minAndroid": "8.0+",
+    "sizeAr": "5.3 MB",
+    "sizeEn": "5.3 MB",
+    "iconAr": "ب",
+    "iconEn": "P",
+    "downloadUrl": "https://github.com/tdallal-apps/tdallal-apps.github.io/releases/download/pro-player-v3.2.0/barq32.apk",
+    "sha256": "d1695b6d6e223e840ab44f53671ea98be081ea8997799deba3b0762460cd8e0c",
+    "grad": "linear-gradient(135deg,#0ea5e9,#f59e0b)",
+    "tint": "rgba(14, 165, 233, 0.18)",
+    "tintStrong": "rgba(14, 165, 233, 0.28)",
+    "borderCol": "rgba(245, 158, 11, 0.48)",
+    "glow": "rgba(14, 165, 233, 0.34)",
+    "ar": {
+      "catName": "وسائط",
+      "name": "برو بلاير",
+      "sub": "مشغّل فيديو خارجي سريع للروابط وكل الصيغ",
+      "desc": "مشغّل فيديو أندرويد خارجي خفيف وسريع يشغّل الفيديوهات من الروابط المباشرة أو من جهازك بسلاسة عالية، بدون تعقيد ويعمل على مختلف أجهزة أندرويد.",
+      "features": [
+        "تشغيل الفيديوهات من الروابط الخارجية والملفات المحلية",
+        "دعم تشغيل سريع وخفيف بحجم 5.3 MB فقط",
+        "متوافق مع معماريات أجهزة أندرويد المختلفة",
+        "واجهة واضحة وبسيطة لتجربة مشاهدة مريحة"
+      ],
+      "perms": "الإنترنت لتشغيل الروابط، وقراءة الفيديو للتشغيل المحلي.",
+      "log": [
+        "الإصدار 3.2.0: أول نشر رسمي باسم برو بلاير على متجر تدلّل آبس."
+      ]
+    },
+    "en": {
+      "catName": "Media",
+      "name": "Pro Player",
+      "sub": "Fast external video player for links & formats",
+      "desc": "Lightweight Android external video player built for smooth playback from direct links and local files across Android devices.",
+      "features": [
+        "Play videos from external links and local storage",
+        "Fast and lightweight 5.3 MB APK",
+        "Compatible across Android device architectures",
+        "Clean and simple playback experience"
+      ],
+      "perms": "Internet for streaming links and media access for local videos.",
+      "log": [
+        "v3.2.0: First official release as Pro Player on Tdallal Apps."
+      ]
+    }
+  },
+  {
     "id": "docs-studio",
     "cat": "docs",
     "status": "soon",
@@ -140,58 +242,6 @@
       "perms": "File access strictly for browsing and vault.",
       "log": [
         "Planned for upcoming release."
-      ]
-    }
-  },
-  {
-    "id": "daily-ledger",
-    "cat": "daily",
-    "status": "available",
-    "version": "2.0.0",
-    "minAndroid": "8.0+",
-    "sizeAr": "2.84 MB",
-    "sizeEn": "2.84 MB",
-    "iconAr": "ح",
-    "iconEn": "H",
-    "downloadUrl": "https://github.com/tdallal-apps/tdallal-apps.github.io/releases/download/hisabati-v2.0.0/hisabati-2.0.0.apk",
-    "sha256": "",
-    "grad": "linear-gradient(135deg,#2A1E4D,#5A3B8C)",
-    "tint": "rgba(90, 59, 140, 0.2)",
-    "tintStrong": "rgba(90, 59, 140, 0.3)",
-    "borderCol": "rgba(244, 166, 42, 0.45)",
-    "glow": "rgba(244, 166, 42, 0.28)",
-    "ar": {
-      "catName": "يومية",
-      "name": "حساباتي",
-      "sub": "الديون، شكد يكلّف، قاصتي والتزاماتي",
-      "desc": "تطبيق أندرويد مستقل ومرتب لإدارة الديون (أطلبه / يطلبني)، حاسبة التكلفة وقوائم المسواگ والبناء (شكد يكلّف؟)، قاصتي وتقسيم الفلوس 50/30/20، الباقات والجمعيات مع قفل برمز سري ونسخة احتياطية JSON.",
-      "features": [
-        "متابعة الديون (أطلبه / يطلبني) وحالة مسدّد / متبقي مع تنبيهات المواعيد",
-        "قسم شكد يكلّف؟ لحساب التكلفة والقياسات مع قوائم المسواگ والأكل والبناء والمقاولات",
-        "قاصتي لحفظ الفلوس، تقسيم 50/30/20، والملخص الشهري بالرسم البياني",
-        "تطبيق أندرويد مستقل وسلس مع قفل برمز سري، دعم العربية/الإنجليزية، وتصدير بطاقات PNG/PDF"
-      ],
-      "perms": "لا يتطلب أذونات حساسة.",
-      "log": [
-        "الإصدار 2.0.0: نسخة أندرويد مستقلة وسريعة بتوقيع رسمي، قسم شكد يكلّف؟، قفل برمز سري، رسم بياني شهري، وشاشة بداية متحركة.",
-        "الإصدار 1.0.0: الإصدار الأول."
-      ]
-    },
-    "en": {
-      "catName": "Daily",
-      "name": "Hisabati",
-      "sub": "Debts, cost planner, vault & bills",
-      "desc": "Standalone Android money organizer for debts, cost & shopping/construction planning, savings vault with 50/30/20 budgeting, monthly bundles, group savings, PIN lock, and PNG/PDF statement cards.",
-      "features": [
-        "Track debts with payment status and upcoming due alerts",
-        "Cost calculator with grocery and construction item lists",
-        "Real savings vault, 50/30/20 splitter, and monthly chart",
-        "Standalone Android app with PIN lock, Arabic/English UI, and PNG/PDF export"
-      ],
-      "perms": "No sensitive permissions required.",
-      "log": [
-        "v2.0.0: Official signed standalone Android build with cost planner, PIN lock, monthly chart, and animated splash screen.",
-        "v1.0.0: Initial release."
       ]
     }
   }
