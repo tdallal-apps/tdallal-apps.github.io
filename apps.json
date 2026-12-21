@@ -102,6 +102,56 @@
     }
   },
   {
+    "id": "ain-eye",
+    "cat": "daily",
+    "status": "available",
+    "version": "3.1.0",
+    "minAndroid": "8.0+",
+    "sizeAr": "23.0 MB",
+    "sizeEn": "23.0 MB",
+    "iconAr": "ع",
+    "iconEn": "E",
+    "downloadUrl": "https://github.com/tdallal-apps/tdallal-apps.github.io/releases/download/ain-v3.1.0/eye31.apk",
+    "sha256": "116aa74ace4a45e9fb75cb6d231a8ae32c7432c0209b8c5d7e1c8aab9b253a77",
+    "grad": "linear-gradient(135deg,#0f766e,#0284c7)",
+    "tint": "rgba(15, 118, 110, 0.2)",
+    "tintStrong": "rgba(15, 118, 110, 0.3)",
+    "borderCol": "rgba(45, 212, 191, 0.45)",
+    "glow": "rgba(20, 184, 166, 0.32)",
+    "ar": {
+      "catName": "إمكانية وصول",
+      "name": "عين",
+      "sub": "مساعد ذكي للمكفوفين وضعاف البصر بالصوت والكاميرا",
+      "desc": "تطبيق أندرويد متكامل من تدلّل آبس لمساعدة المكفوفين وضعاف البصر على استخدام الهاتف بسهولة، يضم وصف المشهد بالكاميرا، قراءة المستندات والباركود، التعرّف على العملات، أوامر صوتية، ملاحظات وتذكيرات، وخدمة طوارئ SOS.",
+      "features": [
+        "وصف ما أمام الكاميرا وقراءة النصوص والمستندات والباركود",
+        "التعرّف على العملات النقدية وتسهيل الدراسة اليومية",
+        "تحكم ومساعدة صوتية مع اهتزاز تفاعلي وخدمة تسهيل الوصول",
+        "قسم طوارئ SOS وملاحظات وتذكيرات واختصارات سريعة"
+      ],
+      "perms": "الكاميرا والفلاش لقراءة المشهد والمستندات، الميكروفون للأوامر الصوتية، الاهتزاز، والإنترنت.",
+      "log": [
+        "الإصدار 3.1.0: أول نشر رسمي لتطبيق عين على متجر تدلّل آبس بتوقيع رسمي v2/v3."
+      ]
+    },
+    "en": {
+      "catName": "Accessibility",
+      "name": "Ain",
+      "sub": "Smart voice & camera assistant for blind users",
+      "desc": "Accessible Android companion by Tdallal Apps for blind and visually impaired users featuring camera scene description, document and barcode reading, currency recognition, voice control, notes, reminders, and SOS emergency.",
+      "features": [
+        "Camera scene description, document reader, and barcode scanning",
+        "Currency recognition and study assistance",
+        "Voice commands, haptic vibration, and accessibility service support",
+        "SOS emergency screen, notes, reminders, and quick shortcuts"
+      ],
+      "perms": "Camera & flash for vision features, microphone for voice commands, vibration, and internet.",
+      "log": [
+        "v3.1.0: First official signed (v2/v3) release of Ain on Tdallal Apps."
+      ]
+    }
+  },
+  {
     "id": "docs-studio",
     "cat": "docs",
     "status": "soon",
