@@ -152,6 +152,56 @@
     }
   },
   {
+    "id": "lisanak-english",
+    "cat": "docs",
+    "status": "available",
+    "version": "6.0.0",
+    "minAndroid": "8.0+",
+    "sizeAr": "346 KB",
+    "sizeEn": "346 KB",
+    "iconAr": "ل",
+    "iconEn": "L",
+    "downloadUrl": "https://github.com/tdallal-apps/tdallal-apps.github.io/releases/download/lisanak-v6.0/lisanak-v6-release.apk",
+    "sha256": "baf92c161104a37abce548bc11b74926926fa614f1091d240bbf4ae662f5d5ef",
+    "grad": "linear-gradient(135deg,#7c3aed,#ec4899)",
+    "tint": "rgba(124, 58, 237, 0.18)",
+    "tintStrong": "rgba(124, 58, 237, 0.28)",
+    "borderCol": "rgba(236, 72, 153, 0.45)",
+    "glow": "rgba(168, 85, 247, 0.32)",
+    "ar": {
+      "catName": "تعليم",
+      "name": "لسانك English",
+      "sub": "تطبيق خفيف جداً لتعلّم وممارسة اللغة الإنجليزية بالصوت",
+      "desc": "تطبيق أندرويد خفيف جداً (346 KB فقط) من تدلّل آبس لتعلّم اللغة الإنجليزية والتدرّب على النطق والاستماع بسهولة وسرعة على مختلف أجهزة أندرويد.",
+      "features": [
+        "حجم خفيف جداً (346 KB فقط) يفتح ويشتغل بسرعة",
+        "دعم الميكروفون للتدرّب على النطق والممارسة الصوتية",
+        "متوافق مع جميع معماريات أجهزة أندرويد",
+        "بدون تعقيد وبصلاحيات بسيطة وآمنة"
+      ],
+      "perms": "الميكروفون للتدريب الصوتي، الاهتزاز، والإنترنت.",
+      "log": [
+        "الإصدار 6.0.0: نسخة Release رسمية موقّعة بتوقيع تدلّل آبس (v1/v2/v3)."
+      ]
+    },
+    "en": {
+      "catName": "Learning",
+      "name": "Lisanak English",
+      "sub": "Ultra-lightweight English learning & voice practice app",
+      "desc": "Ultra-lightweight (346 KB) Android app by Tdallal Apps for practicing English speaking and listening smoothly across Android devices.",
+      "features": [
+        "Ultra-lightweight 346 KB APK that runs fast",
+        "Microphone support for voice & pronunciation practice",
+        "Compatible across all Android device architectures",
+        "Simple, clean, minimal permissions"
+      ],
+      "perms": "Microphone for voice practice, vibration, and internet.",
+      "log": [
+        "v6.0.0: Official signed Release build by Tdallal Apps (v1/v2/v3)."
+      ]
+    }
+  },
+  {
     "id": "docs-studio",
     "cat": "docs",
     "status": "soon",
