@@ -202,50 +202,52 @@
     }
   },
   {
-    "id": "docs-studio",
+    "id": "qalam",
     "cat": "docs",
-    "status": "soon",
-    "version": "1.0.0",
+    "status": "available",
+    "version": "3.1.0",
     "minAndroid": "8.0+",
-    "sizeAr": "قريباً",
-    "sizeEn": "Soon",
-    "iconAr": "م",
-    "iconEn": "D",
-    "downloadUrl": "",
-    "sha256": "",
-    "grad": "linear-gradient(135deg,#2563eb,#7c3aed)",
-    "tint": "rgba(99, 102, 241, 0.16)",
-    "tintStrong": "rgba(99, 102, 241, 0.24)",
-    "borderCol": "rgba(99, 102, 241, 0.45)",
-    "glow": "rgba(99, 102, 241, 0.35)",
+    "sizeAr": "2.3 MB",
+    "sizeEn": "2.3 MB",
+    "iconAr": "ق",
+    "iconEn": "Q",
+    "downloadUrl": "https://github.com/tdallal-apps/tdallal-apps.github.io/releases/download/qalam-v3.1.0/qalam31.apk",
+    "sha256": "0f311168f53fb14ae9e91e419785be2b079b68841ad7d076785c6d451ec6b09d",
+    "grad": "linear-gradient(135deg,#2563eb,#1d4ed8)",
+    "tint": "rgba(37, 99, 235, 0.2)",
+    "tintStrong": "rgba(37, 99, 235, 0.3)",
+    "borderCol": "rgba(96, 165, 250, 0.45)",
+    "glow": "rgba(59, 130, 246, 0.32)",
     "ar": {
       "catName": "مستندات",
-      "name": "استوديو المستندات العربي",
-      "sub": "تحرير، قوالب رسمية وتصدير سريع",
-      "desc": "محرر مستندات عربي سلس مع دعم كامل للكتابة من اليمين إلى اليسار، وقوالب جاهزة للسيرة الذاتية والكتب الرسمية، ودمج وتوقيع الملفات.",
+      "name": "قلم",
+      "sub": "محرر مستندات عربي أوفلاين متطور للهاتف بدون أي صلاحيات",
+      "desc": "محرر مستندات عربي أنيق وسريع من تدلّل آبس يعمل أوفلاين 100% بدون إنترنت وبدون أي صلاحيات، مع 30 خطاً عربياً مدمجاً (مثل Cairo وAmiri وAlmarai وIBM Plex Sans Arabic) وتجربة تحرير ومشاركة مريحة للهاتف.",
       "features": [
-        "تنسيق مستندات وجداول بوضوح",
-        "قوالب سيرة ذاتية وعقود جاهزة",
-        "دمج وتقسيم وتوقيع وتصدير سريع"
+        "يعمل بدون إنترنت وبدون أي صلاحيات (0 permissions) — خصوصية كاملة",
+        "يضم 30 خطاً عربياً مدمجاً جاهزاً بدون تحميل",
+        "حجم خفيف جداً (2.3 MB فقط) ويعمل على جميع معماريات الأندرويد",
+        "موقَّع رسمياً (v1/v2/v3) ونظيف تماماً من أي إعلانات أو مفاتيح"
       ],
-      "perms": "الوصول للملفات التي تختارها فقط.",
+      "perms": "لا يطلب أي صلاحيات على الإطلاق (أوفلاين 100%).",
       "log": [
-        "قيد التطوير للإصدار الأول 1.0.0."
+        "الإصدار 3.1.0: أول نشر رسمي لتطبيق قلم على متجر تدلّل آبس بتوقيع v1/v2/v3."
       ]
     },
     "en": {
       "catName": "Docs",
-      "name": "Docs Studio",
-      "sub": "Edit documents, templates & export fast",
-      "desc": "Clean mobile document editor with ready CV and formal templates plus fast PDF merge, sign, and export tools.",
+      "name": "Qalam",
+      "sub": "Offline Arabic document editor with zero permissions",
+      "desc": "Elegant, fast offline Arabic document editor by Tdallal Apps requiring zero permissions and no internet, packed with 30 embedded Arabic fonts (Cairo, Amiri, Almarai, IBM Plex Sans Arabic, and more).",
       "features": [
-        "Clean formatting and tables",
-        "Ready CV and contract templates",
-        "Merge, split, sign and export"
+        "100% offline with zero permissions required for full privacy",
+        "Includes 30 built-in Arabic fonts ready to use",
+        "Lightweight 2.3 MB APK compatible across all Android CPUs",
+        "Official signed release (v1/v2/v3) with no ads or tracking"
       ],
-      "perms": "Accesses user-selected files only.",
+      "perms": "Zero permissions required (100% offline).",
       "log": [
-        "In active planning for v1.0.0."
+        "v3.1.0: First official signed (v1/v2/v3) release of Qalam on Tdallal Apps."
       ]
     }
   },
