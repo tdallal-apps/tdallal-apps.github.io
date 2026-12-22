@@ -149,7 +149,8 @@
       "log": [
         "v3.1.0: First official signed (v2/v3) release of Ain on Tdallal Apps."
       ]
-    }
+    },
+    "iconUrl": "icon-ain-eye.png"
   },
   {
     "id": "lisanak-english",
@@ -199,7 +200,8 @@
       "log": [
         "v6.0.0: Official signed Release build by Tdallal Apps (v1/v2/v3)."
       ]
-    }
+    },
+    "iconUrl": "icon-lisanak-english.png"
   },
   {
     "id": "qalam",
@@ -249,7 +251,8 @@
       "log": [
         "v3.1.0: First official signed (v1/v2/v3) release of Qalam on Tdallal Apps."
       ]
-    }
+    },
+    "iconUrl": "icon-qalam.png"
   },
   {
     "id": "hamlha",
@@ -299,7 +302,8 @@
       "log": [
         "v3.0.0: First official signed (v1/v2/v3) release of Hamlha on Tdallal Apps (3.6 MB)."
       ]
-    }
+    },
+    "iconUrl": "icon-hamlha.png"
   },
   {
     "id": "files-vault",

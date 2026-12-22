@@ -12,14 +12,22 @@
   <meta property="og:description" content="متجر تطبيقات أندرويد عملية، خفيفة، وآمنة بتحميل مباشر بدون إعلانات." />
   <meta property="og:type" content="website" />
   <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="canonical" href="https://tdallal-apps.github.io/" />
+  <meta property="og:site_name" content="تدلّل آبس" />
+  <meta property="og:url" content="https://tdallal-apps.github.io/" />
+  <meta property="og:image" content="https://tdallal-apps.github.io/1797623061582.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="1797623061582.png" />
+  <link rel="apple-touch-icon" sizes="192x192" href="1797623061582.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "تدلّل آبس",
+    "alternateName": ["Tdallal Apps", "تدلّل آبس — متجر تطبيقات أندرويد"],
+    "url": "https://tdallal-apps.github.io/"
+  }
+  </script>
   <link rel="manifest" href="manifest.webmanifest" />
-  <link rel="icon" type="image/png" sizes="192x192" href="https://tdallal-apps.github.io/1797623061582.png" />
-<link rel="apple-touch-icon" href="https://tdallal-apps.github.io/1797623061582.png" />
-<meta property="og:site_name" content="تدلّل آبس" />
-<meta property="og:image" content="https://tdallal-apps.github.io/1797623061582.png" />
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"WebSite","name":"تدلّل آبس","alternateName":"Tdallal Apps","url":"https://tdallal-apps.github.io/"}
-</script>
   <style>
     :root {
       --bg: #eef2f8;
@@ -480,6 +488,30 @@
     .stat strong { display: block; font-size: 0.72rem; margin-top: 2px; }
     .shots { display: flex; gap: 8px; overflow-x: auto; padding: 4px 0 6px; scrollbar-width: none; }
     .shots::-webkit-scrollbar { display: none; }
+    .app-icon, .spotlight-icon { position: relative; overflow: hidden; }
+    .app-icon-img { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
+    .shot-img {
+      width: 112px; height: 196px; object-fit: cover; border-radius: 12px;
+      border: 1px solid var(--border); background: var(--glass-soft);
+      flex-shrink: 0; cursor: pointer; display: block;
+      transition: transform 0.16s ease, border-color 0.16s ease;
+    }
+    .shot-img:active { transform: scale(0.97); border-color: var(--accent, #f5c542); }
+    .shot-lightbox {
+      position: fixed; inset: 0; z-index: 9999; display: none;
+      align-items: center; justify-content: center; padding: 18px;
+      background: rgba(5, 6, 8, 0.92); backdrop-filter: blur(8px);
+    }
+    .shot-lightbox.show { display: flex; }
+    .shot-lightbox img {
+      max-width: 100%; max-height: 88vh; border-radius: 16px;
+      border: 1px solid rgba(255,255,255,0.16); box-shadow: 0 20px 60px rgba(0,0,0,0.65);
+    }
+    .shot-lightbox-close {
+      position: fixed; top: 16px; inset-inline-end: 16px;
+      width: 40px; height: 40px; border-radius: 999px; border: 1px solid rgba(255,255,255,0.22);
+      background: rgba(20,22,28,0.85); color: #fff; font-size: 1.05rem; cursor: pointer;
+    }
     .shot-ph {
       min-width: 102px; height: 152px; border-radius: 12px;
       background: var(--glass-soft); border: 1px dashed var(--border);
@@ -693,7 +725,7 @@
           sorts: [{ id: "featured", label: "الافتراضي" }, { id: "alpha", label: "الأبجدي" }],
           quickInstall: "التثبيت الآمن", quickCustom: "طلب تطبيق", quickPrivacy: "الخصوصية والأمان",
           footer: "© 2026 تدلّل آبس — بدون إعلانات أو تتبّع", copyLink: "نسخ الرابط", copied: "تم النسخ",
-          verLabel: "الإصدار", sysLabel: "النظام", sizeLabel: "الحجم", statusLabel: "الحالة",
+          verLabel: "الإصدار", sysLabel: "النظام", sizeLabel: "الحجم", statusLabel: "الحالة", dlCountLabel: "التحميلات", dlUnit: "تحميل",
           aboutH: "نبذة", featH: "الميزات", shotsH: "المعاينة", shotPh: "صورة قريباً",
           logH: "التحديثات", permH: "الأذونات", shareBtn: "مشاركة",
           confirmDlTitle: "هل تريد تحميل هذا التطبيق؟", confirmDlBtn: "نعم، ابدأ التحميل المباشر", cancelBtn: "إلغاء",
@@ -721,7 +753,7 @@
           sorts: [{ id: "featured", label: "Default" }, { id: "alpha", label: "A–Z" }],
           quickInstall: "Safe Install", quickCustom: "Custom App", quickPrivacy: "Privacy & Security",
           footer: "© 2026 Tdallal Apps — Zero ads, zero tracking", copyLink: "Copy Link", copied: "Copied",
-          verLabel: "Version", sysLabel: "Android", sizeLabel: "Size", statusLabel: "Status",
+          verLabel: "Version", sysLabel: "Android", sizeLabel: "Size", statusLabel: "Status", dlCountLabel: "Downloads", dlUnit: "downloads",
           aboutH: "About", featH: "Features", shotsH: "Preview", shotPh: "Image soon",
           logH: "Updates", permH: "Permissions", shareBtn: "Share",
           confirmDlTitle: "Download this app?", confirmDlBtn: "Yes, start direct download", cancelBtn: "Cancel",
@@ -800,6 +832,70 @@
       let activeCat = "all";
       let activeStatus = "all";
       let activeSort = "featured";
+
+      const DL_CACHE_KEY = "tdallal_dl_counts_v1";
+      const DL_COUNTS = {};
+      try {
+        const cachedDl = JSON.parse(localStorage.getItem(DL_CACHE_KEY) || "null");
+        if (cachedDl && cachedDl.data) Object.assign(DL_COUNTS, cachedDl.data);
+      } catch (e) {}
+
+      function formatDlCount(n) {
+        if (typeof n !== "number" || !Number.isFinite(n) || n < 0) return "—";
+        if (n >= 1000000) return (n / 1000000).toFixed(1).replace(/\.0$/, "") + "M";
+        if (n >= 1000) return (n / 1000).toFixed(1).replace(/\.0$/, "") + "K";
+        return String(n);
+      }
+
+      function appReleasePrefix(app) {
+        const m = String(app.downloadUrl || "").match(/\/releases\/download\/([^/]+)\//);
+        if (!m) return "";
+        return m[1].split("-v")[0].toLowerCase();
+      }
+
+      function getAppDownloads(app) {
+        if (!app || app.status === "soon") return null;
+        if (typeof DL_COUNTS[app.id] === "number") return DL_COUNTS[app.id];
+        return null;
+      }
+
+      async function fetchDownloadCounts() {
+        try {
+          const cachedDl = JSON.parse(localStorage.getItem(DL_CACHE_KEY) || "null");
+          if (cachedDl && Date.now() - (cachedDl.ts || 0) < 300000 && cachedDl.data) return;
+        } catch (e) {}
+        try {
+          const res = await fetch("https://api.github.com/repos/tdallal-apps/tdallal-apps.github.io/releases?per_page=100", { headers: { Accept: "application/vnd.github+json" } });
+          if (!res.ok) return;
+          const releases = await res.json();
+          if (!Array.isArray(releases)) return;
+          const totals = {};
+          APPS.forEach(a => {
+            if (a.status === "soon") return;
+            const prefix = appReleasePrefix(a);
+            if (!prefix) return;
+            let sum = 0;
+            releases.forEach(rel => {
+              const tag = String(rel.tag_name || "").toLowerCase();
+              if (tag === prefix || tag.startsWith(prefix + "-")) {
+                (rel.assets || []).forEach(asset => {
+                  if (/\.apk$/i.test(asset.name || "")) sum += (Number(asset.download_count) || 0);
+                });
+              }
+            });
+            totals[a.id] = sum;
+          });
+          Object.assign(DL_COUNTS, totals);
+          try { localStorage.setItem(DL_CACHE_KEY, JSON.stringify({ ts: Date.now(), data: totals })); } catch (e) {}
+          if (typeof render === "function") render();
+      fetchDownloadCounts();
+          document.querySelectorAll("[data-dl-stat]").forEach(el => {
+            const id = el.getAttribute("data-dl-stat");
+            if (typeof DL_COUNTS[id] === "number") el.textContent = formatDlCount(DL_COUNTS[id]);
+          });
+        } catch (e) {}
+      }
+
       let q = "";
       let spotIdx = 0;
       let spotTimer = null;
@@ -907,6 +1003,50 @@
         setTimeout(() => { el.classList.remove("tap-flash"); fn(); }, 150);
       }
 
+      function safeMediaUrl(u) {
+        if (!u || typeof u !== "string") return "";
+        const s = u.trim();
+        if (/^(images\/|icon-|shot-)[A-Za-z0-9._\-\/]+\.(png|jpe?g|webp)$/i.test(s) && !s.includes("..")) return s;
+        try {
+          const parsed = new URL(s, location.href);
+          if (parsed.protocol === "https:") return parsed.href;
+        } catch (e) {}
+        return "";
+      }
+
+      function renderAppIconHtml(app, cls, extraStyle) {
+        const iconChar = lang === "ar" ? app.iconAr : app.iconEn;
+        const imgSrc = safeMediaUrl(app.iconUrl);
+        const st = `background:${esc(app.grad)}${extraStyle ? ";" + extraStyle : ""}`;
+        if (imgSrc) {
+          return `<div class="${cls}" style="${st}"><img class="app-icon-img" src="${esc(imgSrc)}" alt="${esc(app[lang].name)}" loading="lazy" decoding="async" data-fb="${esc(iconChar)}" onerror="const fb=this.dataset.fb||'';this.parentElement.textContent=fb;"></div>`;
+        }
+        return `<div class="${cls}" style="${st}">${esc(iconChar)}</div>`;
+      }
+
+      function renderShotsHtml(app, i) {
+        const raw = Array.isArray(app.screenshots) ? app.screenshots.map(safeMediaUrl).filter(Boolean) : [];
+        if (!raw.length) {
+          return `${renderShotsHtml(app, i)}`;
+        }
+        return `<div class="shots">${raw.map((src, idx) => `<img class="shot-img" src="${esc(src)}" alt="${esc(app[lang].name)} ${idx + 1}" loading="lazy" decoding="async" data-shot-src="${esc(src)}" onerror="this.style.display='none'">`).join("")}</div>`;
+      }
+
+      function openShotLightbox(src, alt) {
+        let box = byId("shotLightbox");
+        if (!box) {
+          box = document.createElement("div");
+          box.id = "shotLightbox";
+          box.className = "shot-lightbox";
+          box.innerHTML = `<button type="button" class="shot-lightbox-close" aria-label="Close">✕</button><img id="shotLightboxImg" alt="">`;
+          box.onclick = () => box.classList.remove("show");
+          document.body.appendChild(box);
+        }
+        const img = byId("shotLightboxImg");
+        if (img) { img.src = src; img.alt = alt || ""; }
+        box.classList.add("show");
+      }
+
       function openDownloadConfirm(id) {
         const app = APPS.find(a => a.id === id);
         if (!app) return;
@@ -916,7 +1056,7 @@
         const size = lang === "ar" ? app.sizeAr : app.sizeEn;
 
         openSheet(
-          `<div class="app-icon" style="width:42px;height:42px;background:${esc(app.grad)};--app-glow:${esc(app.glow)}">${esc(iconChar)}</div>
+          `${renderAppIconHtml(app, "app-icon", `width:42px;height:42px;--app-glow:${esc(app.glow)}`)}
            <div style="min-width:0;flex:1"><h3 id="sheetTitle" style="font-size:0.9rem;font-weight:800;line-height:1.25">${esc(i.confirmDlTitle)}</h3><p style="font-size:0.68rem;color:var(--muted-2);margin-top:2px">${esc(d.name)} · ${esc(app.version)}</p></div>
            <button type="button" class="close-btn" id="sheetCloseBtn" aria-label="Close">✕</button>`,
           `<div class="trust-box"><strong>${esc(i.safeBadgeTitle)}</strong>${esc(i.safeBadgeText)}</div>
@@ -924,7 +1064,7 @@
              <div class="stat"><small>${esc(i.verLabel)}</small><strong>${esc(app.version)}</strong></div>
              <div class="stat"><small>${esc(i.sysLabel)}</small><strong>${esc(app.minAndroid)}</strong></div>
              <div class="stat"><small>${esc(i.sizeLabel)}</small><strong>${esc(size)}</strong></div>
-             <div class="stat"><small>${esc(i.statusLabel)}</small><strong>${esc(dl ? i.availTag : i.soonTag)}</strong></div>
+             <div class="stat"><small>${esc(dl ? i.dlCountLabel : i.statusLabel)}</small><strong ${dl ? `data-dl-stat="${esc(app.id)}"` : ""}>${esc(dl ? (getAppDownloads(app) !== null ? formatDlCount(getAppDownloads(app)) : "—") : i.soonTag)}</strong></div>
            </div>
            <div class="hash-box"><div style="min-width:0"><strong>${esc(i.hashLabel)}:</strong> <code>${esc(hashVal)}</code></div>${app.sha256 ? `<button type="button" class="hdr-btn" id="copyHashBtn">${esc(i.copyHashBtn)}</button>` : ""}</div>
            <div class="dl-progress" id="dlProgress"><div class="dl-bar" id="dlBar"></div></div>
@@ -977,7 +1117,7 @@
         const iconChar = lang === "ar" ? app.iconAr : app.iconEn;
 
         openSheet(
-          `<div class="app-icon" style="width:44px;height:44px;background:${esc(app.grad)};--app-glow:${esc(app.glow)}">${esc(iconChar)}</div>
+          `${renderAppIconHtml(app, "app-icon", `width:44px;height:44px;--app-glow:${esc(app.glow)}`)}
            <div style="min-width:0;flex:1"><h3 id="sheetTitle" style="font-size:0.91rem;font-weight:800;line-height:1.25">${esc(d.name)}</h3><p style="font-size:0.68rem;color:var(--muted-2);margin-top:2px">${esc(d.catName)} · ${esc(statusTxt)}</p></div>
            <button type="button" class="close-btn" id="sheetCloseBtn" aria-label="Close">✕</button>`,
           `<div class="sheet-actions">
@@ -988,7 +1128,7 @@
              <div class="stat"><small>${esc(i.verLabel)}</small><strong>${esc(app.version)}</strong></div>
              <div class="stat"><small>${esc(i.sysLabel)}</small><strong>${esc(app.minAndroid)}</strong></div>
              <div class="stat"><small>${esc(i.sizeLabel)}</small><strong>${esc(size)}</strong></div>
-             <div class="stat"><small>${esc(i.statusLabel)}</small><strong>${esc(statusTxt)}</strong></div>
+             <div class="stat"><small>${esc(app.status === "soon" ? i.statusLabel : i.dlCountLabel)}</small><strong ${app.status === "soon" ? "" : `data-dl-stat="${esc(app.id)}"`}>${esc(app.status === "soon" ? statusTxt : (getAppDownloads(app) !== null ? formatDlCount(getAppDownloads(app)) : "—"))}</strong></div>
            </div>
            <h4>${esc(i.shotsH)}</h4>
            <div class="shots"><div class="shot-ph">${esc(i.shotPh)} 1</div><div class="shot-ph">${esc(i.shotPh)} 2</div><div class="shot-ph">${esc(i.shotPh)} 3</div></div>
@@ -999,6 +1139,9 @@
            <div class="trust-box"><strong>${esc(i.safeBadgeTitle)}</strong>${esc(i.safeBadgeText)}</div>`
         );
         byId("sheetDlBtn").onclick = () => openDownloadConfirm(app.id);
+        document.querySelectorAll("[data-shot-src]").forEach(img => {
+          img.onclick = (ev) => { ev.stopPropagation(); openShotLightbox(img.dataset.shotSrc, img.alt); };
+        });
         byId("sheetShareBtn").onclick = () => copyText(`${d.name} — ${i.brand}`);
       }
 
@@ -1017,7 +1160,7 @@
         const i = t(), d = app[lang], iconChar = lang === "ar" ? app.iconAr : app.iconEn;
         const div = document.createElement("div");
         div.className = "spot-slide";
-        div.innerHTML = `<div class="spotlight-icon" style="background:${esc(app.grad)}">${esc(iconChar)}</div><div class="spotlight-body"><div class="spotlight-kicker">${esc(i.featuredTag)} · ${esc(d.catName)}</div><h1>${esc(d.name)}</h1><p>${esc(d.sub)}</p></div><span class="spotlight-cta">${esc(i.viewBtn)}</span>`;
+        div.innerHTML = `${renderAppIconHtml(app, "spotlight-icon", "")}<div class="spotlight-body"><div class="spotlight-kicker">${esc(i.featuredTag)} · ${esc(d.catName)}</div><h1>${esc(d.name)}</h1><p>${esc(d.sub)}</p></div><span class="spotlight-cta">${esc(i.viewBtn)}</span>`;
         return div;
       }
 
@@ -1165,11 +1308,11 @@
             const tagCls = a.status === "soon" ? "soon" : "ok";
             const tagTxt = a.status === "soon" ? i.soonTag : i.availTag;
             return `<article class="app-row" data-app="${esc(a.id)}" style="--app-tint:${esc(a.tint)};--app-tint-strong:${esc(a.tintStrong)};--app-border:${esc(a.borderCol)};--app-glow:${esc(a.glow)}">
-              <div class="app-icon" style="background:${esc(a.grad)}">${esc(iconChar)}</div>
+              ${renderAppIconHtml(a, "app-icon", "")}
               <div class="app-info">
                 <div class="app-name">${esc(d.name)}</div>
                 <div class="app-sub">${esc(d.sub)}</div>
-                <div class="app-meta"><span class="tag ${tagCls}">${esc(tagTxt)}</span><span class="tag cat">${esc(d.catName)}</span><span>${esc(a.version)}</span></div>
+                <div class="app-meta"><span class="tag ${tagCls}">${esc(tagTxt)}</span><span class="tag cat">${esc(d.catName)}</span><span>${esc(a.version)}</span>${(a.status !== "soon" && getAppDownloads(a) !== null) ? `<span>· ⬇ ${esc(formatDlCount(getAppDownloads(a)))} ${esc(i.dlUnit)}</span>` : ""}</div>
               </div>
               <button type="button" class="row-btn" data-app-btn="${esc(a.id)}">${esc(a.status === "soon" ? i.viewBtn : i.installBtn)}</button>
             </article>`;
@@ -1201,7 +1344,7 @@
       }
 
       if (location.protocol === "https:" || location.protocol === "http:") {
-        fetch("./apps.json", { cache: "no-cache" }).then(r => (r.ok ? r.json() : null)).then(data => { if (Array.isArray(data) && data.length > 0) { APPS = data; render(); } }).catch(() => {});
+        fetch("./apps.json", { cache: "no-cache" }).then(r => (r.ok ? r.json() : null)).then(data => { if (Array.isArray(data) && data.length > 0) { APPS = data; render(); fetchDownloadCounts(); } }).catch(() => {});
         if ("serviceWorker" in navigator) navigator.serviceWorker.register("./sw.js").catch(() => {});
       }
 
