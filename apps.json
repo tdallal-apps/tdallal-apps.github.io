@@ -252,50 +252,52 @@
     }
   },
   {
-    "id": "media-lab",
+    "id": "hamlha",
     "cat": "media",
-    "status": "soon",
-    "version": "1.0.0",
-    "minAndroid": "8.0+",
-    "sizeAr": "قريباً",
-    "sizeEn": "Soon",
-    "iconAr": "و",
-    "iconEn": "M",
-    "downloadUrl": "",
-    "sha256": "",
-    "grad": "linear-gradient(135deg,#e11d48,#f97316)",
-    "tint": "rgba(244, 63, 94, 0.16)",
-    "tintStrong": "rgba(244, 63, 94, 0.24)",
-    "borderCol": "rgba(244, 63, 94, 0.44)",
-    "glow": "rgba(244, 63, 94, 0.34)",
+    "status": "available",
+    "version": "3.0.0",
+    "minAndroid": "7.0+",
+    "sizeAr": "3.6 MB",
+    "sizeEn": "3.6 MB",
+    "iconAr": "ح",
+    "iconEn": "H",
+    "downloadUrl": "https://github.com/tdallal-apps/tdallal-apps.github.io/releases/download/hamlha-v3.0.0/hamlha30.apk",
+    "sha256": "92c8f8a7f8607afd96c56303406fec9be130afe14e1399e299e2cbc2bc01ea1a",
+    "grad": "linear-gradient(135deg,#050607,#b8860b)",
+    "tint": "rgba(245, 197, 66, 0.16)",
+    "tintStrong": "rgba(245, 197, 66, 0.26)",
+    "borderCol": "rgba(245, 197, 66, 0.55)",
+    "glow": "rgba(245, 197, 66, 0.30)",
     "ar": {
       "catName": "وسائط",
-      "name": "مختبر الوسائط",
-      "sub": "قص وضغط الفيديو وتحويل الصوتيات",
-      "desc": "أداة عملية لضغط الفيديو والصور وتحويل الصوتيات بسرعة عالية بدون علامات مائية.",
+      "name": "حمّلها",
+      "sub": "مدير تحميل روابط مباشرة، مشغّل وسائط، محوّل وخزنة",
+      "desc": "منزّل ومدير وسائط أندرويد من تدلّل آبس للروابط المباشرة المصرح بها (HTTP/HTTPS) مع دعم الإيقاف المؤقت والاستئناف، مشغّل فيديو وصوت مبني على Media3، محوّل صوت/حاوية عبر MediaCodec، متصفح داخلي، وخزنة مشفرة (PBKDF2 + AES-256-GCM).",
       "features": [
-        "ضغط فيديو بثلاث مستويات",
-        "قص ودمج وتسريع المقاطع",
-        "استخراج الصوت وصنع النغمات"
+        "تحميل الروابط المباشرة (HTTP/HTTPS) مع إيقاف مؤقت واستئناف وإشعارات تقدم",
+        "مشغّل وسائط Media3 يدعم الفيديو والصوت والترجمة الخارجية SRT/VTT والصورة داخل الصورة",
+        "استخراج صوت M4A وتحويل حاوية MP4 وضغط صوت AAC بمحرك MediaCodec المحلي",
+        "خزنة خاصة مشفّرة بـ AES-256-GCM مع PIN (PBKDF2) وبصمة وحماية FLAG_SECURE"
       ],
-      "perms": "الوصول للوسائط التي تختارها فقط.",
+      "perms": "الإنترنت وحالة الشبكة للتحميل، الإشعارات والخدمة الأمامية، قراءة الوسائط، ومنع السكون والبصمة للخزنة.",
       "log": [
-        "ضمن الدفعة الأولى المخطط لها."
+        "الإصدار 3.0.0: أول نشر رسمي لتطبيق حمّلها على متجر تدلّل آبس بتوقيع v1/v2/v3 وحجم 3.6 MB."
       ]
     },
     "en": {
       "catName": "Media",
-      "name": "Media Lab",
-      "sub": "Trim, compress video & convert audio",
-      "desc": "Fast video compression, image optimization, and clean audio extraction with no watermarks.",
+      "name": "Hamlha",
+      "sub": "Direct-link downloader, media player, converter & vault",
+      "desc": "Android direct-link (HTTP/HTTPS) download manager and media suite by Tdallal Apps featuring HTTP Range pause/resume, Media3 video/audio playback, MediaCodec audio extraction/conversion, built-in browser, and an AES-256-GCM encrypted vault.",
       "features": [
-        "3-level video compression",
-        "Trim, merge and speed controls",
-        "Extract MP3 and ringtones"
+        "Direct HTTP/HTTPS downloads with pause/resume, retries, and progress notifications",
+        "Media3 player supporting video/audio, external SRT/VTT subtitles, and PiP",
+        "Local MediaCodec M4A audio extraction, MP4 remuxing, and AAC compression",
+        "Encrypted vault with PBKDF2 PIN hashing, AES-256-GCM, biometric unlock, and FLAG_SECURE"
       ],
-      "perms": "Accesses user-selected media only.",
+      "perms": "Internet and network state, notifications and foreground services, media read access, wake lock, and biometric for vault.",
       "log": [
-        "Planned for initial release wave."
+        "v3.0.0: First official signed (v1/v2/v3) release of Hamlha on Tdallal Apps (3.6 MB)."
       ]
     }
   },
