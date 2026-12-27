@@ -1,5 +1,56 @@
 [
   {
+    "id": "maamalati",
+    "cat": "docs",
+    "status": "available",
+    "version": "7.9.2",
+    "minAndroid": "8.0+",
+    "sizeAr": "73.2 MB",
+    "sizeEn": "73.2 MB",
+    "iconAr": "م",
+    "iconEn": "M",
+    "iconUrl": "icon-maamalati.png",
+    "downloadUrl": "https://github.com/ieadali19999-dotcom/maamalati/releases/download/v7.9.2/maamalati-v7.9.2-release.apk",
+    "sha256": "",
+    "grad": "linear-gradient(135deg,#0B1F1C,#0f766e)",
+    "tint": "rgba(15, 118, 110, 0.22)",
+    "tintStrong": "rgba(15, 118, 110, 0.32)",
+    "borderCol": "rgba(45, 212, 191, 0.48)",
+    "glow": "rgba(20, 184, 166, 0.34)",
+    "ar": {
+      "catName": "مستندات",
+      "name": "معاملاتي",
+      "sub": "تنظيم المعاملات، بطاقات وجه وظهر، صور الجوازات والطباعة",
+      "desc": "تطبيق أندرويد متكامل ومصمّم خصيصاً للمواطنين ومكاتب الاستنساخ والطباعة في العراق، يضم دمج بطاقات وجه وظهر، تجهيز صور المعاملات والجوازات مع محرك العزل الاحترافي ومحرك تحسين الوجه، إدارة ملفات PDF، والطباعة المباشرة بدون إعلانات. يوفّر تجربة مجانية 7 أيام (شهري: 5,000 د.ع | سنوي: 30,000 د.ع | مدى الحياة: 70,000 د.ع).",
+      "features": [
+        "بطاقات وجه وظهر بدقة طباعة احترافية للبطاقة الوطنية والمستمسكات الرسمية",
+        "صور المعاملات والجوازات مع محرك العزل الاحترافي ومحرك تحسين الوجه",
+        "إدارة ودمج ملفات PDF وطباعة مباشرة عبر واي فاي وكيبل USB وبلوتوث",
+        "قفل التطبيق بالبصمة، بدون إعلانات، مع حساب مخصص لجهاز واحد نشط"
+      ],
+      "perms": "الكاميرا لمسح المستندات والصور، الملفات والوسائط للصور وPDF، البصمة للقفل، والبلوتوث أو الشبكة المحلية للطباعة.",
+      "log": [
+        "الإصدار 7.9.2: أول نشر رسمي موقّع لتطبيق معاملاتي على متجر تدلّل آبس بالأيقونة الجديدة وواجهة موحّدة لصور المعاملات."
+      ]
+    },
+    "en": {
+      "catName": "Docs",
+      "name": "Maamalati",
+      "sub": "Official docs, front/back ID cards, passport photos & printing",
+      "desc": "All-in-one Android app built for Iraqi citizens and print bureaus featuring front/back ID card layout, passport and official photo studio with smart cutout and face enhancement, PDF tools, and direct printing with zero ads. Includes a 7-day free trial (Monthly: 5,000 IQD | Yearly: 30,000 IQD | Lifetime: 70,000 IQD).",
+      "features": [
+        "Print-ready front and back ID card and document layout",
+        "Passport & official photos with background cutout and face enhancement",
+        "PDF organizer and direct printing via Wi-Fi, USB, and Bluetooth",
+        "Biometric app lock, zero ads, and single active device account protection"
+      ],
+      "perms": "Camera for scanning, media/files for photos and PDFs, biometrics for lock, and Bluetooth/local network for printing.",
+      "log": [
+        "v7.9.2: First official signed release of Maamalati on Tdallal Apps with Iraqi-heritage icon and unified photo studio tools."
+      ]
+    }
+  },
+  {
     "id": "daily-ledger",
     "cat": "daily",
     "status": "available",
