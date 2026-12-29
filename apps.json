@@ -3,14 +3,14 @@
     "id": "maamalati",
     "cat": "docs",
     "status": "available",
-    "version": "7.9.2",
+    "version": "7.9.3",
     "minAndroid": "8.0+",
-    "sizeAr": "73.2 MB",
-    "sizeEn": "73.2 MB",
+    "sizeAr": "73.15 MB",
+    "sizeEn": "73.15 MB",
     "iconAr": "م",
     "iconEn": "M",
     "iconUrl": "icon-maamalati.png",
-    "downloadUrl": "https://github.com/ieadali19999-dotcom/maamalati/releases/download/v7.9.2/maamalati-v7.9.2-release.apk",
+    "downloadUrl": "https://github.com/ieadali19999-dotcom/maamalati/releases/download/v7.9.3/maamalati-v7.9.3-release.apk",
     "sha256": "",
     "grad": "linear-gradient(135deg,#0B1F1C,#0f766e)",
     "tint": "rgba(15, 118, 110, 0.22)",
@@ -21,15 +21,16 @@
       "catName": "مستندات",
       "name": "معاملاتي",
       "sub": "تنظيم المعاملات، بطاقات وجه وظهر، صور الجوازات والطباعة",
-      "desc": "تطبيق أندرويد متكامل ومصمّم خصيصاً للمواطنين ومكاتب الاستنساخ والطباعة في العراق، يضم دمج بطاقات وجه وظهر، تجهيز صور المعاملات والجوازات مع محرك العزل الاحترافي ومحرك تحسين الوجه، إدارة ملفات PDF، والطباعة المباشرة بدون إعلانات. يوفّر تجربة مجانية 7 أيام (شهري: 5,000 د.ع | سنوي: 30,000 د.ع | مدى الحياة: 70,000 د.ع).",
+      "desc": "تطبيق أندرويد مجاني بالكامل ومصمّم خصيصاً للمواطنين ومكاتب الاستنساخ والطباعة في العراق، يضم دمج بطاقات وجه وظهر، تجهيز صور المعاملات والجوازات مع محرك العزل الاحترافي ومحرك تحسين الوجه وأداة حدود الصور القابلة للتخصيص، إدارة ملفات PDF، والطباعة المباشرة بدون إعلانات أو اشتراكات.",
       "features": [
+        "مجاني بالكامل بدون إعلانات وبدون اشتراكات",
         "بطاقات وجه وظهر بدقة طباعة احترافية للبطاقة الوطنية والمستمسكات الرسمية",
-        "صور المعاملات والجوازات مع محرك العزل الاحترافي ومحرك تحسين الوجه",
-        "إدارة ودمج ملفات PDF وطباعة مباشرة عبر واي فاي وكيبل USB وبلوتوث",
-        "قفل التطبيق بالبصمة، بدون إعلانات، مع حساب مخصص لجهاز واحد نشط"
+        "صور المعاملات والجوازات مع محرك العزل ومحرك تحسين الوجه وحدود مخصّصة (أنواع وأحجام وألوان)",
+        "إدارة ودمج ملفات PDF وطباعة مباشرة عبر واي فاي وكيبل USB وبلوتوث مع قفل بالبصمة"
       ],
       "perms": "الكاميرا لمسح المستندات والصور، الملفات والوسائط للصور وPDF، البصمة للقفل، والبلوتوث أو الشبكة المحلية للطباعة.",
       "log": [
+        "الإصدار 7.9.3: تحويل التطبيق إلى مجاني بالكامل، إضافة زر وأداة حدود الصور (متصل/متقطع/مزدوج/زوايا بأحجام وألوان متعددة مع خيار إيقاف كامل) تُطبَّق على كل الصور المطبوعة، وإصلاح قص وتصدير JPG.",
         "الإصدار 7.9.2: أول نشر رسمي موقّع لتطبيق معاملاتي على متجر تدلّل آبس بالأيقونة الجديدة وواجهة موحّدة لصور المعاملات."
       ]
     },
@@ -37,16 +38,17 @@
       "catName": "Docs",
       "name": "Maamalati",
       "sub": "Official docs, front/back ID cards, passport photos & printing",
-      "desc": "All-in-one Android app built for Iraqi citizens and print bureaus featuring front/back ID card layout, passport and official photo studio with smart cutout and face enhancement, PDF tools, and direct printing with zero ads. Includes a 7-day free trial (Monthly: 5,000 IQD | Yearly: 30,000 IQD | Lifetime: 70,000 IQD).",
+      "desc": "Completely free all-in-one Android app built for Iraqi citizens and print bureaus featuring front/back ID card layout, passport and official photo studio with background cutout, face enhancement, and customizable photo borders, PDF tools, and direct printing with zero ads or subscriptions.",
       "features": [
+        "100% free with zero ads and zero subscriptions",
         "Print-ready front and back ID card and document layout",
-        "Passport & official photos with background cutout and face enhancement",
-        "PDF organizer and direct printing via Wi-Fi, USB, and Bluetooth",
-        "Biometric app lock, zero ads, and single active device account protection"
+        "Passport & official photos with background cutout, face enhancement, and custom borders",
+        "PDF organizer, direct printing via Wi-Fi/USB/Bluetooth, and biometric app lock"
       ],
       "perms": "Camera for scanning, media/files for photos and PDFs, biometrics for lock, and Bluetooth/local network for printing.",
       "log": [
-        "v7.9.2: First official signed release of Maamalati on Tdallal Apps with Iraqi-heritage icon and unified photo studio tools."
+        "v7.9.3: Made the app 100% free, added customizable photo borders (solid, dashed, double, corners with sizes, colors, and full disable) applied to all printed photos, and fixed JPG sheet export cropping.",
+        "v7.9.2: First official signed release of Maamalati on Tdallal Apps with the new icon and unified photo studio UI."
       ]
     }
   },
