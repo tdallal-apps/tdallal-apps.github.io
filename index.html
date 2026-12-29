@@ -820,7 +820,7 @@
         const imgSrc = safeMediaUrl(app.iconUrl);
         const st = `background:${esc(app.grad)}${extraStyle ? ";" + extraStyle : ""}`;
         if (imgSrc) {
-          return `<div class="${cls}" style="${st}"><img class="app-icon-img" src="${esc(imgSrc)}" alt="${esc(app[lang].name)}" loading="eager" decoding="async" data-fb="${esc(iconChar)}" onerror="this.remove();this.parentElement&&(this.parentElement.textContent=this.dataset.fb||'');"></div>`;
+          return `<div class="${cls}" style="${st}"><img class="app-icon-img" src="${esc(imgSrc)}" alt="${esc(app[lang].name)}" loading="eager" decoding="async" data-fb="${esc(iconChar)}" onerror="const p=this.parentElement,fb=this.dataset.fb||'';this.remove();if(p)p.textContent=fb;"></div>`;
         }
         return `<div class="${cls}" style="${st}">${esc(iconChar)}</div>`;
       }
